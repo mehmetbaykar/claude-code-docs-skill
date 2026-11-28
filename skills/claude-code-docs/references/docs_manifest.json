@@ -485,8 +485,8 @@
       "title": "Claude Approvals"
     },
     "artifacts.md": {
-      "hash": "f103f513e830f26591ff2aba619da1210181b02aa3cf4a54500270a8cfcb0ff8",
-      "last_updated": "2026-11-25T03:26:14+00:00",
+      "hash": "f6f2fcaf33ea523fea4401d61be5948a41277f4f5506b2cc95ff837e2237ac09",
+      "last_updated": "2026-11-28T18:23:44+00:00",
       "original_url": "https://code.claude.com/docs/en/artifacts",
       "path": "/docs/en/artifacts",
       "section": "docs",
@@ -835,8 +835,8 @@
       "title": "Code Review"
     },
     "commands.md": {
-      "hash": "ca2757d58c0aa804d5416ea230de54ba60fe362ebd2ef188cbaec482ec69fcf0",
-      "last_updated": "2026-11-25T03:26:24+00:00",
+      "hash": "f6736a7886a34bc8ab1f67f7daad6065ac07ff849ea69e43e12b08a888ca87a9",
+      "last_updated": "2026-11-28T18:23:57+00:00",
       "original_url": "https://code.claude.com/docs/en/commands",
       "path": "/docs/en/commands",
       "section": "docs",
@@ -1015,8 +1015,8 @@
       "title": "Development containers"
     },
     "env-vars.md": {
-      "hash": "e84259d6ea64219c9ffa9e97fa1b544ffc590674b17d8474de5eb3770c6939dc",
-      "last_updated": "2026-11-25T03:26:28+00:00",
+      "hash": "f3c07394b2d12f9f4e51ddea2949b9d93f147f1e21dbec5aa2a27ba06ee9c2c6",
+      "last_updated": "2026-11-28T18:24:03+00:00",
       "original_url": "https://code.claude.com/docs/en/env-vars",
       "path": "/docs/en/env-vars",
       "section": "docs",
@@ -1025,8 +1025,8 @@
       "title": "Environment variables"
     },
     "errors.md": {
-      "hash": "3c52f903a3826e15953caef0f954f10f4470954e4f39545a3218621529803f73",
-      "last_updated": "2026-11-25T06:32:57+00:00",
+      "hash": "adb5ab0e49a343fd61476a3ae43d3b809dce99fee378751ffed0d84b82800282",
+      "last_updated": "2026-11-28T18:24:03+00:00",
       "original_url": "https://code.claude.com/docs/en/errors",
       "path": "/docs/en/errors",
       "section": "docs",
@@ -1695,8 +1695,8 @@
       "title": "Troubleshoot a mod"
     },
     "plugins__org.md": {
-      "hash": "422e693a4600e06abc31e52bbae27bd7a63d2afd008077c7b63182702915387d",
-      "last_updated": "2026-11-22T21:22:27+00:00",
+      "hash": "03b5faded466a4a96d253b2ffb6de36a76a52678c70d54752705742c8d3ed89a",
+      "last_updated": "2026-11-28T18:24:25+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/org",
       "path": "/docs/en/plugins/org",
       "section": "docs",
@@ -1985,8 +1985,8 @@
       "title": "Configure server-managed settings"
     },
     "sessions.md": {
-      "hash": "6e34c5cfec3aeec2af6b7e30a793df54b62a9de8d8cbba736fa22d0b64c49181",
-      "last_updated": "2026-11-22T21:22:33+00:00",
+      "hash": "2f4071bba121bf821879eb4592b00c86022f568cc51894462f4a29f41965c0d2",
+      "last_updated": "2026-11-28T18:24:35+00:00",
       "original_url": "https://code.claude.com/docs/en/sessions",
       "path": "/docs/en/sessions",
       "section": "docs",
@@ -2095,8 +2095,8 @@
       "title": "Customize your status line"
     },
     "sub-agents.md": {
-      "hash": "690120f319355314e63a034fa83e96017f97f459c18c016456f235fe9135d38d",
-      "last_updated": "2026-11-25T06:33:26+00:00",
+      "hash": "bd4ad31ee13e26f79916e6f52d2601229d67741f5ca1381e482524ff08b44baa",
+      "last_updated": "2026-11-28T18:24:38+00:00",
       "original_url": "https://code.claude.com/docs/en/sub-agents",
       "path": "/docs/en/sub-agents",
       "section": "docs",
@@ -2239,7 +2239,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-11-28T06:30:51+00:00",
+  "last_updated": "2026-11-28T18:24:42+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
