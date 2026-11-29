@@ -15,8 +15,8 @@
   },
   "files": {
     "accessibility.md": {
-      "hash": "6e886ae0e04f30c2811dd7c3da1ca713ebb100c78e735bc98fa0a65896a96126",
-      "last_updated": "2026-10-27T21:26:20+00:00",
+      "hash": "4aa61dd311a56876adc7565bab291805e26dfd925f5830c7a2d93305a53fc501",
+      "last_updated": "2026-11-29T00:44:37+00:00",
       "original_url": "https://code.claude.com/docs/en/accessibility",
       "path": "/docs/en/accessibility",
       "section": "docs",
@@ -235,8 +235,8 @@
       "title": "Securely deploying AI agents"
     },
     "agent-sdk__session-storage.md": {
-      "hash": "94a897430247991947ee1edfd31c6946993989ad3a0beb220e8f3d12df3012b7",
-      "last_updated": "2026-11-12T21:21:43+00:00",
+      "hash": "7d5750583356f9520cfdda1bfddc1889cc931294fcf36a4eb6cd74b31d8f1b14",
+      "last_updated": "2026-11-29T00:44:43+00:00",
       "original_url": "https://code.claude.com/docs/en/agent-sdk/session-storage",
       "path": "/docs/en/agent-sdk/session-storage",
       "section": "docs",
@@ -325,8 +325,8 @@
       "title": "Scale to many tools with tool search"
     },
     "agent-sdk__troubleshooting.md": {
-      "hash": "24df65e8a9a5f6d3721ce34cac50256c02661a9a4d16edf660cbf1c74d4238e8",
-      "last_updated": "2026-11-22T21:21:54+00:00",
+      "hash": "4920f21fa4b7a5c22ee31e1e90524362ddc791fb6d57f85ac03e731d647b719c",
+      "last_updated": "2026-11-29T00:44:45+00:00",
       "original_url": "https://code.claude.com/docs/en/agent-sdk/troubleshooting",
       "path": "/docs/en/agent-sdk/troubleshooting",
       "section": "docs",
@@ -395,8 +395,8 @@
       "title": "Run agents in parallel"
     },
     "amazon-bedrock.md": {
-      "hash": "84367b52de1b62bbfbc03dd6b8038be095f9e68a64e2fed5985beaa770240232",
-      "last_updated": "2026-11-28T21:21:37+00:00",
+      "hash": "20e68d3a7ce09837165dae18ceb8bad47126daee750780b475d80a58d89dc27c",
+      "last_updated": "2026-11-29T00:44:47+00:00",
       "original_url": "https://code.claude.com/docs/en/amazon-bedrock",
       "path": "/docs/en/amazon-bedrock",
       "section": "docs",
@@ -435,8 +435,8 @@
       "title": "Claude Approvals and your GitHub rules"
     },
     "approvals-policy.md": {
-      "hash": "3cb674874ee1626f7c948b03ebd36e89c0abf2fc4967011ac4e9bc7009a2083b",
-      "last_updated": "2026-11-25T03:26:13+00:00",
+      "hash": "00cbf9dae41d9884a1cce24b35eed881d764251fd69925b669fc022bffa1b218",
+      "last_updated": "2026-11-29T00:44:48+00:00",
       "original_url": "https://code.claude.com/docs/en/approvals-policy",
       "path": "/docs/en/approvals-policy",
       "section": "docs",
@@ -445,8 +445,8 @@
       "title": "Claude Approvals policy file reference"
     },
     "approvals-pull-requests.md": {
-      "hash": "2fc816568cc72c4f8416109001a8061d6a30eda2d15f5691952df132a9a52529",
-      "last_updated": "2026-11-25T00:42:44+00:00",
+      "hash": "0479b4338fdeb90d63bfdf505244a7994818ec52d107b6e97e8943404b057c5b",
+      "last_updated": "2026-11-29T00:44:48+00:00",
       "original_url": "https://code.claude.com/docs/en/approvals-pull-requests",
       "path": "/docs/en/approvals-pull-requests",
       "section": "docs",
@@ -505,8 +505,8 @@
       "title": "Authentication"
     },
     "auto-mode-classifier-billing.md": {
-      "hash": "4ae35292ad17ba5bdfcd619d2d569206c5da68aac9c3fee4d85b748bc5453cfc",
-      "last_updated": "2026-11-10T18:23:11+00:00",
+      "hash": "e1642dae565b16050cc26ef232a56b9a7f81a19c7458bc2989fc53e9641c81ca",
+      "last_updated": "2026-11-29T00:44:49+00:00",
       "original_url": "https://code.claude.com/docs/en/auto-mode-classifier-billing",
       "path": "/docs/en/auto-mode-classifier-billing",
       "section": "docs",
@@ -515,8 +515,8 @@
       "title": "Auto mode classifier request charges"
     },
     "auto-mode-config.md": {
-      "hash": "0c2fa39e0e561b7bcfa4752d3e0a79636bd667ec7e26ed7ff08772effa6314fb",
-      "last_updated": "2026-11-28T21:21:40+00:00",
+      "hash": "662fb8d5e334981414fc3498b22523a79a8e94c6535d02c7cdc3f72b1d4a9d37",
+      "last_updated": "2026-11-29T00:44:49+00:00",
       "original_url": "https://code.claude.com/docs/en/auto-mode-config",
       "path": "/docs/en/auto-mode-config",
       "section": "docs",
@@ -525,8 +525,8 @@
       "title": "Configure auto mode"
     },
     "best-practices.md": {
-      "hash": "6367597814e118eaa2e67189ff4161de21a2665d13c0deed54157b249bee35cc",
-      "last_updated": "2026-11-25T03:26:15+00:00",
+      "hash": "1d6c8ede3aa2ff9f66fffe55b502ac2c9414536c8f97b1eadcb89248ea9de37d",
+      "last_updated": "2026-11-29T00:44:50+00:00",
       "original_url": "https://code.claude.com/docs/en/best-practices",
       "path": "/docs/en/best-practices",
       "section": "docs",
@@ -585,8 +585,8 @@
       "title": "Checkpointing"
     },
     "chrome.md": {
-      "hash": "efe3204f134232fd584553fad1677bb92fde92fdadbd72434d3a37169d3d37f3",
-      "last_updated": "2026-11-23T21:22:39+00:00",
+      "hash": "0ca673ce4f2947ff71326da8bf96a6528d85164d842ca6437a3244c035504c49",
+      "last_updated": "2026-11-29T00:44:51+00:00",
       "original_url": "https://code.claude.com/docs/en/chrome",
       "path": "/docs/en/chrome",
       "section": "docs",
@@ -775,8 +775,8 @@
       "title": "Code Review costs and usage"
     },
     "code-review-customize.md": {
-      "hash": "a32b35e1b161669c1c76f631c604a521d42c712a7cdb091febfffb241837ffeb",
-      "last_updated": "2026-11-06T00:40:37+00:00",
+      "hash": "a49a0db3d03394ce4d2057a8839c554372276338c4a11e1fa9cb3e06aa388774",
+      "last_updated": "2026-11-29T00:44:57+00:00",
       "original_url": "https://code.claude.com/docs/en/code-review-customize",
       "path": "/docs/en/code-review-customize",
       "section": "docs",
@@ -825,8 +825,8 @@
       "title": "Troubleshoot Code Review"
     },
     "code-review.md": {
-      "hash": "e4f6bbeb6caaaa0f35929958be28bd1ba3acce173bd0ec3ae9402ea1ae0eb571",
-      "last_updated": "2026-11-25T00:42:55+00:00",
+      "hash": "37d0943dc30d840c6afa8103a2167cc15d4e165daae48865dd84b7dbbcf53d5e",
+      "last_updated": "2026-11-29T00:44:56+00:00",
       "original_url": "https://code.claude.com/docs/en/code-review",
       "path": "/docs/en/code-review",
       "section": "docs",
@@ -865,8 +865,8 @@
       "title": "Communications kit"
     },
     "computer-use.md": {
-      "hash": "623ec9358220652e99d3f2991bd403c3257beb8a5297da83ee6db06c8849ed12",
-      "last_updated": "2026-11-20T00:39:52+00:00",
+      "hash": "e4f953eb95773a07ce84b2ecda83248f18745ddd3759048a62b227e50c29bcf6",
+      "last_updated": "2026-11-29T00:44:59+00:00",
       "original_url": "https://code.claude.com/docs/en/computer-use",
       "path": "/docs/en/computer-use",
       "section": "docs",
@@ -975,8 +975,8 @@
       "title": "Get started with the desktop app"
     },
     "desktop-scheduled-tasks.md": {
-      "hash": "0ce114c1962339ca487a096143b29073f85ecc01fd175f0ace68800994f8b917",
-      "last_updated": "2026-11-28T21:21:53+00:00",
+      "hash": "a16b75a78f1206ce1b93745bc5481ad5cd753f1499aba36e016c8e2afdad36ee",
+      "last_updated": "2026-11-29T00:45:01+00:00",
       "original_url": "https://code.claude.com/docs/en/desktop-scheduled-tasks",
       "path": "/docs/en/desktop-scheduled-tasks",
       "section": "docs",
@@ -1065,8 +1065,8 @@
       "title": "Extend Claude Code"
     },
     "fullscreen.md": {
-      "hash": "eef44702ae911269c153e3b805813dc563fcfd58aedf6f37291edc365ed945ed",
-      "last_updated": "2026-11-23T21:22:51+00:00",
+      "hash": "7635ce5a4cc88351b5464064337723cdfb5a44a975346fedabd9002af3f5ba2a",
+      "last_updated": "2026-11-29T00:45:04+00:00",
       "original_url": "https://code.claude.com/docs/en/fullscreen",
       "path": "/docs/en/fullscreen",
       "section": "docs",
@@ -1115,8 +1115,8 @@
       "title": "Claude Code with GitHub Enterprise Server"
     },
     "gitlab-ci-cd.md": {
-      "hash": "ab13394656a08afd4c2773124f97903f5f122001e80fa543a94521ed9639499d",
-      "last_updated": "2026-11-03T18:07:56+00:00",
+      "hash": "68271d8a020f1ae2c4a3c4679ed1fbc3f5ab3a0fb2ab6fd3e2551b769709aa6f",
+      "last_updated": "2026-11-29T00:45:05+00:00",
       "original_url": "https://code.claude.com/docs/en/gitlab-ci-cd",
       "path": "/docs/en/gitlab-ci-cd",
       "section": "docs",
@@ -1145,8 +1145,8 @@
       "title": "Keep Claude working toward a goal"
     },
     "google-vertex-ai.md": {
-      "hash": "eccabd71b01ef10014c5e15cf232d54affd9fd019501eb3d7b007208ce05c0da",
-      "last_updated": "2026-11-28T21:21:58+00:00",
+      "hash": "4bb5d7f2daf05c7c9f528fcc51dbaca327aab51c48fa78f33e75460843b6185e",
+      "last_updated": "2026-11-29T00:45:06+00:00",
       "original_url": "https://code.claude.com/docs/en/google-vertex-ai",
       "path": "/docs/en/google-vertex-ai",
       "section": "docs",
@@ -1175,8 +1175,8 @@
       "title": "Set up Claude Code (local mode) for a HIPAA-ready organization"
     },
     "hooks-guide.md": {
-      "hash": "6641a1e4c7eb65825948a5c34e73f63b24475727f638ed72fe81e3b045673c8a",
-      "last_updated": "2026-11-25T06:33:01+00:00",
+      "hash": "ad1981dd92a6762f94c2c75a71b073f89face3e575acdad548e178eeddeed9e8",
+      "last_updated": "2026-11-29T00:45:07+00:00",
       "original_url": "https://code.claude.com/docs/en/hooks-guide",
       "path": "/docs/en/hooks-guide",
       "section": "docs",
@@ -1185,8 +1185,8 @@
       "title": "Automate actions with hooks"
     },
     "hooks.md": {
-      "hash": "599157f5946c106f68166907da6d6137cb91a0924a2e245e26a951072709656e",
-      "last_updated": "2026-11-28T21:21:58+00:00",
+      "hash": "bb39f59edc75ebd5d2e75f0558445b8e722286416f5b9be4a98158eaf74379fd",
+      "last_updated": "2026-11-29T00:45:06+00:00",
       "original_url": "https://code.claude.com/docs/en/hooks",
       "path": "/docs/en/hooks",
       "section": "docs",
@@ -1225,8 +1225,8 @@
       "title": "JetBrains IDEs"
     },
     "keybindings.md": {
-      "hash": "cc317be91b0bc0c3d3bd89a3c19bb3a4ef7cbc0924b95be5e5fab4f72ed33522",
-      "last_updated": "2026-11-20T00:40:01+00:00",
+      "hash": "535040d8a3efc906f3512fcee81105ca0c589ee5d6edb630b16ebf673ac53ca6",
+      "last_updated": "2026-11-29T00:45:08+00:00",
       "original_url": "https://code.claude.com/docs/en/keybindings",
       "path": "/docs/en/keybindings",
       "section": "docs",
@@ -1365,8 +1365,8 @@
       "title": "Claude Code on mobile"
     },
     "model-config.md": {
-      "hash": "da0956326843d3b9503d2b39e0ab3dbd42965128ab6cd8143f040858bc21d883",
-      "last_updated": "2026-11-28T21:22:03+00:00",
+      "hash": "dd863b1dd5d19bf909e54226bb3f2d033da0e17c52941006de139452167613c6",
+      "last_updated": "2026-11-29T00:45:11+00:00",
       "original_url": "https://code.claude.com/docs/en/model-config",
       "path": "/docs/en/model-config",
       "section": "docs",
@@ -1425,8 +1425,8 @@
       "title": "Choose a permission mode"
     },
     "permissions.md": {
-      "hash": "b819c6046d384ba527ebffc3f5980ea7a2c2e6c3598e3b2c3b5b94efb86753f1",
-      "last_updated": "2026-11-28T21:22:05+00:00",
+      "hash": "70b9e6ffae1056e88586efa3cce4440f4c063c15c04eb3b6cca172dd780fe0d6",
+      "last_updated": "2026-11-29T00:45:12+00:00",
       "original_url": "https://code.claude.com/docs/en/permissions",
       "path": "/docs/en/permissions",
       "section": "docs",
@@ -1485,8 +1485,8 @@
       "title": "Plugin commands reference"
     },
     "plugins__code-intelligence.md": {
-      "hash": "b23dc24c5b3122e1a0f0959140d65c0679a1579b36c6385680ca3b08b3937e78",
-      "last_updated": "2026-11-28T21:22:06+00:00",
+      "hash": "09dc1057d0497d7c3d7233146b86161f8f0ecb3951fbb0b536bb4d0726e19146",
+      "last_updated": "2026-11-29T00:45:14+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/code-intelligence",
       "path": "/docs/en/plugins/code-intelligence",
       "section": "docs",
@@ -1645,8 +1645,8 @@
       "title": "Interface gallery for mods"
     },
     "plugins__mods__interface.md": {
-      "hash": "9e009901607f294b090c397e9a2d860e69e5860eadd8b31f1e10b438b3aacaba",
-      "last_updated": "2026-11-28T21:22:11+00:00",
+      "hash": "507238bcabd1d7f86b4027ae8950ff88d5431f136941ef9718ab19feb98f4986",
+      "last_updated": "2026-11-29T00:45:18+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/mods/interface",
       "path": "/docs/en/plugins/mods/interface",
       "section": "docs",
@@ -1845,8 +1845,8 @@
       "title": "Continue local sessions from any device with Remote Control"
     },
     "routines.md": {
-      "hash": "7a169bdde4b75946e91591d9af98b0a33f6652b6ffbc21ce618d68cb7f45bcb2",
-      "last_updated": "2026-11-28T21:22:16+00:00",
+      "hash": "60c0a79293c4be152cbb5f286343fb236fe8788d311302ce9498fc6b8f9a87e8",
+      "last_updated": "2026-11-29T00:45:22+00:00",
       "original_url": "https://code.claude.com/docs/en/routines",
       "path": "/docs/en/routines",
       "section": "docs",
@@ -1875,8 +1875,8 @@
       "title": "Configure the sandboxed Bash tool"
     },
     "scheduled-tasks.md": {
-      "hash": "cb21dbbda44cd2c32460a28a75a9725ba9e192a8adeeca0e691cf1474e561094",
-      "last_updated": "2026-11-24T21:22:42+00:00",
+      "hash": "661db413194689644ce392fd8cfbacccc8e36a118489ed599c251601d3971f4c",
+      "last_updated": "2026-11-29T00:45:23+00:00",
       "original_url": "https://code.claude.com/docs/en/scheduled-tasks",
       "path": "/docs/en/scheduled-tasks",
       "section": "docs",
@@ -1905,8 +1905,8 @@
       "title": "Security"
     },
     "self-hosted-environments-configuration.md": {
-      "hash": "5a9e1219a3ec3749ce7bf6a44f2f82674e7b21c6dd39026c728daad4691e1f8d",
-      "last_updated": "2026-11-28T21:22:17+00:00",
+      "hash": "c52ed7a80943897c52997a979a543d497f11eb6048ad1d78065c1cdd20de8375",
+      "last_updated": "2026-11-29T00:45:24+00:00",
       "original_url": "https://code.claude.com/docs/en/self-hosted-environments-configuration",
       "path": "/docs/en/self-hosted-environments-configuration",
       "section": "docs",
@@ -1935,8 +1935,8 @@
       "title": "Verify session identity in self-hosted environments"
     },
     "self-hosted-environments-quickstart.md": {
-      "hash": "eea68b87db8b29994b15cd8a084053aabb993e94fdc8ebde7e4e9988140843d6",
-      "last_updated": "2026-11-23T21:23:13+00:00",
+      "hash": "08ee346cf77d2d3ca71186d49df8e531005604fee4ac65ebdb6ea1f6142b5342",
+      "last_updated": "2026-11-29T00:45:25+00:00",
       "original_url": "https://code.claude.com/docs/en/self-hosted-environments-quickstart",
       "path": "/docs/en/self-hosted-environments-quickstart",
       "section": "docs",
@@ -2005,8 +2005,8 @@
       "title": "Example settings files"
     },
     "settings-reference.md": {
-      "hash": "a181ab3a0d8ea180de87ed10a921e0e820aad5dfbdcafbbf642af06f0982942a",
-      "last_updated": "2026-11-28T21:22:20+00:00",
+      "hash": "c57b8f02e583df62cb23a383cb838f3862460732809e996939dcfa24c753902d",
+      "last_updated": "2026-11-29T00:45:27+00:00",
       "original_url": "https://code.claude.com/docs/en/settings-reference",
       "path": "/docs/en/settings-reference",
       "section": "docs",
@@ -2065,8 +2065,8 @@
       "title": "Get a pull request ready with /ship and /steward"
     },
     "skills.md": {
-      "hash": "72501d050ab24a351b2342851a4d905e3bcdbc86412d95c611c317a27738e5d7",
-      "last_updated": "2026-11-28T21:22:21+00:00",
+      "hash": "838c6a22588e85e31a8c6443eb837ce517a7d8c241f82abeb54d6629ee64e81c",
+      "last_updated": "2026-11-29T00:45:28+00:00",
       "original_url": "https://code.claude.com/docs/en/skills",
       "path": "/docs/en/skills",
       "section": "docs",
@@ -2175,8 +2175,8 @@
       "title": "Voice dictation"
     },
     "vs-code.md": {
-      "hash": "2626764f57ae20691bc52c22e62b7ee90f0e8a9bf4eee8737b0ba72ef1d97cd4",
-      "last_updated": "2026-11-25T03:26:57+00:00",
+      "hash": "fd875117dd186a12022e9779748000e40fae3cc46246a5a2fc4c4c57a2639952",
+      "last_updated": "2026-11-29T00:45:31+00:00",
       "original_url": "https://code.claude.com/docs/en/vs-code",
       "path": "/docs/en/vs-code",
       "section": "docs",
@@ -2205,8 +2205,8 @@
       "title": "Orchestrate subagents at scale with dynamic workflows"
     },
     "worktrees.md": {
-      "hash": "4f11dbf20d30b76532f2532bcd714dc8adaf29b0e332cb29acd7e787d17d0eea",
-      "last_updated": "2026-11-28T21:22:25+00:00",
+      "hash": "a0bef6bda921bac475c9880dde1f04dc59189a11b5eed1c56c83f7af5427e87a",
+      "last_updated": "2026-11-29T00:45:31+00:00",
       "original_url": "https://code.claude.com/docs/en/worktrees",
       "path": "/docs/en/worktrees",
       "section": "docs",
@@ -2239,7 +2239,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-11-28T21:22:25+00:00",
+  "last_updated": "2026-11-29T00:45:32+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
