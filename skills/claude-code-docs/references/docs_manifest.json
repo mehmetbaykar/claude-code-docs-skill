@@ -995,8 +995,8 @@
       "title": "Claude Code Desktop in WSL"
     },
     "desktop.md": {
-      "hash": "1ed477d41227e90b1904b38f0837ca15aa25904a308c5007b2e6cc544e24fa7e",
-      "last_updated": "2026-11-28T21:21:52+00:00",
+      "hash": "8196ac82d9075da909fb81332a3368afafbc4604bcdc1216e329d536f80d0d44",
+      "last_updated": "2026-11-29T18:24:11+00:00",
       "original_url": "https://code.claude.com/docs/en/desktop",
       "path": "/docs/en/desktop",
       "section": "docs",
@@ -1025,8 +1025,8 @@
       "title": "Environment variables"
     },
     "errors.md": {
-      "hash": "ae6feab86cb323a7cafb293206f1bca31bbe9563a2a89bbbfeb312db02666a1a",
-      "last_updated": "2026-11-28T21:21:54+00:00",
+      "hash": "66fe743f03acf74b894cb6654cbbfc3124daef1eddfd008c834c8cba5ed8d670",
+      "last_updated": "2026-11-29T18:24:13+00:00",
       "original_url": "https://code.claude.com/docs/en/errors",
       "path": "/docs/en/errors",
       "section": "docs",
@@ -2239,7 +2239,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-11-29T00:45:32+00:00",
+  "last_updated": "2026-11-29T18:24:41+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
