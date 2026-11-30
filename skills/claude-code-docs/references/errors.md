@@ -3913,7 +3913,7 @@ The list after `Available MCP tools:` names the MCP tools that were connected.
 
 **What to do:**
 
-* Check that the server starts and stays connected: run `claude mcp list` in the same directory and confirm the server is listed as connected
+* Check that Claude Code connects to the server: rerun your `claude -p` command with `--output-format stream-json --verbose`. In the [line with `"subtype":"init"`](https://code.claude.com/docs/en/headless#read-session-metadata), confirm that the `mcp_servers` field lists the server as `connected`. If it doesn't, see [the possible statuses and what to check](https://code.claude.com/docs/en/agent-sdk/mcp.md#error-handling).
 * Confirm the tool name matches the `mcp__<server>__<tool>` name the server exposes
 * If the server needs longer than 30 seconds to start, raise [`MCP_TIMEOUT`](https://code.claude.com/docs/en/env-vars)
 
