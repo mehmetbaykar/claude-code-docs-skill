@@ -975,8 +975,8 @@
       "title": "Get started with the desktop app"
     },
     "desktop-scheduled-tasks.md": {
-      "hash": "a16b75a78f1206ce1b93745bc5481ad5cd753f1499aba36e016c8e2afdad36ee",
-      "last_updated": "2026-11-29T00:45:01+00:00",
+      "hash": "fa1a7de10436b4fefc346e5c621435da5c9995080316d008581ade73bacc5309",
+      "last_updated": "2026-11-30T03:28:23+00:00",
       "original_url": "https://code.claude.com/docs/en/desktop-scheduled-tasks",
       "path": "/docs/en/desktop-scheduled-tasks",
       "section": "docs",
@@ -995,8 +995,8 @@
       "title": "Claude Code Desktop in WSL"
     },
     "desktop.md": {
-      "hash": "8196ac82d9075da909fb81332a3368afafbc4604bcdc1216e329d536f80d0d44",
-      "last_updated": "2026-11-29T18:24:11+00:00",
+      "hash": "a2f1b3921f346dce9a0964d036e37ce968dd4cd063fd99ea3a2a98e939ffba16",
+      "last_updated": "2026-11-30T03:28:22+00:00",
       "original_url": "https://code.claude.com/docs/en/desktop",
       "path": "/docs/en/desktop",
       "section": "docs",
@@ -2005,8 +2005,8 @@
       "title": "Example settings files"
     },
     "settings-reference.md": {
-      "hash": "c57b8f02e583df62cb23a383cb838f3862460732809e996939dcfa24c753902d",
-      "last_updated": "2026-11-29T00:45:27+00:00",
+      "hash": "0d0f853322cecfa73bf21770bde0e21df22b79698f831581ad5915afa16eceea",
+      "last_updated": "2026-11-30T03:28:49+00:00",
       "original_url": "https://code.claude.com/docs/en/settings-reference",
       "path": "/docs/en/settings-reference",
       "section": "docs",
@@ -2239,7 +2239,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-11-29T18:24:41+00:00",
+  "last_updated": "2026-11-30T03:28:54+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
