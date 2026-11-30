@@ -25,8 +25,8 @@
       "title": "Use Claude Code with a screen reader"
     },
     "admin-setup.md": {
-      "hash": "b8519d62c2b04835152de80d3d3cf5d31cffb18b28872e7d252727157905a5e5",
-      "last_updated": "2026-11-25T00:42:32+00:00",
+      "hash": "4395e81a2a1542515e28bd6fe4ccc4331144de7ec246162cf985c17245212f0f",
+      "last_updated": "2026-11-30T21:22:37+00:00",
       "original_url": "https://code.claude.com/docs/en/admin-setup",
       "path": "/docs/en/admin-setup",
       "section": "docs",
@@ -345,8 +345,8 @@
       "title": "TypeScript SDK V2 session API (removed)"
     },
     "agent-sdk__typescript.md": {
-      "hash": "f7936d711d36095c63aa9cd72021712d85d7fd3fc1e8a4dc1b8789339151d5d0",
-      "last_updated": "2026-11-28T21:21:36+00:00",
+      "hash": "a3982733eb4aec92cc396bd0f444955ec10fa1558a8e31c55ed62f0d839ed027",
+      "last_updated": "2026-11-30T21:22:46+00:00",
       "original_url": "https://code.claude.com/docs/en/agent-sdk/typescript",
       "path": "/docs/en/agent-sdk/typescript",
       "section": "docs",
@@ -385,8 +385,8 @@
       "title": "Manage multiple agents with agent view"
     },
     "agents.md": {
-      "hash": "eee17a554682b0dd6b0b297f9b05c0a813275d5a9b3cb223f2fc1293e50cddef",
-      "last_updated": "2026-11-03T18:07:35+00:00",
+      "hash": "0e8864172a7719f2887253c21e80ed5b8c1de5b926f2c503085fa31dd17ac7b6",
+      "last_updated": "2026-11-30T21:22:48+00:00",
       "original_url": "https://code.claude.com/docs/en/agents",
       "path": "/docs/en/agents",
       "section": "docs",
@@ -695,8 +695,8 @@
       "title": "Claude Code on Claude Platform on AWS"
     },
     "claude-projects.md": {
-      "hash": "64a4bcec1620f14402e033047e187ca934a1113dcd4fdb916972e4784640096f",
-      "last_updated": "2026-11-30T18:27:16+00:00",
+      "hash": "27fc0004cc5a419cd5e2e3c905d08945d016f8f8eb852914463227bcb45355fc",
+      "last_updated": "2026-11-30T21:22:57+00:00",
       "original_url": "https://code.claude.com/docs/en/claude-projects",
       "path": "/docs/en/claude-projects",
       "section": "docs",
@@ -1015,8 +1015,8 @@
       "title": "Development containers"
     },
     "env-vars.md": {
-      "hash": "d1c96f3f2771d360bf7080f3e5c8d81c067756d644d9a0044c1c09f65dbcdb76",
-      "last_updated": "2026-11-30T18:27:25+00:00",
+      "hash": "c362f9784447b97785efbc9e9208d10866af572f0565a889fc9c6f4e5d29e142",
+      "last_updated": "2026-11-30T21:23:07+00:00",
       "original_url": "https://code.claude.com/docs/en/env-vars",
       "path": "/docs/en/env-vars",
       "section": "docs",
@@ -1025,8 +1025,8 @@
       "title": "Environment variables"
     },
     "errors.md": {
-      "hash": "66fe743f03acf74b894cb6654cbbfc3124daef1eddfd008c834c8cba5ed8d670",
-      "last_updated": "2026-11-29T18:24:13+00:00",
+      "hash": "8973a36e4365f8f257998c8b19d392144d12982f0fced9b8eace7219383345be",
+      "last_updated": "2026-11-30T21:23:07+00:00",
       "original_url": "https://code.claude.com/docs/en/errors",
       "path": "/docs/en/errors",
       "section": "docs",
@@ -1365,8 +1365,8 @@
       "title": "Claude Code on mobile"
     },
     "model-config.md": {
-      "hash": "dd863b1dd5d19bf909e54226bb3f2d033da0e17c52941006de139452167613c6",
-      "last_updated": "2026-11-29T00:45:11+00:00",
+      "hash": "9ba0f1f82157a55aa1fe23b8e302dcf100885a7b5cdedf1601211a1f1ee49cbb",
+      "last_updated": "2026-11-30T21:23:17+00:00",
       "original_url": "https://code.claude.com/docs/en/model-config",
       "path": "/docs/en/model-config",
       "section": "docs",
@@ -1615,8 +1615,8 @@
       "title": "Use the mods API"
     },
     "plugins__mods__create.md": {
-      "hash": "6c60bcedaf6bb3dba63e68944615c211773d60f9ed3108c5e5f65764a95e2077",
-      "last_updated": "2026-11-30T18:27:41+00:00",
+      "hash": "56b80d2345c16c01ab3851970acc058af17f98f5b753621c94c94b34681f6572",
+      "last_updated": "2026-11-30T21:23:24+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/mods/create",
       "path": "/docs/en/plugins/mods/create",
       "section": "docs",
@@ -1635,8 +1635,8 @@
       "title": "React to events with a mod"
     },
     "plugins__mods__gallery.md": {
-      "hash": "d9bae88a6221cac27b9252f846a0f4aa414588672cf958edf7b67afce8a56eb8",
-      "last_updated": "2026-11-30T18:27:42+00:00",
+      "hash": "b7bec6f76e4ceeddfdb9f18c00a40dea4d6f0a76b5fb95213a06f89ed1e0a31f",
+      "last_updated": "2026-11-30T21:23:25+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/mods/gallery",
       "path": "/docs/en/plugins/mods/gallery",
       "section": "docs",
@@ -1645,8 +1645,8 @@
       "title": "Interface gallery for mods"
     },
     "plugins__mods__interface.md": {
-      "hash": "d85a7c48c3df3f2218c37c4c8f7afa82c21762efa2fe8416f675d2274d038928",
-      "last_updated": "2026-11-30T18:27:42+00:00",
+      "hash": "f8f0b3ceb20460079105cef545a226bb9f87105320eb1b9364f015de0aad60fb",
+      "last_updated": "2026-11-30T21:23:25+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/mods/interface",
       "path": "/docs/en/plugins/mods/interface",
       "section": "docs",
@@ -1685,8 +1685,8 @@
       "title": "Test a mod"
     },
     "plugins__mods__troubleshoot.md": {
-      "hash": "b35f8b1fba21bf465e339689faf5cc29a7db9a25937ec5b3f606e27b1076296e",
-      "last_updated": "2026-11-30T18:27:43+00:00",
+      "hash": "721e3daeb0fc9e49656022075048be42cd173c8b05f0a8469b8fd11ccf7534ef",
+      "last_updated": "2026-11-30T21:23:26+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/mods/troubleshoot",
       "path": "/docs/en/plugins/mods/troubleshoot",
       "section": "docs",
@@ -1975,8 +1975,8 @@
       "title": "Self-hosted environments"
     },
     "server-managed-settings.md": {
-      "hash": "fcc048231667716ffed07fcf633405034a244de2a54021e1a9c498ed7b310c8e",
-      "last_updated": "2026-11-28T21:22:19+00:00",
+      "hash": "d813b97f919444065ba2687bc8364791395a70a34d62aab2e895ace9ec1872c8",
+      "last_updated": "2026-11-30T21:23:35+00:00",
       "original_url": "https://code.claude.com/docs/en/server-managed-settings",
       "path": "/docs/en/server-managed-settings",
       "section": "docs",
@@ -2215,8 +2215,8 @@
       "title": "Run parallel sessions with worktrees"
     },
     "zero-data-retention.md": {
-      "hash": "222e4dce93b485fc76248cecf36ec2dc288b2dd8d2eff3b0fb734091ee45ad56",
-      "last_updated": "2026-11-14T15:22:19+00:00",
+      "hash": "bcf13f22557ea31a30fc228b1c8e85f0a8c9e393838f733db4f98bdeabccfcfc",
+      "last_updated": "2026-11-30T21:23:45+00:00",
       "original_url": "https://code.claude.com/docs/en/zero-data-retention",
       "path": "/docs/en/zero-data-retention",
       "section": "docs",
@@ -2239,7 +2239,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-11-30T18:27:57+00:00",
+  "last_updated": "2026-11-30T21:23:45+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
