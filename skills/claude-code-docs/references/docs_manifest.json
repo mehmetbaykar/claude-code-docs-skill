@@ -1205,8 +1205,8 @@
       "title": "How Claude Code works"
     },
     "interactive-mode.md": {
-      "hash": "a05227e5854b766dc12bdf252df2684c2de39313d3c69d4de123d840f93b4309",
-      "last_updated": "2026-11-23T21:22:55+00:00",
+      "hash": "b82f1d78ef10fd2753126a797748228815e29951c3c041609ce387d9266153e3",
+      "last_updated": "2026-11-30T15:22:48+00:00",
       "original_url": "https://code.claude.com/docs/en/interactive-mode",
       "path": "/docs/en/interactive-mode",
       "section": "docs",
@@ -1395,8 +1395,8 @@
       "title": "Enterprise network configuration"
     },
     "output-styles.md": {
-      "hash": "6fc4a3860acecb98c278a70ed45aa9b615376ca91ec4bde5f1fc50f91bdd8d49",
-      "last_updated": "2026-11-23T21:23:00+00:00",
+      "hash": "0ee4eac17c7f0201539a6d01cd6c7b644f667650bd9b6d080e1245f5794480a5",
+      "last_updated": "2026-11-30T15:22:53+00:00",
       "original_url": "https://code.claude.com/docs/en/output-styles",
       "path": "/docs/en/output-styles",
       "section": "docs",
@@ -1575,8 +1575,8 @@
       "title": "Plugin manifest reference"
     },
     "plugins__marketplace-reference.md": {
-      "hash": "95925b4e44edff11f3fc73b51076a44a3144af384d0960c6417daa8973d8d211",
-      "last_updated": "2026-11-28T21:22:09+00:00",
+      "hash": "6668b97dc571511801a9e0177e4a3769a4c2541abf0ebe317f237141efd11c2f",
+      "last_updated": "2026-11-30T15:22:57+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/marketplace-reference",
       "path": "/docs/en/plugins/marketplace-reference",
       "section": "docs",
@@ -1845,8 +1845,8 @@
       "title": "Continue local sessions from any device with Remote Control"
     },
     "routines.md": {
-      "hash": "60c0a79293c4be152cbb5f286343fb236fe8788d311302ce9498fc6b8f9a87e8",
-      "last_updated": "2026-11-29T00:45:22+00:00",
+      "hash": "351a7eb5d49727db10be6e5beca5483592fdebf71e04ab591519fe2b9792c163",
+      "last_updated": "2026-11-30T15:23:04+00:00",
       "original_url": "https://code.claude.com/docs/en/routines",
       "path": "/docs/en/routines",
       "section": "docs",
@@ -2005,8 +2005,8 @@
       "title": "Example settings files"
     },
     "settings-reference.md": {
-      "hash": "0d0f853322cecfa73bf21770bde0e21df22b79698f831581ad5915afa16eceea",
-      "last_updated": "2026-11-30T03:28:49+00:00",
+      "hash": "78beefce9413b5414df85ec882a291ef87e2447acb74bd611cf3b25648880025",
+      "last_updated": "2026-11-30T15:23:08+00:00",
       "original_url": "https://code.claude.com/docs/en/settings-reference",
       "path": "/docs/en/settings-reference",
       "section": "docs",
@@ -2239,7 +2239,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-11-30T03:28:54+00:00",
+  "last_updated": "2026-11-30T15:23:13+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
