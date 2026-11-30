@@ -695,8 +695,8 @@
       "title": "Claude Code on Claude Platform on AWS"
     },
     "claude-projects.md": {
-      "hash": "b99260080a6f61a6f49c0379152d57a40b09f5abdbdfc2218b523381f5ca619a",
-      "last_updated": "2026-11-28T21:21:45+00:00",
+      "hash": "64a4bcec1620f14402e033047e187ca934a1113dcd4fdb916972e4784640096f",
+      "last_updated": "2026-11-30T18:27:16+00:00",
       "original_url": "https://code.claude.com/docs/en/claude-projects",
       "path": "/docs/en/claude-projects",
       "section": "docs",
@@ -995,8 +995,8 @@
       "title": "Claude Code Desktop in WSL"
     },
     "desktop.md": {
-      "hash": "a2f1b3921f346dce9a0964d036e37ce968dd4cd063fd99ea3a2a98e939ffba16",
-      "last_updated": "2026-11-30T03:28:22+00:00",
+      "hash": "705e6e6c256ea4b61760dc8490504e1dcd8f832f5ff7c682ec926feacbef8306",
+      "last_updated": "2026-11-30T18:27:23+00:00",
       "original_url": "https://code.claude.com/docs/en/desktop",
       "path": "/docs/en/desktop",
       "section": "docs",
@@ -1015,8 +1015,8 @@
       "title": "Development containers"
     },
     "env-vars.md": {
-      "hash": "6825e18e46ae46b391e846e40db74b273a8fd393537f4440be1e196f6bb0ad7e",
-      "last_updated": "2026-11-28T21:21:54+00:00",
+      "hash": "d1c96f3f2771d360bf7080f3e5c8d81c067756d644d9a0044c1c09f65dbcdb76",
+      "last_updated": "2026-11-30T18:27:25+00:00",
       "original_url": "https://code.claude.com/docs/en/env-vars",
       "path": "/docs/en/env-vars",
       "section": "docs",
@@ -1475,8 +1475,8 @@
       "title": "Recommend your plugin from your CLI"
     },
     "plugins__cli-reference.md": {
-      "hash": "059cfa4b8e952fb6fe23df669f44adf6f9913730ea580fa99199af79ae211363",
-      "last_updated": "2026-11-28T21:22:06+00:00",
+      "hash": "35c8ee6976bff6a2d732077e415cebf00219a02804d842d0407fd76080189371",
+      "last_updated": "2026-11-30T18:27:37+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/cli-reference",
       "path": "/docs/en/plugins/cli-reference",
       "section": "docs",
@@ -1595,8 +1595,8 @@
       "title": "Measure plugin cost and usage"
     },
     "plugins__mods__admin.md": {
-      "hash": "78745237b79621f3e3180db946794cd88a9e6e227af315ef4f5d2485495cdb6c",
-      "last_updated": "2026-11-24T21:22:33+00:00",
+      "hash": "e8989dd0cfb512fa8f4df766e7719fc7dd425c7f722e889285ceb0a4de9f44c8",
+      "last_updated": "2026-11-30T18:27:40+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/mods/admin",
       "path": "/docs/en/plugins/mods/admin",
       "section": "docs",
@@ -1605,8 +1605,8 @@
       "title": "Manage mods for your organization"
     },
     "plugins__mods__api.md": {
-      "hash": "37c9f7738e3c0e9aa8d9c8bbf02df9e0ac45460f843a7570c9ed152cec07fa9f",
-      "last_updated": "2026-11-28T21:22:09+00:00",
+      "hash": "fa03f10adaf6be2c426228fd826a206f3f705f99e2c173f7eb05a1345ec704bd",
+      "last_updated": "2026-11-30T18:27:41+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/mods/api",
       "path": "/docs/en/plugins/mods/api",
       "section": "docs",
@@ -1615,8 +1615,8 @@
       "title": "Use the mods API"
     },
     "plugins__mods__create.md": {
-      "hash": "805b233182f3eeea3cc5695e634637974a41aa6d01b991a34df4ad74ca9b6278",
-      "last_updated": "2026-11-25T03:26:43+00:00",
+      "hash": "6c60bcedaf6bb3dba63e68944615c211773d60f9ed3108c5e5f65764a95e2077",
+      "last_updated": "2026-11-30T18:27:41+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/mods/create",
       "path": "/docs/en/plugins/mods/create",
       "section": "docs",
@@ -1625,8 +1625,8 @@
       "title": "Create a mod"
     },
     "plugins__mods__events.md": {
-      "hash": "6fbb42b3e324d37449d0d72080ef8f7f73a3bac6991fc82ecab8803bfb9ef5d3",
-      "last_updated": "2026-11-28T21:22:10+00:00",
+      "hash": "81039425d01f2b4d76eb697ba1a8afb7282b9cb4dc77ff83e6380be23202181f",
+      "last_updated": "2026-11-30T18:27:41+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/mods/events",
       "path": "/docs/en/plugins/mods/events",
       "section": "docs",
@@ -1635,8 +1635,8 @@
       "title": "React to events with a mod"
     },
     "plugins__mods__gallery.md": {
-      "hash": "7004451c0438f4d4a13c2877bcab1820923a519850dcccd68397e2233d12d419",
-      "last_updated": "2026-11-23T21:23:05+00:00",
+      "hash": "d9bae88a6221cac27b9252f846a0f4aa414588672cf958edf7b67afce8a56eb8",
+      "last_updated": "2026-11-30T18:27:42+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/mods/gallery",
       "path": "/docs/en/plugins/mods/gallery",
       "section": "docs",
@@ -1645,8 +1645,8 @@
       "title": "Interface gallery for mods"
     },
     "plugins__mods__interface.md": {
-      "hash": "507238bcabd1d7f86b4027ae8950ff88d5431f136941ef9718ab19feb98f4986",
-      "last_updated": "2026-11-29T00:45:18+00:00",
+      "hash": "d85a7c48c3df3f2218c37c4c8f7afa82c21762efa2fe8416f675d2274d038928",
+      "last_updated": "2026-11-30T18:27:42+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/mods/interface",
       "path": "/docs/en/plugins/mods/interface",
       "section": "docs",
@@ -1655,8 +1655,8 @@
       "title": "Draw in the interface with a mod"
     },
     "plugins__mods__overview.md": {
-      "hash": "4bf0c8e38e82402a268bc24bbcb31a8720f38e4d81c8d6448fc6462b0a992529",
-      "last_updated": "2026-11-25T03:26:44+00:00",
+      "hash": "298207745d8833901c3097b0d9eec9eaefbfe95e2ab47ef16efcd71871aff879",
+      "last_updated": "2026-11-30T18:27:42+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/mods/overview",
       "path": "/docs/en/plugins/mods/overview",
       "section": "docs",
@@ -1665,8 +1665,8 @@
       "title": "Mods overview"
     },
     "plugins__mods__reference.md": {
-      "hash": "ddba07e3173ab76ac39432b46acd2aa472e62efae4ecc0c8f7e72263a8058f90",
-      "last_updated": "2026-11-28T21:22:11+00:00",
+      "hash": "65e6407686b4bdb66df7b022e5bf096380502ba1b1ea2d407afe452747acf163",
+      "last_updated": "2026-11-30T18:27:42+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/mods/reference",
       "path": "/docs/en/plugins/mods/reference",
       "section": "docs",
@@ -1675,8 +1675,8 @@
       "title": "Mods reference"
     },
     "plugins__mods__test.md": {
-      "hash": "6a2e51dccd0933f9d074a2b8c84765f64f4953672225fa899386e9fad11a3999",
-      "last_updated": "2026-11-25T03:26:45+00:00",
+      "hash": "11e70049c4176fc64293853e4de213e2767429aed220041879f205adf1db1c0e",
+      "last_updated": "2026-11-30T18:27:43+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/mods/test",
       "path": "/docs/en/plugins/mods/test",
       "section": "docs",
@@ -1685,8 +1685,8 @@
       "title": "Test a mod"
     },
     "plugins__mods__troubleshoot.md": {
-      "hash": "ab32826f7639298329e40601801b4082ac7157dc340c9812b88a1fbe6d692104",
-      "last_updated": "2026-11-25T03:26:45+00:00",
+      "hash": "b35f8b1fba21bf465e339689faf5cc29a7db9a25937ec5b3f606e27b1076296e",
+      "last_updated": "2026-11-30T18:27:43+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/mods/troubleshoot",
       "path": "/docs/en/plugins/mods/troubleshoot",
       "section": "docs",
@@ -1995,8 +1995,8 @@
       "title": "Manage sessions"
     },
     "settings-example.md": {
-      "hash": "80a6dc4c21506f79e699bb4ffbffe19dbf544264fe20d4aafabc984a3b7d0339",
-      "last_updated": "2026-11-25T06:33:23+00:00",
+      "hash": "1d0bf04928edcda618920cdd571bc2e5b96354c4e8b1d2ffce67282c4789e62c",
+      "last_updated": "2026-11-30T18:27:51+00:00",
       "original_url": "https://code.claude.com/docs/en/settings-example",
       "path": "/docs/en/settings-example",
       "section": "docs",
@@ -2065,8 +2065,8 @@
       "title": "Get a pull request ready with /ship and /steward"
     },
     "skills.md": {
-      "hash": "838c6a22588e85e31a8c6443eb837ce517a7d8c241f82abeb54d6629ee64e81c",
-      "last_updated": "2026-11-29T00:45:28+00:00",
+      "hash": "3152e1ee91d196232aceeeedd715302ab44dad54633e7bb19aa6a2fc9a90ed60",
+      "last_updated": "2026-11-30T18:27:53+00:00",
       "original_url": "https://code.claude.com/docs/en/skills",
       "path": "/docs/en/skills",
       "section": "docs",
@@ -2105,8 +2105,8 @@
       "title": "Create custom subagents"
     },
     "terminal-config.md": {
-      "hash": "cc2dafe58ed1fc1a8700e109e6b5af3f80b045d4646368fe634bc54588741ef7",
-      "last_updated": "2026-11-23T21:23:17+00:00",
+      "hash": "ebb4d89c02fb7f5943af5696743b9726f4eed82896e9ea74ebb7c532264c63f0",
+      "last_updated": "2026-11-30T18:27:54+00:00",
       "original_url": "https://code.claude.com/docs/en/terminal-config",
       "path": "/docs/en/terminal-config",
       "section": "docs",
@@ -2135,8 +2135,8 @@
       "title": "Tools reference"
     },
     "troubleshoot-install.md": {
-      "hash": "860089ad1e7f456b4b9db7cbc3555d9c1e22c4d08ec971e094142b2a5d01d340",
-      "last_updated": "2026-11-25T00:43:34+00:00",
+      "hash": "35253632de89780375586710ecdc83b48a0f7f24bf48274a8901603ccc11c5fb",
+      "last_updated": "2026-11-30T18:27:55+00:00",
       "original_url": "https://code.claude.com/docs/en/troubleshoot-install",
       "path": "/docs/en/troubleshoot-install",
       "section": "docs",
@@ -2239,7 +2239,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-11-30T15:23:13+00:00",
+  "last_updated": "2026-11-30T18:27:57+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
