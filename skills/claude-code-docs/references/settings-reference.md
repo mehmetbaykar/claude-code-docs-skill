@@ -455,7 +455,7 @@ Unlike most array settings, this key doesn't merge across settings files: the hi
 
 Turn [fast mode](https://code.claude.com/docs/en/fast-mode.md) on for sessions where it's available, for interactive work such as rapid iteration or live debugging where you want speed at a higher cost per token. You don't usually edit this key yourself. Running `/fast` writes `fastMode: true` to `~/.claude/settings.json`, and running it again to turn fast mode off removes the key.
 
-On the Anthropic API, only Fable 5.2, Opus 5.5, and Opus 5 support fast mode. Running `/fast` from an unsupported model other than Opus 4.8 switches you to Opus. See [Switch models while fast mode is on](https://code.claude.com/docs/en/fast-mode.md#switch-models-while-fast-mode-is-on). On Google Cloud's Agent Platform, [`/fast` switches you to Fable 5.2](https://code.claude.com/docs/en/fast-mode#use-fast-mode-on-agent-platform) instead and doesn't write this key, and Claude Code ignores a saved `true`.
+On the Anthropic API, Fable 5.2, Opus 5.5, and Opus 5 support fast mode. Running `/fast` from an unsupported model other than Opus 4.8 switches you to Opus. See [Switch models while fast mode is on](https://code.claude.com/docs/en/fast-mode.md#switch-models-while-fast-mode-is-on). On Google Cloud's Agent Platform, [`/fast` switches you to Fable 5.2](https://code.claude.com/docs/en/fast-mode#use-fast-mode-on-agent-platform) instead and doesn't write this key, and Claude Code ignores a saved `true`.
 
 * **Scope**: [`Any file`](#scopes)
 * **Type**: Boolean
@@ -4254,11 +4254,13 @@ Lock the `mcp` surface. Claude Code stops loading MCP servers from `~/.claude.js
 
 ### `enabledPlugins`
 
-Turn individual [plugins](https://code.claude.com/docs/en/plugins/overview.md) on or off, keyed by `plugin-name@marketplace-name`. A plugin with no entry at any scope falls back to its [`defaultEnabled`](https://code.claude.com/docs/en/plugins/manifest-reference#fields) value. When you enable or disable a plugin with `/plugin` or `claude plugin enable`, Claude Code writes this key for you.
+Turn individual [plugins](https://code.claude.com/docs/en/plugins/overview.md) on or off, keyed by `plugin-name@marketplace-name`.
+
+A marketplace plugin with no entry at any scope stays off, and when you install one, Claude Code writes its entry from [`defaultEnabled`](https://code.claude.com/docs/en/plugins/manifest-reference#defaultenabled). For a plugin loaded another way, such as with `--plugin-dir`, see [how each plugin origin turns on or off](https://code.claude.com/docs/en/plugins/loading.md#find-where-a-plugin-came-from). When you enable or disable a plugin with `/plugin` or `claude plugin enable`, Claude Code writes this key for you.
 
 * **Scope**: [`Any file`](#scopes)
 * **Type**: object mapping `plugin-name@marketplace-name` to a Boolean
-* **Default**: unset, so each plugin follows its `defaultEnabled` value
+* **Default**: unset
 
 This example enables two plugins from the `team-tools` marketplace and disables one from `personal`:
 
