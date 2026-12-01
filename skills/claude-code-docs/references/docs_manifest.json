@@ -755,8 +755,8 @@
       "title": "Configure cloud environments"
     },
     "code-mode.md": {
-      "hash": "c1efa6bb5e0798d84ceb259c88ed458afcfebe4678fc79f0c19039097c588305",
-      "last_updated": "2026-12-01T03:34:35+00:00",
+      "hash": "1b0842b970f5b1bd81e50eeba7e70b7b296ae8cd168796360cf34d3e45f1b988",
+      "last_updated": "2026-12-01T15:28:16+00:00",
       "original_url": "https://code.claude.com/docs/en/code-mode",
       "path": "/docs/en/code-mode",
       "section": "docs",
@@ -1375,8 +1375,8 @@
       "title": "Model configuration"
     },
     "monitoring-usage.md": {
-      "hash": "57216dab3c156badf0628c7a5881c68081b96c6cc0ce97d5879e2d5d53de910c",
-      "last_updated": "2026-11-28T21:22:03+00:00",
+      "hash": "b9faecccc59f8ff48e709f2f2196720914186acae36c21ba31f8870c9b113b68",
+      "last_updated": "2026-12-01T15:28:35+00:00",
       "original_url": "https://code.claude.com/docs/en/monitoring-usage",
       "path": "/docs/en/monitoring-usage",
       "section": "docs",
@@ -2239,7 +2239,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-01T12:38:28+00:00",
+  "last_updated": "2026-12-01T15:29:00+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
