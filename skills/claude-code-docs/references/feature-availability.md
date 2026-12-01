@@ -70,7 +70,7 @@ These features work in the local CLI but depend on a server-side capability that
 | Feature | Claude subscription | Anthropic Console | Amazon Bedrock | Claude Platform on AWS | Google Cloud (Anthropic managed) | Google Cloud (Google managed) | Microsoft Foundry |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Web search](https://code.claude.com/docs/en/tools-reference.md#websearch-tool-behavior) | ✓ | ✓ | ✗ | ✓ | ✓ | See note [1](#fn1) | ✓ |
-| [Fast mode](https://code.claude.com/docs/en/fast-mode.md) | ✓ ([Owner-enabled](https://code.claude.com/docs/en/fast-mode.md#enable-fast-mode-for-your-organization) on Team and Enterprise) | ✓ (Opus 5 and 4.8 need provisioning) | ✗ | ✗ | ✗ | ✓ ([Fable 5.2, with conditions](https://code.claude.com/docs/en/fast-mode.md#use-fast-mode-on-agent-platform)) | ✗ |
+| [Fast mode](https://code.claude.com/docs/en/fast-mode.md) | ✓ ([Owner-enabled](https://code.claude.com/docs/en/fast-mode.md#enable-fast-mode-for-your-organization) on Team and Enterprise) | ✓ (Opus 5 needs provisioning) | ✗ | ✗ | ✗ | ✓ ([Fable 5.2, with conditions](https://code.claude.com/docs/en/fast-mode.md#use-fast-mode-on-agent-platform)) | ✗ |
 | [Auto mode](https://code.claude.com/docs/en/auto-mode-config.md) | ✓ | ✓ | See note [2](#fn2) | ✓ | ✓ | See note [2](#fn2) | See note [2](#fn2) |
 | [Advisor](https://code.claude.com/docs/en/advisor.md) | ✓ | ✓ | ✗ | ✓ (Claude Code v2.1.300 or later) | ✓ (Claude Code v2.1.300 or later) | ✗ | ✗ |
 | [Code Mode](https://code.claude.com/docs/en/code-mode.md) | ✓ (experimental, [requirements apply](https://code.claude.com/docs/en/code-mode.md#requirements)) | ✓ (experimental, [requirements apply](https://code.claude.com/docs/en/code-mode.md#requirements)) | ✓ (experimental, [requirements apply](https://code.claude.com/docs/en/code-mode.md#requirements)) | ✓ (experimental, [requirements apply](https://code.claude.com/docs/en/code-mode.md#requirements)) | ✓ (experimental, [requirements apply](https://code.claude.com/docs/en/code-mode.md#requirements)) | ✓ (experimental, [requirements apply](https://code.claude.com/docs/en/code-mode.md#requirements)) | ✓ (experimental, [requirements apply](https://code.claude.com/docs/en/code-mode.md#requirements)) |
@@ -181,7 +181,7 @@ Each tab lists what is unavailable or partially supported on that provider, with
 >
 > **Not available:** all [features that require a Claude subscription](#features-that-require-a-claude-subscription).
 >
-> Everything in [CLI capabilities that vary by provider](#cli-capabilities-that-vary-by-provider) is available, except that [fast mode](https://code.claude.com/docs/en/fast-mode.md) with Claude Opus 5 or Claude Opus 4.8 requires [provisioned access](https://code.claude.com/docs/en/fast-mode.md#enable-fast-mode-for-your-organization). [Server-managed settings](https://code.claude.com/docs/en/server-managed-settings.md) that you configure in a claude.ai Team or Enterprise organization don't reach a session that authenticates with a Console API key. See [Platform availability](https://code.claude.com/docs/en/server-managed-settings.md#platform-availability) for how to cover those sessions.
+> Everything in [CLI capabilities that vary by provider](#cli-capabilities-that-vary-by-provider) is available, except that [fast mode](https://code.claude.com/docs/en/fast-mode.md) with Claude Opus 5 requires [provisioned access](https://code.claude.com/docs/en/fast-mode.md#enable-fast-mode-for-your-organization). [Server-managed settings](https://code.claude.com/docs/en/server-managed-settings.md) that you configure in a claude.ai Team or Enterprise organization don't reach a session that authenticates with a Console API key. See [Platform availability](https://code.claude.com/docs/en/server-managed-settings.md#platform-availability) for how to cover those sessions.
 >
 > **Partial support:**
 >
@@ -201,7 +201,7 @@ In Enterprise organizations with the [HIPAA configuration](https://code.claude.c
 | [Channels](https://code.claude.com/docs/en/channels.md) | ✓ | ✓ | ✓ | Admin-enabled | Admin-enabled |
 | [Skills from MCP servers](https://code.claude.com/docs/en/mcp.md#requirements-for-skills-from-mcp-servers) | ✓ | ✓ | ✓ | Admin-enabled | Admin-enabled |
 | [Computer use](https://code.claude.com/docs/en/computer-use.md) | ✓ | ✓ | ✓ | ✗ | ✗ |
-| Dispatch ([Desktop](https://code.claude.com/docs/en/desktop.md#sessions-from-dispatch)) | Not available to new users | Not available to new users | Not available to new users | ✗ | ✗ |
+| Dispatch ([Desktop](https://code.claude.com/docs/en/desktop.md#sessions-from-dispatch)) | Not available to new users | Not available to new users | Not available to new users | Not available to new users | Not available to new users |
 | [Code Review](https://code.claude.com/docs/en/code-review.md) | ✗ | ✗ | ✗ | ✓ | ✓ |
 | [PR Steward](https://code.claude.com/docs/en/pr-steward.md) | ✗ | ✗ | ✗ | ✓ | ✓ |
 | [Claude Approvals](https://code.claude.com/docs/en/approvals.md) | ✗ | ✗ | ✗ | ✓ | ✓ |

@@ -10,10 +10,10 @@ path: /docs/en/claude-projects
 
 > [!NOTE]
 >
-> Projects are in public beta on Pro, Max, Ultra, Team, and Enterprise plans. Look for **Projects** in the sidebar at [claude.ai/code](https://claude.ai/code) or in the Code tab of the [desktop app](https://code.claude.com/docs/en/desktop.md), directly or under **More**.
+> Projects are in public beta on Pro, Max, Ultra, Team, and Enterprise plans. Look for the **Projects** item in the sidebar at [claude.ai/code](https://claude.ai/code) or in the Code tab of the [desktop app](https://code.claude.com/docs/en/desktop.md). If you don't see it there, open the **More** menu.
 >
-> * **Pro, Max, and Ultra**: Projects are rolling out gradually. If **Projects** is missing, [join the waitlist](https://claude.com/form/projects).
-> * **Team and Enterprise**: if **Projects** is missing, ask an [Owner](https://code.claude.com/docs/en/server-managed-settings.md#access-control) to [turn Projects on](#turn-projects-on-for-your-organization). If you see "Project coordinator is off for your organization" or "Projects aren't available to you right now", do the same. If you're on a custom role, ask the Owner to check [the permissions your role needs](#give-custom-roles-access-to-projects).
+> * **Pro, Max, and Ultra**: Projects are rolling out gradually. If you don't see the **Projects** item, [join the waitlist](https://claude.com/form/projects).
+> * **Team and Enterprise**: if you don't see the **Projects** item, ask an [Owner](https://code.claude.com/docs/en/server-managed-settings.md#access-control) to [turn Projects on](#turn-projects-on-for-your-organization). If you see "Project coordinator is off for your organization" or "Projects aren't available to you right now", do the same. If you're on a custom role, ask the Owner to check [the permissions your role needs](#give-custom-roles-access-to-projects).
 > * **Enterprise Standard and Chat seats**: select **Projects** in the sidebar at [claude.ai](https://claude.ai). Your seat doesn't include Claude Code, so the Code tab isn't available to you.
 >
 > To run work in parallel without Projects, see [Run agents in parallel](https://code.claude.com/docs/en/agents.md).
@@ -60,7 +60,7 @@ A project uses your plan faster than a single session does. [Usage and cost](#us
 
 A project is one coordinating conversation with Claude plus the threads it starts to do the work. These are its parts:
 
-* **The project conversation**: one long-running session where Claude acts as coordinator. It takes what you send, decides what becomes a thread, and keeps track of every thread it started. It sees what threads report back, not every step they take.
+* **The project conversation**: one long-running session where Claude acts as the Project coordinator. In that role, Claude takes what you send, decides what becomes a thread, and keeps track of every thread it started. It sees what threads report back, not every step they take.
 * **Threads**: the workers. Each is a separate session with its own context window that does one piece of work and reports back to the conversation when it finishes. A cloud thread works on its own branch and opens a pull request when the work calls for one.
 * **What every cloud thread starts with**:
   * The project's repositories and files, plus its [instructions and memory](#give-a-project-standing-context)
@@ -88,8 +88,9 @@ Either way, [check the prerequisites](#check-the-prerequisites) first.
 
 Before you create a project, check your plan, your GitHub setup, and what the work needs to reach:
 
-* **Plan**: you're on Pro, Max, Ultra, or Team, or on an Enterprise seat other than **Lite**. **Projects** shows in your sidebar, directly or under **More**. Select **Projects** and check that the page has a **New project** button.
-  * **Team and Enterprise**: an Owner has to [turn Projects on for your organization](#turn-projects-on-for-your-organization) first. On the **Projects** page in claude.ai chat or Cowork, a **New project** button isn't a sign that Projects are on, because it also creates [classic projects](#classic-projects). To check, open [claude.ai/code/projects/browse](https://claude.ai/code/projects/browse) in a browser. That page opens on Enterprise **Standard** and **Chat** seats too. If it doesn't have a **New project** button, ask an Owner.
+* **Plan**: you're on a Pro, Max, Ultra, or Team plan, or you have an Enterprise seat other than **Lite**. Then check that you see a **New project** button:
+  * **Pro, Max, and Ultra**: at claude.ai/code or in the desktop app's Code tab, select **Projects** in the sidebar and look for the button. If you don't see the **Projects** item there or in the sidebar's **More** menu, [join the waitlist](https://claude.com/form/projects).
+  * **Team and Enterprise**: an Owner has to [turn Projects on for your organization](#turn-projects-on-for-your-organization) first. On the **Projects** page in claude.ai chat or Cowork, a **New project** button isn't a sign that Projects are on, because it also creates [classic projects](#classic-projects). To check, open [claude.ai/code/projects/browse](https://claude.ai/code/projects/browse) in a browser. That page opens on Enterprise **Standard** and **Chat** seats too. If you don't see the **New project** button there, ask an Owner.
 * **GitHub, if the project will work on code**: your code is on github.com rather than GitHub Enterprise Server, GitLab, or Bitbucket. Your connected GitHub account has push access to the repository, and the Claude GitHub App is installed on it. [Set up GitHub access](#set-up-github-access) has the steps.
 * **Network access, secrets, and tools**: for cloud threads, these come from the project's [cloud environment](#choose-an-environment-for-threads). The default environment already reaches [common package registries](https://code.claude.com/docs/en/cloud-environments.md#default-allowed-domains), so check this only if the work needs other domains, a secret, or a tool that isn't preinstalled. If the work needs an MCP server, check that it shows as connected in your [claude.ai connectors](https://claude.ai/customize/connectors).
 
@@ -99,7 +100,7 @@ Starting a project from scratch means opening the **New project** dialog, naming
 
 **1. Open Projects**
 
-At [claude.ai/code](https://claude.ai/code) or in the Code tab of the desktop app, select **Projects** in the left sidebar, or under **More** there. In a browser you can also go straight to [claude.ai/code/projects/browse](https://claude.ai/code/projects/browse). Then select **New project**.
+At [claude.ai/code](https://claude.ai/code) or in the Code tab of the desktop app, select **Projects** in the left sidebar. If you don't see it there, open the **More** menu and select **Projects**. In a browser you can also go straight to [claude.ai/code/projects/browse](https://claude.ai/code/projects/browse). Then select **New project**.
 
 **2. Fill in the New project dialog**
 
@@ -108,7 +109,7 @@ Scope the project to one stream of work you'll keep adding to, such as everythin
 * **Name**: how the project appears in the **Projects** list.
 * **What do you want to work on?** (optional): one line that becomes the project's goal, such as "Hold p95 API latency under 200 ms". Claude in the conversation works toward it. Without a goal, Claude works from the tasks you send, and you can add a goal later in **Project settings > General**.
 * **Context** (optional): the GitHub repositories this project works on, plus any files, folders, or Google Drive folders threads should read. Click **+** for each. Add the repositories most tasks need rather than every one the work might touch; [Decide which repositories to add](#decide-which-repositories-to-add) covers the choice, and you can add more later in **Project settings > Environment**.
-* **Project coordinator**: a toggle that appears when you open the dialog from **Projects** in the [claude.ai](https://claude.ai) sidebar. Leave it on. If you turn it off, you create a [classic project](#classic-projects).
+* **Project coordinator**: if you see this toggle, leave it on. If you turn it off, you create a [classic project](#classic-projects).
 
 Standing rules for how threads should work go in [project instructions](#give-a-project-standing-context), which you set after the project exists.
 
@@ -132,7 +133,7 @@ If a cloud session you started yourself is doing work that belongs in a project,
 * Choose **Continue as new project** to create a new project from the session. The project opens, and Claude reads the session and posts **Setup recommendations** in the project conversation for you to confirm. The original session stays in your session list. If it was in the middle of a turn it keeps running, so stop it yourself if you don't want both working at once.
 * Choose one of your existing projects to bring the session's work into that project. That project opens, and a message sent on your behalf asks Claude to read the session and pick up where it left off. The original session stays in your session list, unchanged.
 
-A session on your own machine gets the same sidebar menu at claude.ai/code once you connect it through [Remote Control](https://code.claude.com/docs/en/remote-control.md#start-a-remote-control-session). From a project, Claude can't read the transcript of a session that connected while [**Require trusted devices**](https://code.claude.com/docs/en/remote-control.md#trusted-devices) was on for your account. If that setting is off:
+A session on your own machine gets the same sidebar menu at claude.ai/code once you connect it through [Remote Control](https://code.claude.com/docs/en/remote-control.md#start-a-remote-control-session). From a project, Claude can't read the transcript of a session that connected while the [**Require trusted devices**](https://code.claude.com/docs/en/remote-control.md#trusted-devices) setting was on for your account. If that setting is off:
 
 1. If the session isn't connected yet, run `/remote-control` in it. If it connected while that setting was on, disconnect it and connect it again first.
 2. In a browser, find the session's row in the sidebar at [claude.ai/code](https://claude.ai/code), open its menu, and pick from the same submenu.
@@ -174,7 +175,7 @@ Before you send a new project a batch of work, set it up so the first threads co
 
 1. [Write project instructions](#write-project-instructions): the brief every thread starts from, such as which branch to target, how a thread checks its work, and what needs your go-ahead.
 2. Send one small piece of the real work, or start one of the threads Claude suggested if it offered any, and open the thread when it finishes to see how it reports back and what it did on its branch. If it assumed something wrong or couldn't reach what it needed, [Threads guessed or stalled instead of asking](#threads-guessed-or-stalled-instead-of-asking) covers where to fix that.
-3. Check **Threads** in **Project settings > General**, which sets the model and effort for new threads. To use a different model for one task or thread, see [Choose models and let Claude manage context](#choose-models-and-let-claude-manage-context).
+3. Check the model and effort for new threads in the **Threads** setting in **Project settings > General**. To use a different model for one task or thread, see [Choose models and let Claude manage context](#choose-models-and-let-claude-manage-context).
 4. Ask Claude to [propose threads before starting them and to run a few at a time](#tune-how-claude-runs-a-project), and drop those limits once a few threads come back the way you want.
 
 ### Send work and read results
@@ -236,8 +237,8 @@ Click a thread in the conversation or its row in the **Threads** tab to open the
 
 Set the model and [effort level](https://code.claude.com/docs/en/model-config.md#adjust-effort-level) for new threads, and the model for the project conversation, in **Project settings > General**:
 
-* **Threads** sets the model and effort for new threads. To use a different model for one task, ask for it in the task; for a thread already running, use that thread's model picker.
-* **Coordinator** sets the model for Claude in the project conversation.
+* **Threads**: the model and effort for new threads. To use a different model for one task, ask for it in the task; for a thread already running, use that thread's model picker.
+* **Coordinator**: the model for Claude in the project conversation.
 
 You don't manage context windows in a project. Threads compact automatically, and the conversation works from recent messages, recent threads, and project memory rather than its full history. Put anything Claude should remember in [project memory](#give-a-project-standing-context). If one thread outgrows its context, it shows [Claude ran out of context on this turn](#context-limit).
 
@@ -431,7 +432,7 @@ To turn Projects on for a Team or Enterprise organization, an [Owner](https://co
 
 **1. Turn on Cloud sessions**
 
-Go to [**Organization settings > Claude Code**](https://claude.ai/admin-settings/claude-code) and turn on **Cloud sessions**.
+Go to [**Organization settings > Claude Code**](https://claude.ai/admin-settings/claude-code) and turn on the **Cloud sessions** setting.
 
 **2. Turn on Chat and Cowork unified**
 
@@ -439,7 +440,7 @@ Go to [**Organization settings > Capabilities**](https://claude.ai/admin-setting
 
 **3. Turn on Project coordinator**
 
-Go to [**Organization settings > Projects**](https://claude.ai/admin-settings/projects) and turn on **Project coordinator**.
+Go to [**Organization settings > Projects**](https://claude.ai/admin-settings/projects) and turn on the **Project coordinator** setting. [Project coordinator](#how-a-project-is-organized) is the role Claude takes in a project.
 
 To confirm Projects are on, go to [claude.ai/code/projects/browse](https://claude.ai/code/projects/browse) and check that it has a **New project** button.
 
@@ -450,7 +451,7 @@ Projects aren't available to some organizations, including those that have:
 * [HIPAA enabled](https://code.claude.com/docs/en/hipaa-setup.md)
 * [Zero Data Retention](https://code.claude.com/docs/en/zero-data-retention.md)
 * Customer-managed encryption keys (CMEK)
-* Some [custom data retention](https://support.claude.com/en/articles/10440198-configure-custom-data-retention-controls-for-enterprise-plans) settings. If yours is one of them, you see "Projects isn't available for organizations with a custom data retention period" when you turn on **Project coordinator**.
+* Some [custom data retention](https://support.claude.com/en/articles/10440198-configure-custom-data-retention-controls-for-enterprise-plans) settings. If yours is one of them, you see "Projects isn't available for organizations with a custom data retention period" when you turn on the **Project coordinator** setting.
 
 On Enterprise, members need a [seat type](https://support.claude.com/en/articles/13393991-purchase-and-manage-seats-on-enterprise-plans) other than **Lite**, such as **Standard** or **Chat**. To change a member's seat type, go to [**Organization settings > Members**](https://claude.ai/admin-settings/members).
 
@@ -461,9 +462,9 @@ If your Enterprise organization uses [custom roles](https://support.claude.com/e
 * **Chat section**: **Chat**, **Code execution and file creation**, **Chat and Cowork unified**, and **Projects**
 * **Claude Code section**: **Claude Code** and **Claude Code cloud sessions**. A member on a **Standard** or **Chat** seat needs these two permissions too.
 
-When a custom role is missing one of the six, the **Project coordinator** toggle at [**Organization settings > Projects**](https://claude.ai/admin-settings/projects) shows **On for some roles**. To add the missing permissions, select **Edit role access** beside the toggle.
+When a custom role is missing one of the six permissions, you see an **On for some roles** caption beside the **Project coordinator** toggle at [**Organization settings > Projects**](https://claude.ai/admin-settings/projects). To add the missing permissions, select **Edit role access** beside the toggle.
 
-If a role is set to **All generally available**, also turn on **Projects** in that role, because Projects is in beta.
+If a role uses the **All generally available** option, also turn on the **Projects** permission in that role, because Projects are in beta.
 
 ### Members keep classic projects
 
@@ -474,19 +475,19 @@ A member can upgrade a classic project they created, from that project's page. S
 After an upgrade, the member has two projects, the new one and the original:
 
 * **The new project**: has copies of the original's instructions, files, and memory. Its `UPGRADE-NOTES.md` file lists anything that was skipped.
-* **The original**: archived. The member can restore it from its page with **Restore**. The new project stays, and what they added to it isn't copied back.
+* **The original**: archived. The member can restore it from its page with the **Restore** button. The new project stays, and what they added to it isn't copied back.
 
 ### Turn Projects off
 
-To turn Projects off, go to [**Organization settings > Projects**](https://claude.ai/admin-settings/projects) and turn off **Project coordinator**. While it's off, members can still open, read, pause, archive, and delete their projects, but they can't send messages or start threads. In place of the message box, they see a message such as "Project coordinator is off for your organization. Ask your admin to turn it on."
+To turn Projects off, go to [**Organization settings > Projects**](https://claude.ai/admin-settings/projects) and turn off the **Project coordinator** setting. While it's off, members can still open, read, pause, archive, and delete their projects, but they can't send messages or start threads. In place of the message box, they see a message such as "Project coordinator is off for your organization. Ask your admin to turn it on."
 
-[Cloud scheduled tasks](https://code.claude.com/docs/en/routines.md) in a project skip their runs while the **Project coordinator** toggle is off.
+[Cloud scheduled tasks](https://code.claude.com/docs/en/routines.md) in a project skip their runs while the **Project coordinator** setting is off.
 
 #### Stop threads that are already running
 
-When you turn **Project coordinator** off, threads that are already running aren't interrupted. To stop them, ask members to do this:
+When you turn the **Project coordinator** setting off, threads that are already running aren't interrupted. To stop them, ask members to do this:
 
-* **Cloud threads**: [pause their projects](#pause-archive-or-delete-a-project), then resume them after you turn the **Project coordinator** toggle back on.
+* **Cloud threads**: [pause their projects](#pause-archive-or-delete-a-project), then resume them after you turn the **Project coordinator** setting back on.
 * **Threads on their own computer**: [quit the desktop app or `claude remote-control`](#run-a-thread-on-your-own-computer), whichever they connected the folder with.
 
 #### Keep Projects off on a Team plan
@@ -538,7 +539,7 @@ Several Claude Code features let more than one session work at the same time, so
 
 ### Classic projects
 
-A classic project is the earlier kind of project in claude.ai chat and Cowork. It groups conversations and reference files, without threads or a [coordinator](#how-a-project-is-organized). To use or upgrade one, see [What are projects?](https://support.claude.com/en/articles/9517075-what-are-projects). If you're an Owner, see [Members keep classic projects](#members-keep-classic-projects).
+A classic project is the earlier kind of project in claude.ai chat and Cowork. It groups conversations and reference files, without threads or a [Project coordinator](#how-a-project-is-organized). To use or upgrade one, see [What are projects?](https://support.claude.com/en/articles/9517075-what-are-projects). If you're an Owner, see [Members keep classic projects](#members-keep-classic-projects).
 
 ## Limitations
 
