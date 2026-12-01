@@ -695,8 +695,8 @@
       "title": "Claude Code on Claude Platform on AWS"
     },
     "claude-projects.md": {
-      "hash": "e7073114f23f7e0e636547ff0b783234437184a0c468cb9adb5decdbcaebc77f",
-      "last_updated": "2026-12-01T00:58:35+00:00",
+      "hash": "2d7d68c8b84f05e98c263dc7464e476deafc7fd7d056510bc66911a5e740109e",
+      "last_updated": "2026-12-01T06:43:42+00:00",
       "original_url": "https://code.claude.com/docs/en/claude-projects",
       "path": "/docs/en/claude-projects",
       "section": "docs",
@@ -2239,7 +2239,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-01T03:35:11+00:00",
+  "last_updated": "2026-12-01T06:44:19+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
