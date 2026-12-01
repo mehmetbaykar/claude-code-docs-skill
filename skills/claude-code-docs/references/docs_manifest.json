@@ -295,8 +295,8 @@
       "title": "Get structured output from agents"
     },
     "agent-sdk__subagents.md": {
-      "hash": "07ebb71d5f747dad3d147bd9746e9eca150e45db4b09139bada4536ca2d9367c",
-      "last_updated": "2026-11-20T00:39:38+00:00",
+      "hash": "6dc547035cd059f78737e16295b5b20090d630195d09862dce3f3f3849b74388",
+      "last_updated": "2026-12-01T21:27:28+00:00",
       "original_url": "https://code.claude.com/docs/en/agent-sdk/subagents",
       "path": "/docs/en/agent-sdk/subagents",
       "section": "docs",
@@ -695,8 +695,8 @@
       "title": "Claude Code on Claude Platform on AWS"
     },
     "claude-projects.md": {
-      "hash": "2a01bc9b0b1f7a624f92249b53c12896d7a4b85c409b8359c6af591d30cfe1ce",
-      "last_updated": "2026-12-01T18:33:16+00:00",
+      "hash": "0914d2b304df76cb26ce262a9afdbeae19f0e8d5760c6131c79c12bd6c2c11b8",
+      "last_updated": "2026-12-01T21:27:41+00:00",
       "original_url": "https://code.claude.com/docs/en/claude-projects",
       "path": "/docs/en/claude-projects",
       "section": "docs",
@@ -1015,8 +1015,8 @@
       "title": "Development containers"
     },
     "env-vars.md": {
-      "hash": "cff04578548bdbf5a75c766243d09ea22fb4ba54e155e4232a01bc84b6c466de",
-      "last_updated": "2026-12-01T18:33:25+00:00",
+      "hash": "6775ccb4f504ce70ba3405706a597378e5af24e5d8628a6a5412cd06c5e66bf2",
+      "last_updated": "2026-12-01T21:27:52+00:00",
       "original_url": "https://code.claude.com/docs/en/env-vars",
       "path": "/docs/en/env-vars",
       "section": "docs",
@@ -1025,8 +1025,8 @@
       "title": "Environment variables"
     },
     "errors.md": {
-      "hash": "ea0edacff77b3bf03aa00a4f236deb1d91e7726d8418d496a74465aa288a04bb",
-      "last_updated": "2026-12-01T03:34:42+00:00",
+      "hash": "2c502d45b0230813766255314bed69c9ea9b314ec8e92e8cad7e7b22dbbf067b",
+      "last_updated": "2026-12-01T21:27:52+00:00",
       "original_url": "https://code.claude.com/docs/en/errors",
       "path": "/docs/en/errors",
       "section": "docs",
@@ -1035,8 +1035,8 @@
       "title": "Error reference"
     },
     "fast-mode.md": {
-      "hash": "fcd60e2ff9946762403fedbe254d58f5c5f86302fd9916e7147bf8d69831bb60",
-      "last_updated": "2026-12-01T18:33:25+00:00",
+      "hash": "cdc3bb6a1ec5bb613874f4a072f18c141d6020fed0c0d411fedd72eaaf2ee063",
+      "last_updated": "2026-12-01T21:27:53+00:00",
       "original_url": "https://code.claude.com/docs/en/fast-mode",
       "path": "/docs/en/fast-mode",
       "section": "docs",
@@ -1175,8 +1175,8 @@
       "title": "Set up Claude Code (local mode) for a HIPAA-ready organization"
     },
     "hooks-guide.md": {
-      "hash": "bc92f842b6e1267d58a0a73287121506ff491e9539704b6f64034edf6275f634",
-      "last_updated": "2026-12-01T00:58:48+00:00",
+      "hash": "08de6ee81ce0379ac74eb3764e6448e67eb254e07fb4189aa97095fb0bb625ae",
+      "last_updated": "2026-12-01T21:27:57+00:00",
       "original_url": "https://code.claude.com/docs/en/hooks-guide",
       "path": "/docs/en/hooks-guide",
       "section": "docs",
@@ -1185,8 +1185,8 @@
       "title": "Automate actions with hooks"
     },
     "hooks.md": {
-      "hash": "3dc7244dc73692531ee0ec0d3be5eeaf73037ce5e6e975e6c4feff7354b3ebe9",
-      "last_updated": "2026-12-01T00:58:48+00:00",
+      "hash": "4d44362744c0a23304d9bbd30639f7de4c34b1c97934a0a3915f4abd1f27aee3",
+      "last_updated": "2026-12-01T21:27:57+00:00",
       "original_url": "https://code.claude.com/docs/en/hooks",
       "path": "/docs/en/hooks",
       "section": "docs",
@@ -1555,8 +1555,8 @@
       "title": "Install and manage plugins"
     },
     "plugins__loading.md": {
-      "hash": "7b55cf291e76f751fe36109478d8e934ed14628db732eba1fc272cf051e28259",
-      "last_updated": "2026-11-25T00:43:17+00:00",
+      "hash": "19804913de416de1c4bbb2667d0b53a4c151088a29cb736709589e4c1af87e94",
+      "last_updated": "2026-12-01T21:28:09+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/loading",
       "path": "/docs/en/plugins/loading",
       "section": "docs",
@@ -1565,8 +1565,8 @@
       "title": "Plugin loading reference"
     },
     "plugins__manifest-reference.md": {
-      "hash": "9e194fb93545e521d16d5c936d49777f475f3f6cb1b65302b0d3256cfc918d7d",
-      "last_updated": "2026-12-01T03:34:55+00:00",
+      "hash": "ebfcfcc4712122a675cac03b37bfd9517504d0aecd54fc9e6d2b64f0798f46e2",
+      "last_updated": "2026-12-01T21:28:10+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/manifest-reference",
       "path": "/docs/en/plugins/manifest-reference",
       "section": "docs",
@@ -1835,8 +1835,8 @@
       "title": "Quickstart"
     },
     "remote-control.md": {
-      "hash": "6c1b97511ebf068bf533bfcafc4519ac548825ccafca35770b6b153edb28ea4d",
-      "last_updated": "2026-12-01T03:35:02+00:00",
+      "hash": "ab3e7b78558153b896b59140087dfe4ffc916b6ce8ba84891b47c34f9c4ada31",
+      "last_updated": "2026-12-01T21:28:19+00:00",
       "original_url": "https://code.claude.com/docs/en/remote-control",
       "path": "/docs/en/remote-control",
       "section": "docs",
@@ -2005,8 +2005,8 @@
       "title": "Example settings files"
     },
     "settings-reference.md": {
-      "hash": "b061eaa9cd5e16498c90f14d124edbf3e733f29afb5560487afaa619c83c01ca",
-      "last_updated": "2026-12-01T18:33:51+00:00",
+      "hash": "d0abc75835a00d8160ae77edb7bcc009cc06129e61dbb80d621067be598ccbb8",
+      "last_updated": "2026-12-01T21:28:25+00:00",
       "original_url": "https://code.claude.com/docs/en/settings-reference",
       "path": "/docs/en/settings-reference",
       "section": "docs",
@@ -2095,8 +2095,8 @@
       "title": "Customize your status line"
     },
     "sub-agents.md": {
-      "hash": "7bddf09ddf9c50fb4356b1680aec1fd38574a37026577538c3de61cba4db3937",
-      "last_updated": "2026-12-01T00:59:11+00:00",
+      "hash": "c3d7ce6f531664a677efd5780cfb02668905a83cd6e5e5f09f92691215c8e936",
+      "last_updated": "2026-12-01T21:28:27+00:00",
       "original_url": "https://code.claude.com/docs/en/sub-agents",
       "path": "/docs/en/sub-agents",
       "section": "docs",
@@ -2165,8 +2165,8 @@
       "title": "Find bugs with ultrareview"
     },
     "voice-dictation.md": {
-      "hash": "15fd15d19a00483c1808a495c3924232201228e788d6dfa32dd23dc152106381",
-      "last_updated": "2026-11-25T06:33:27+00:00",
+      "hash": "361824425502d9459c4f4e185fc10aa27776f2c7cf230a7f2503ec772a59beed",
+      "last_updated": "2026-12-01T21:28:29+00:00",
       "original_url": "https://code.claude.com/docs/en/voice-dictation",
       "path": "/docs/en/voice-dictation",
       "section": "docs",
@@ -2239,7 +2239,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-01T18:33:56+00:00",
+  "last_updated": "2026-12-01T21:28:31+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
