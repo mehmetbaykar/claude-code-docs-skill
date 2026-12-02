@@ -212,7 +212,6 @@ Invoke this skill with a topic: `/claude-code-docs hooks` in Claude Code or Curs
 - `ship-command-troubleshooting` - [Troubleshoot /ship and /steward](https://code.claude.com/docs/en/ship-command-troubleshooting)
 - `ship-command` - [Get a pull request ready with /ship and /steward](https://code.claude.com/docs/en/ship-command)
 - `skills` - [Extend Claude with skills](https://code.claude.com/docs/en/skills)
-- `slack` - [Claude Code in Slack](https://code.claude.com/docs/en/slack)
 - `statusline` - [Customize your status line](https://code.claude.com/docs/en/statusline)
 - `sub-agents` - [Create custom subagents](https://code.claude.com/docs/en/sub-agents)
 - `terminal-config` - [Configure your terminal for Claude Code](https://code.claude.com/docs/en/terminal-config)

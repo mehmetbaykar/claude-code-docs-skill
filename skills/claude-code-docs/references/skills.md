@@ -865,7 +865,7 @@ For the inverse, where you define a custom subagent that uses skills as referenc
 
 #### Example: Research skill using Explore agent
 
-This skill runs research in a forked Explore agent. The skill content becomes the task, and the agent provides read-only tools optimized for codebase exploration:
+This skill runs research in a forked Explore agent. The skill content becomes the task, and the agent provides tools optimized for codebase exploration:
 
 ```yaml
 ---
