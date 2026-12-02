@@ -835,8 +835,8 @@
       "title": "Code Review"
     },
     "commands.md": {
-      "hash": "09ebaee1d1b842bd792e8ae4293b67fd930dd1e491988c552d646ce3e31543d4",
-      "last_updated": "2026-12-02T00:54:14+00:00",
+      "hash": "ef69b57230c34587bc9cce63b4380b8f2960bf14ceeb8ed6ba4aee342227b717",
+      "last_updated": "2026-12-02T15:27:43+00:00",
       "original_url": "https://code.claude.com/docs/en/commands",
       "path": "/docs/en/commands",
       "section": "docs",
@@ -1015,8 +1015,8 @@
       "title": "Development containers"
     },
     "env-vars.md": {
-      "hash": "6ba37d26c700e3fc3e2d6e6a92159c1a3f632a087c4992224931e5f0df99811e",
-      "last_updated": "2026-12-02T12:38:36+00:00",
+      "hash": "0137cf3be05ea6d55d02f3ec65df7c702ea3b70f1731502569100c900729d641",
+      "last_updated": "2026-12-02T15:27:47+00:00",
       "original_url": "https://code.claude.com/docs/en/env-vars",
       "path": "/docs/en/env-vars",
       "section": "docs",
@@ -1045,8 +1045,8 @@
       "title": "Speed up responses with fast mode"
     },
     "feature-availability.md": {
-      "hash": "198cc26d93c571f2baa6b1705d31622f7e3bd4b8fcb97b33f8d7210456cbff09",
-      "last_updated": "2026-12-02T00:54:19+00:00",
+      "hash": "fea45395a1ff481407450d3a308232feee2c59ea8f3da6fc92ca6a505899fb8b",
+      "last_updated": "2026-12-02T15:27:48+00:00",
       "original_url": "https://code.claude.com/docs/en/feature-availability",
       "path": "/docs/en/feature-availability",
       "section": "docs",
@@ -1185,8 +1185,8 @@
       "title": "Automate actions with hooks"
     },
     "hooks.md": {
-      "hash": "97989a79816b7cfb39a369c12bd721226cf0eb81eee5522bc0654c034e1cb548",
-      "last_updated": "2026-12-02T12:38:40+00:00",
+      "hash": "dc68ccf8a21ba1976e4683443143693441611380f57e1189ecdf56bf4c46bebf",
+      "last_updated": "2026-12-02T15:27:51+00:00",
       "original_url": "https://code.claude.com/docs/en/hooks",
       "path": "/docs/en/hooks",
       "section": "docs",
@@ -2005,8 +2005,8 @@
       "title": "Example settings files"
     },
     "settings-reference.md": {
-      "hash": "8176f4b06f801c95ab814c06eef897b05629e4dce27766507e55207867e121f4",
-      "last_updated": "2026-12-02T12:39:02+00:00",
+      "hash": "347fb08fa5734591112c23bd70ac443a84f30b0c1d4da8a97a77b56115a1b89c",
+      "last_updated": "2026-12-02T15:28:13+00:00",
       "original_url": "https://code.claude.com/docs/en/settings-reference",
       "path": "/docs/en/settings-reference",
       "section": "docs",
@@ -2115,8 +2115,8 @@
       "title": "Enterprise deployment overview"
     },
     "tools-reference.md": {
-      "hash": "6ac2caf13986614b0d13222b4393fd0157a7105ab18152c0009dcd35e2ec1f49",
-      "last_updated": "2026-12-02T00:54:47+00:00",
+      "hash": "949138bd22a235819254c6e7aea9aa8a21192d7a34ebe70957de34249dd1cc66",
+      "last_updated": "2026-12-02T15:28:16+00:00",
       "original_url": "https://code.claude.com/docs/en/tools-reference",
       "path": "/docs/en/tools-reference",
       "section": "docs",
@@ -2229,7 +2229,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-02T12:39:07+00:00",
+  "last_updated": "2026-12-02T15:28:18+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
