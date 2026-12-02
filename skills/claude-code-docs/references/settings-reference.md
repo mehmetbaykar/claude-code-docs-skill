@@ -2324,11 +2324,11 @@ Control what Claude Code loads into context, how it compacts, and where it keeps
 
 ### `autoCompactEnabled`
 
-Have Claude Code [compact the conversation automatically](https://code.claude.com/docs/en/context-window.md#when-your-context-fills-up) when context approaches the limit. Appears in `/config` as **Auto-compact**, and toggling it there writes this key to your user settings.
+Have Claude Code [compact the conversation automatically](https://code.claude.com/docs/en/context-window.md#when-your-context-fills-up) when context approaches the [auto-compact window](#autocompactwindow). Appears in `/config` as **Auto-compact**, and toggling it there writes this key to your user settings.
 
 * **Scope**: [`Any file`](#scopes)
 * **Type**: Boolean
-  * `true`: Claude Code compacts the conversation automatically when context approaches the limit
+  * `true`: Claude Code compacts the conversation automatically when context approaches the auto-compact window
   * `false`: Claude Code doesn't compact automatically
 * **Default**: `true`
 * **Per-session overrides**: [`DISABLE_AUTO_COMPACT`](https://code.claude.com/docs/en/env-vars) turns auto-compact off for one session; whichever of the two turns it off, the other can't turn it back on
@@ -2347,7 +2347,7 @@ Set how full the context window gets before Claude Code [compacts automatically]
 
 * **Scope**: [`Any file`](#scopes)
 * **Type**: number of tokens, at least `100000`. Claude Code caps the value at your model's context window; the [models overview](https://platform.claude.com/docs/en/about-claude/models/overview) lists each model's window
-* **Default**: unset, so Claude Code picks a window tuned for your model
+* **Default**: unset, so Claude Code picks a [window tuned for your model](https://code.claude.com/docs/en/model-config.md#default-auto-compact-thresholds)
 * **Per-session overrides**: [`--autocompact`](https://code.claude.com/docs/en/cli-reference#cli-flags) takes precedence over this key for one session, and [`CLAUDE_CODE_AUTO_COMPACT_WINDOW`](https://code.claude.com/docs/en/env-vars) takes precedence over both unless Claude Code [ignores the variable's value](https://code.claude.com/docs/en/model-config.md#claude_code_auto_compact_window-values)
 
 ```json settings.json
