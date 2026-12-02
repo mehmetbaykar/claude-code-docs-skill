@@ -1525,8 +1525,8 @@
       "title": "Create a Claude Code plugin"
     },
     "plugins__dependencies.md": {
-      "hash": "292778ad0dcaf02b3220def263eb881896f40253092dd7f795b7aba82766b11c",
-      "last_updated": "2026-11-19T21:21:47+00:00",
+      "hash": "6e7461bdec0e90a804cd243f5853c6e8efdb5c3d6545fa9d712e6db98b7d7413",
+      "last_updated": "2026-12-02T06:43:28+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/dependencies",
       "path": "/docs/en/plugins/dependencies",
       "section": "docs",
@@ -1575,8 +1575,8 @@
       "title": "Plugin manifest reference"
     },
     "plugins__marketplace-reference.md": {
-      "hash": "20cc2db0c5890e271f76fdc88229f79cd40adac86478260d9e35a1af6a5ebf15",
-      "last_updated": "2026-12-01T03:34:55+00:00",
+      "hash": "4257b504c5a287587aab50528bf1b44a4c164f52be6a4e8fc0f601bf036bf3ba",
+      "last_updated": "2026-12-02T06:43:30+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/marketplace-reference",
       "path": "/docs/en/plugins/marketplace-reference",
       "section": "docs",
@@ -1715,8 +1715,8 @@
       "title": "Plugins overview"
     },
     "plugins__publish.md": {
-      "hash": "f04b40e53614a1533cdbff171fc4e7249ecaee9d6e1db9c280f43db7564cd0e0",
-      "last_updated": "2026-11-25T00:43:22+00:00",
+      "hash": "ee98f841d1253c567b0bf84cbfa6057537345a6e8eec45c6e83591725d5f1011",
+      "last_updated": "2026-12-02T06:43:33+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/publish",
       "path": "/docs/en/plugins/publish",
       "section": "docs",
@@ -2229,7 +2229,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-02T03:32:44+00:00",
+  "last_updated": "2026-12-02T06:43:45+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
