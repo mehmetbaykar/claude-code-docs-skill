@@ -1975,8 +1975,8 @@
       "title": "Self-hosted environments"
     },
     "server-managed-settings.md": {
-      "hash": "3227b4d112c2e68d0e6ac37da03902aeca4494c036e99bf8014cc67b359ad5f7",
-      "last_updated": "2026-12-02T12:39:01+00:00",
+      "hash": "d853193978f2f700a3c6096bb29e27cced8e69b32f0e22e9118bcc5b12c34820",
+      "last_updated": "2026-12-02T18:35:46+00:00",
       "original_url": "https://code.claude.com/docs/en/server-managed-settings",
       "path": "/docs/en/server-managed-settings",
       "section": "docs",
@@ -2229,7 +2229,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-02T15:28:18+00:00",
+  "last_updated": "2026-12-02T18:35:52+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
