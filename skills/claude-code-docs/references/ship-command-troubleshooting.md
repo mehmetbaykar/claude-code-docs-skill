@@ -132,7 +132,7 @@ Check the pull request and your checkout first:
 | :- | :- |
 | On GitHub, the branch has no pull request, and `/steward` doesn't open one | See [/ship committed or pushed nothing](#%2Fship-committed-or-pushed-nothing) |
 | The pull request's branch isn't checked out in this session | Check it out |
-| The pull request carries one of [PR Steward](https://code.claude.com/docs/en/pr-steward.md)'s labels, such as `claude-pr-steward-watching` | To take over, remove the label and pull the branch, as Claude's message says |
+| The pull request has a [PR Steward](https://code.claude.com/docs/en/pr-steward.md) label, such as `claude-pr-steward-watching` | To take over the pull request, [stop PR Steward](https://code.claude.com/docs/en/pr-steward-pull-requests.md#start-or-stop-pr-steward-on-one-pull-request) and pull the branch |
 
 ### A session setting blocks a watch
 
