@@ -104,9 +104,9 @@ Fullscreen rendering captures mouse events and handles them inside Claude Code:
 * **Hold `Cmd` on macOS, or `Ctrl` on Linux and Windows, and click a URL or file path** to open it. When Claude Code handles the click, file paths in tool output open in your file manager with the file selected.
   * On Linux and WSL, clicking a file path needs a file manager that provides the `org.freedesktop.FileManager1` D-Bus interface. Without one, nothing opens.
   * Claude Code renders a network (UNC) path, such as `\\server\share\file.ts`, as plain text with no link, because opening a network path can send your Windows credentials to the host it names.
-  * In Ghostty, and in Warp on macOS, a `Cmd`+click opens a file [beside the conversation](#view-a-file-beside-the-conversation) when Claude Code can show it there.
+  * On macOS, in Ghostty or Warp, hold `Cmd` and click a file path to open it [beside the conversation](#view-a-file-beside-the-conversation) when Claude Code can show it there.
   * In the VS Code integrated terminal and similar xterm.js-based terminals, Claude Code defers to the terminal's own link handler, which uses the same gesture.
-* **Click and drag** to select text anywhere in the conversation. Double-click selects a word, matching iTerm2's word boundaries so a file path selects as one unit. Double-clicking a URL selects the whole URL, including the scheme. Triple-click selects the line.
+* **Click and drag** to select text anywhere in the conversation. Double-click to select a word, file path, or URL. Triple-click to select the line.
 * **Scroll with the mouse wheel** to move through the conversation.
 
 Selected text copies to your clipboard automatically on mouse release. To turn this off, toggle Copy on select in `/config`.
