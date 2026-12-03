@@ -545,8 +545,8 @@
       "title": "Champion kit"
     },
     "changelog.md": {
-      "hash": "566d66eaacc5d0393e0fd2fd66e3af3a7f14f2f8d89ac5f0642b768d7c8906fd",
-      "last_updated": "2026-12-03T00:56:49+00:00",
+      "hash": "28dfc2b32e5539f3eba3bf3af3776eea646074263631de3b06b9fa0014d51697",
+      "last_updated": "2026-12-03T21:25:33+00:00",
       "original_url": "https://code.claude.com/docs/en/changelog",
       "path": "/docs/en/changelog",
       "section": "docs",
@@ -695,8 +695,8 @@
       "title": "Claude Code on Claude Platform on AWS"
     },
     "claude-projects.md": {
-      "hash": "9e20f9f38042d4ee33baf3ec9b60508282458af2c5d8247c63beb8da1b9748e1",
-      "last_updated": "2026-12-03T00:56:52+00:00",
+      "hash": "d039371b2f6add182e3977d7fa836a298312a8cdd2a628ddd1bf943191b5666a",
+      "last_updated": "2026-12-03T21:25:37+00:00",
       "original_url": "https://code.claude.com/docs/en/claude-projects",
       "path": "/docs/en/claude-projects",
       "section": "docs",
@@ -1015,8 +1015,8 @@
       "title": "Development containers"
     },
     "env-vars.md": {
-      "hash": "9e6b234902c1a24335216b8dd1daf8c4a7cf6d7c9e3c5a2ae8414188feb29945",
-      "last_updated": "2026-12-03T03:33:22+00:00",
+      "hash": "73369b9a30f6b154fe939cc75e215c3d2ba05a849bd19949df21d6d8d5bf1bd9",
+      "last_updated": "2026-12-03T21:25:45+00:00",
       "original_url": "https://code.claude.com/docs/en/env-vars",
       "path": "/docs/en/env-vars",
       "section": "docs",
@@ -1025,8 +1025,8 @@
       "title": "Environment variables"
     },
     "errors.md": {
-      "hash": "7cd0bd585ae11f8494dbbf44e909d7b063eab4321034b3f069b48cb6cdfafa93",
-      "last_updated": "2026-12-03T06:44:35+00:00",
+      "hash": "17dd9f1dcfe3539368e010bb3f1a4ecf8674a63f4322ea5d8f10ed801dd5774b",
+      "last_updated": "2026-12-03T21:25:45+00:00",
       "original_url": "https://code.claude.com/docs/en/errors",
       "path": "/docs/en/errors",
       "section": "docs",
@@ -1365,8 +1365,8 @@
       "title": "Claude Code on mobile"
     },
     "model-config.md": {
-      "hash": "f5decf6f5edcd000daa160f704940ea2193ef3cf50b4b450385b70b61f2901ad",
-      "last_updated": "2026-12-03T06:44:44+00:00",
+      "hash": "a9b8972c437ba7305b9ece15e45c5988a3830d361a4cdd25c2c457c81849a4a3",
+      "last_updated": "2026-12-03T21:25:53+00:00",
       "original_url": "https://code.claude.com/docs/en/model-config",
       "path": "/docs/en/model-config",
       "section": "docs",
@@ -2075,8 +2075,8 @@
       "title": "Extend Claude with skills"
     },
     "statusline.md": {
-      "hash": "70d824a5d104b06e843831cf541f554f72b451e569faf08d334fe2529faecb98",
-      "last_updated": "2026-12-02T12:39:03+00:00",
+      "hash": "a5a37699c31da36f70882f0d6c3fefcb2dcf299b2f7b81c1e939d45b27e8d04b",
+      "last_updated": "2026-12-03T21:26:11+00:00",
       "original_url": "https://code.claude.com/docs/en/statusline",
       "path": "/docs/en/statusline",
       "section": "docs",
@@ -2165,8 +2165,8 @@
       "title": "Voice dictation"
     },
     "vs-code.md": {
-      "hash": "1fb7faffa15ec307a5daea0c02086af3e751f1ed6b044ee973fb9f78bcc05613",
-      "last_updated": "2026-12-03T12:38:45+00:00",
+      "hash": "b31acd87d373d8c8b442f8e57cdfa9b6c26c6fea66cb76915456796f9233f88f",
+      "last_updated": "2026-12-03T21:26:13+00:00",
       "original_url": "https://code.claude.com/docs/en/vs-code",
       "path": "/docs/en/vs-code",
       "section": "docs",
@@ -2229,7 +2229,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-03T18:32:23+00:00",
+  "last_updated": "2026-12-03T21:26:14+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
