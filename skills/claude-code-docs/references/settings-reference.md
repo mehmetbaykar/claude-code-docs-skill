@@ -4500,7 +4500,7 @@ Allowlist the MCP servers people can add. Claude Code blocks any server that doe
 
 * **Scope**: [`Any file`](#scopes). For servers users add, entries from every file merge into one allowlist unless [`allowManagedMcpServersOnly`](#allowmanagedmcpserversonly) is set. To keep users from adding entries, deploy both keys in managed settings.
 * **Type**: array of objects, each with exactly one key. Use `serverName`, a string limited to letters, numbers, hyphens, and underscores; `serverCommand`, an array of the command and its arguments matched exactly; or `serverUrl`, a URL pattern with `*` wildcards
-* **Default**: unset, so every server is allowed; an empty merged list blocks every server users add
+* **Default**: unset, so the [`deniedMcpServers`](#deniedmcpservers) setting and [other MCP restrictions](https://code.claude.com/docs/en/managed-mcp.md#choose-a-pattern) decide which servers are blocked; an empty merged list blocks every server users add
 
 This example allows only the stdio server that the listed `npx` command starts:
 

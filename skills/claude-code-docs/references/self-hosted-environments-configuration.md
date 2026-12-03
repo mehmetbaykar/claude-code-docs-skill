@@ -221,7 +221,7 @@ Your hook can read these variables, which the runner sets:
 
 * `completed`: the session ended cleanly. The Claude Code process exited normally, or exited by itself after the session was archived or deleted.
 * `failed`: the Claude Code process crashed, or setup failed after it started.
-* `interrupted`: the runner stopped the session, in one of these cases:
+* `interrupted`: the session was stopped or taken off this runner, for example:
   * The runner released the session to free the slot.
   * The session timed out at startup.
   * The server moved the session off this runner.
@@ -842,7 +842,9 @@ If your checkouts have submodules, check [how the current script treats them](#s
 
 ## Permissions and tool approval
 
-A self-hosted session has no terminal attached, so an unanswered permission prompt stalls the turn until the user responds in the UI. Anthropic's control plane sends each session's tool list and permission rules with the work payload; the default configuration pre-approves routine tool calls, including `Bash`, and cloud sessions [pre-approve file edits regardless of mode](https://code.claude.com/docs/en/permission-modes.md#switch-permission-modes). A call that nothing pre-approves prompts through the session UI.
+A self-hosted session has no terminal attached, so an unanswered permission prompt stalls the turn until the user responds in the UI.
+
+Anthropic's control plane sends each session's tool list and permission rules with the work payload. The default configuration pre-approves routine tool calls, including `Bash`. In Accept edits mode, Claude can also [make most file edits](https://code.claude.com/docs/en/permission-modes.md#switch-permission-modes) in most cloud sessions without asking. A call that nothing pre-approves prompts through the session UI.
 
 ### Pin a permission mode from your wrapper
 
@@ -932,7 +934,10 @@ To run a hook or apply a permission rule in every session, put it in `~/.claude/
 
 Don't put a bare `"Edit"`, `"Write"`, or `"NotebookEdit"` entry in a repository-committed `permissions.allow`. A bare file-tool rule matches the tool regardless of path, granting writes anywhere on the host rather than only the workspace, so the runner's write-scope confine guard flags the session; with [`--confine-repo-settings enforce`](https://code.claude.com/docs/en/self-hosted-environments-reference#runner-cli-flags) it refuses to spawn the session instead of logging and continuing. See the [hardening section](https://code.claude.com/docs/en/self-hosted-environments-deploy.md#harden-your-deployment).
 
-A repository needs no file-tool rule at all: cloud sessions [pre-approve file edits regardless of mode](https://code.claude.com/docs/en/permission-modes.md#switch-permission-modes). If you do commit a rule, scope it to the workspace, such as `"Edit(/**)"`; a single leading slash is relative to the project root, which is the session's workspace. Bare file-tool rules are fine in the operator's host-level `settings.json`, since that file isn't repository-committed.
+How you write a file-tool rule depends on which settings file holds it:
+
+* **Repository-committed settings**: scope the rule to the workspace, such as `"Edit(/**)"`. A single leading slash is relative to the project root.
+* **`settings.json` on the runner host**: you can use a bare file-tool rule.
 
 A `defaultMode` of `auto` is only honored from the image-wide or user-level settings file, so a checked-out repository can't grant itself auto mode. For which modes cloud sessions accept and the full rule syntax, see [permission modes](https://code.claude.com/docs/en/permission-modes.md).
 

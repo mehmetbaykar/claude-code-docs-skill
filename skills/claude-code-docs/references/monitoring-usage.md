@@ -431,7 +431,7 @@ Add to your `.claude/settings.json`, replacing the path with your own script:
 }
 ```
 
-The value can be the path to an executable file, including a path that contains spaces, or a shell command line with arguments. On Windows, the value always runs through the shell, so quote a path that contains spaces inside the JSON value.
+Set the `otelHeadersHelper` key to the absolute path of an executable file or to a shell command line with arguments. On Windows, quote a path that contains spaces inside the JSON value.
 
 #### Script requirements
 
