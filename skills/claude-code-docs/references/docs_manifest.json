@@ -1325,8 +1325,8 @@
       "title": "Connect to MCP servers"
     },
     "mcp.md": {
-      "hash": "7138c8b4e5071c05b101ad5ab5c0c525beb96ea1eea84f3b39ef2f2d45f28fae",
-      "last_updated": "2026-12-03T06:44:42+00:00",
+      "hash": "2eeb1e401cbe1f9e7a9b8d162edf2dcc304ab68d241901807321b8fbc9bdc970",
+      "last_updated": "2026-12-03T18:32:00+00:00",
       "original_url": "https://code.claude.com/docs/en/mcp",
       "path": "/docs/en/mcp",
       "section": "docs",
@@ -1605,8 +1605,8 @@
       "title": "Manage mods for your organization"
     },
     "plugins__mods__api.md": {
-      "hash": "cd7959fd534fc4da29fd5dca22e84d83ff9c46bffc3eee33283efa314779e9c0",
-      "last_updated": "2026-12-02T21:27:50+00:00",
+      "hash": "935721e5056746dce67c5bf59c2f25e51163ea088706ccb709c46a1d8f02d0f2",
+      "last_updated": "2026-12-03T18:32:08+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/mods/api",
       "path": "/docs/en/plugins/mods/api",
       "section": "docs",
@@ -1625,8 +1625,8 @@
       "title": "Create a mod"
     },
     "plugins__mods__events.md": {
-      "hash": "10e7435a5f5d989c472d5f97d3da9e9e2808510d9a8515f26dfbe97b1b6afede",
-      "last_updated": "2026-12-02T12:38:52+00:00",
+      "hash": "973eff78b17cfa0a95a43c94d5e22553264954989a9e543c5822a2e42994e15c",
+      "last_updated": "2026-12-03T18:32:08+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/mods/events",
       "path": "/docs/en/plugins/mods/events",
       "section": "docs",
@@ -1675,8 +1675,8 @@
       "title": "Mods reference"
     },
     "plugins__mods__test.md": {
-      "hash": "11e70049c4176fc64293853e4de213e2767429aed220041879f205adf1db1c0e",
-      "last_updated": "2026-11-30T18:27:43+00:00",
+      "hash": "460bb2208a97199fb17fcfb3f75a11dcf979909c5cce36bc7c1f613ef1801075",
+      "last_updated": "2026-12-03T18:32:09+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/mods/test",
       "path": "/docs/en/plugins/mods/test",
       "section": "docs",
@@ -2229,7 +2229,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-03T12:38:46+00:00",
+  "last_updated": "2026-12-03T18:32:23+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
