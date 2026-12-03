@@ -1,6 +1,6 @@
 {
   "name": "cc-docs",
-  "version": "2026.1203.645",
+  "version": "2026.1203.1238",
   "description": "Unofficial: answers Claude Code questions from a local mirror of its documentation, refreshed every 3 hours.",
   "author": {
     "name": "Community contributors"

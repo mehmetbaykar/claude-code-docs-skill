@@ -585,8 +585,8 @@
       "title": "Checkpointing"
     },
     "chrome.md": {
-      "hash": "0ca673ce4f2947ff71326da8bf96a6528d85164d842ca6437a3244c035504c49",
-      "last_updated": "2026-11-29T00:44:51+00:00",
+      "hash": "180acb92464310ef9bcd1723624829e145b79c7abd0b63bc82ebd71b48b611ea",
+      "last_updated": "2026-12-03T12:38:06+00:00",
       "original_url": "https://code.claude.com/docs/en/chrome",
       "path": "/docs/en/chrome",
       "section": "docs",
@@ -1415,8 +1415,8 @@
       "title": "Overview"
     },
     "permission-modes.md": {
-      "hash": "90710d89504c0bec07a1dd71b99a4923b2134617bf278f10c9f0ed3c61a338b5",
-      "last_updated": "2026-12-03T06:44:45+00:00",
+      "hash": "2d8a45e4bbfdedacae7c590aacd8a248f7fa178c6ec3e6ad0f5b4750ec7a511e",
+      "last_updated": "2026-12-03T12:38:27+00:00",
       "original_url": "https://code.claude.com/docs/en/permission-modes",
       "path": "/docs/en/permission-modes",
       "section": "docs",
@@ -2165,8 +2165,8 @@
       "title": "Voice dictation"
     },
     "vs-code.md": {
-      "hash": "dffa36eecd31a1966d02c4d2364ac8c32efe632a3ebcd2a4e4eab575454a654c",
-      "last_updated": "2026-12-03T06:45:05+00:00",
+      "hash": "1fb7faffa15ec307a5daea0c02086af3e751f1ed6b044ee973fb9f78bcc05613",
+      "last_updated": "2026-12-03T12:38:45+00:00",
       "original_url": "https://code.claude.com/docs/en/vs-code",
       "path": "/docs/en/vs-code",
       "section": "docs",
@@ -2229,7 +2229,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-03T06:45:06+00:00",
+  "last_updated": "2026-12-03T12:38:46+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
