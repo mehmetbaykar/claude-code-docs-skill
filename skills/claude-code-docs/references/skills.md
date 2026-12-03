@@ -323,7 +323,7 @@ Claude Code applies two rules to a synced skill's frontmatter:
 
 What Claude Code does with a synced skill's body depends on where the session runs:
 
-* In a cloud session, the body keeps the behavior a local skill has, because the session runs in an isolated container.
+* In a cloud session, [`!` commands](#inject-dynamic-context) can run under the usual [permission checks](#permission-checks-on-injected-commands).
 * In a Cowork session on your desktop, the body keeps the behavior a local skill has, except that Claude Code replaces every `!` command line with the [`disableSkillShellExecution` placeholder](#inject-dynamic-context), as it does for every skill you supply there.
 * In a terminal or VS Code session, [`!` commands](#inject-dynamic-context) can run under the usual [permission checks](#permission-checks-on-injected-commands). To stop them, turn on the [`disableSkillShellExecution`](https://code.claude.com/docs/en/settings-reference#disableskillshellexecution) setting, which also stops `!` commands in your own skills and in plugins.
 
@@ -671,7 +671,7 @@ When your organization's managed settings list `hooks` in `strictPluginOnlyCusto
 
 #### When only managed permission rules apply
 
-When your organization sets `allowManagedPermissionRulesOnly` in managed settings, Claude Code ignores `allowed-tools` in project and personal skills and in the [other sources the setting's entry lists](https://code.claude.com/docs/en/settings-reference.md#allowmanagedpermissionrulesonly). This requires Claude Code v2.1.282 or later.
+When your organization sets `allowManagedPermissionRulesOnly` in managed settings, Claude Code ignores `allowed-tools` in project and personal skills and in the [other sources the setting's entry lists](https://code.claude.com/docs/en/settings-reference.md#allowmanagedpermissionrulesonly). For project and personal skills, this requires Claude Code v2.1.282 or later.
 
 The tools an affected skill lists go through your organization's managed rules and the normal permission prompt instead. Run `/status` to list each skill whose `allowed-tools` Claude Code has ignored so far in the session. An injected command in the skill that no managed rule allows follows [Permission checks on injected commands](#permission-checks-on-injected-commands).
 
