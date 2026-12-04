@@ -545,8 +545,8 @@
       "title": "Champion kit"
     },
     "changelog.md": {
-      "hash": "28dfc2b32e5539f3eba3bf3af3776eea646074263631de3b06b9fa0014d51697",
-      "last_updated": "2026-12-03T21:25:33+00:00",
+      "hash": "14645620779952d7691f985ac0fa1b0a551117d94a26e29de514f520c3c446aa",
+      "last_updated": "2026-12-04T21:21:44+00:00",
       "original_url": "https://code.claude.com/docs/en/changelog",
       "path": "/docs/en/changelog",
       "section": "docs",
@@ -1325,8 +1325,8 @@
       "title": "Connect to MCP servers"
     },
     "mcp.md": {
-      "hash": "029fca731b254dfb16258a08fa7ab6c09ac39fa3d4b27dec6bad99c120ff3da2",
-      "last_updated": "2026-12-04T18:26:28+00:00",
+      "hash": "ff76069870ce7745f3ec6b1ec2c790c1fcf54260d8af51db97f55703155aa6c5",
+      "last_updated": "2026-12-04T21:22:03+00:00",
       "original_url": "https://code.claude.com/docs/en/mcp",
       "path": "/docs/en/mcp",
       "section": "docs",
@@ -2229,7 +2229,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-04T18:26:51+00:00",
+  "last_updated": "2026-12-04T21:22:26+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
