@@ -725,8 +725,8 @@
       "title": "Claude Ship"
     },
     "claude-tag.md": {
-      "hash": "7c719d628ded3b16f85874a0158f2afd65a688fd8367783bbfa49cf9cc702699",
-      "last_updated": "2026-11-04T21:22:17+00:00",
+      "hash": "4f4fd1b91a2fcb8ab634c10765639340609631fc0d57808125d314b346b76ca7",
+      "last_updated": "2026-12-04T18:26:14+00:00",
       "original_url": "https://code.claude.com/docs/en/claude-tag",
       "path": "/docs/en/claude-tag",
       "section": "docs",
@@ -865,8 +865,8 @@
       "title": "Communications kit"
     },
     "computer-use.md": {
-      "hash": "d2a2e5721680cc3a4c296e24240148e78b3093fa7ad506a8f04278d84c9053f5",
-      "last_updated": "2026-12-03T03:33:18+00:00",
+      "hash": "b71d8c67f863b7101b5b3dec8970176e89f89e4d319d91b940692049bf8ec9fb",
+      "last_updated": "2026-12-04T18:26:17+00:00",
       "original_url": "https://code.claude.com/docs/en/computer-use",
       "path": "/docs/en/computer-use",
       "section": "docs",
@@ -1045,8 +1045,8 @@
       "title": "Speed up responses with fast mode"
     },
     "feature-availability.md": {
-      "hash": "fea45395a1ff481407450d3a308232feee2c59ea8f3da6fc92ca6a505899fb8b",
-      "last_updated": "2026-12-02T15:27:48+00:00",
+      "hash": "100b11323b42eeaaea946ca7ac59b2b2818d0de903a83ecb4dc70ee4f12e4df0",
+      "last_updated": "2026-12-04T18:26:22+00:00",
       "original_url": "https://code.claude.com/docs/en/feature-availability",
       "path": "/docs/en/feature-availability",
       "section": "docs",
@@ -1325,8 +1325,8 @@
       "title": "Connect to MCP servers"
     },
     "mcp.md": {
-      "hash": "2eeb1e401cbe1f9e7a9b8d162edf2dcc304ab68d241901807321b8fbc9bdc970",
-      "last_updated": "2026-12-03T18:32:00+00:00",
+      "hash": "029fca731b254dfb16258a08fa7ab6c09ac39fa3d4b27dec6bad99c120ff3da2",
+      "last_updated": "2026-12-04T18:26:28+00:00",
       "original_url": "https://code.claude.com/docs/en/mcp",
       "path": "/docs/en/mcp",
       "section": "docs",
@@ -2229,7 +2229,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-03T21:26:14+00:00",
+  "last_updated": "2026-12-04T18:26:51+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
