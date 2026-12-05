@@ -205,8 +205,8 @@
       "title": "Plugins in the SDK"
     },
     "agent-sdk__python.md": {
-      "hash": "62099ca5c40b1afeec1463ac302d312b127909cf32993ea3315c5e1e4d956f9d",
-      "last_updated": "2026-12-02T21:27:13+00:00",
+      "hash": "d7d3e9af9d6e9c1f204e4af0b7d8165a0b7f9bcaf9297efca202063086004c74",
+      "last_updated": "2026-12-05T18:22:59+00:00",
       "original_url": "https://code.claude.com/docs/en/agent-sdk/python",
       "path": "/docs/en/agent-sdk/python",
       "section": "docs",
@@ -345,8 +345,8 @@
       "title": "TypeScript SDK V2 session API (removed)"
     },
     "agent-sdk__typescript.md": {
-      "hash": "14c6f9b4b30f93ea81b45f4234d4de3ea1bd29b8a3ca90fd5fc0324a6817ace0",
-      "last_updated": "2026-12-05T00:40:43+00:00",
+      "hash": "01c4690ca0ee7fa16494db1c7f03d9ecc223c0108c905654d70ac56917cf4336",
+      "last_updated": "2026-12-05T18:23:02+00:00",
       "original_url": "https://code.claude.com/docs/en/agent-sdk/typescript",
       "path": "/docs/en/agent-sdk/typescript",
       "section": "docs",
@@ -375,8 +375,8 @@
       "title": "Orchestrate teams of Claude Code sessions"
     },
     "agent-view.md": {
-      "hash": "4d99eb58eed1d1b2c45c1ca70b75871f30e12f14acc0488e59239a6f27905ad6",
-      "last_updated": "2026-12-05T00:40:44+00:00",
+      "hash": "7aee8a32a7ca2585314ca7d77fb71ba19963451352afe7e9f35b165bbb931f00",
+      "last_updated": "2026-12-05T18:23:03+00:00",
       "original_url": "https://code.claude.com/docs/en/agent-view",
       "path": "/docs/en/agent-view",
       "section": "docs",
@@ -435,8 +435,8 @@
       "title": "Claude Approvals and your GitHub rules"
     },
     "approvals-policy.md": {
-      "hash": "9849644c8904078b62686ff255786332e3ccfddef2f7634ddabb5082f781c07b",
-      "last_updated": "2026-12-05T00:40:46+00:00",
+      "hash": "168b40000733fdc55794fa3a11e46a01fb35b835b3ce86df19adf0ac6f324f15",
+      "last_updated": "2026-12-05T18:23:05+00:00",
       "original_url": "https://code.claude.com/docs/en/approvals-policy",
       "path": "/docs/en/approvals-policy",
       "section": "docs",
@@ -515,8 +515,8 @@
       "title": "Auto mode classifier request charges"
     },
     "auto-mode-config.md": {
-      "hash": "41ac93ab88c7d326d24791c45eca5671c038d61fe63b0ac0448e40fa6b2f217a",
-      "last_updated": "2026-12-03T06:44:20+00:00",
+      "hash": "031e773b6b930390954ece28df84afdaaa6a20cc1d714b923a30d1f3b17d46aa",
+      "last_updated": "2026-12-05T18:23:07+00:00",
       "original_url": "https://code.claude.com/docs/en/auto-mode-config",
       "path": "/docs/en/auto-mode-config",
       "section": "docs",
@@ -945,8 +945,8 @@
       "title": "Launch sessions from links"
     },
     "desktop-ios-simulator.md": {
-      "hash": "74d26fd4f416361d80b75efe50c7588d2e9cf563b1052f3b1b1015e8fe9f37a1",
-      "last_updated": "2026-12-03T00:57:00+00:00",
+      "hash": "cc3ba8dfa9dc294eda812879e10d4645fc759574003c635ad3e78cdf438b5646",
+      "last_updated": "2026-12-05T18:23:18+00:00",
       "original_url": "https://code.claude.com/docs/en/desktop-ios-simulator",
       "path": "/docs/en/desktop-ios-simulator",
       "section": "docs",
@@ -1015,8 +1015,8 @@
       "title": "Development containers"
     },
     "env-vars.md": {
-      "hash": "163d30deafad06c51bb814723d55a4a0878d9577200a863b4d0d64a14da0ef03",
-      "last_updated": "2026-12-05T00:41:00+00:00",
+      "hash": "bf3bc0b70a48a663e224b2e23399d015f72c1b099cb86e033830e9ab16c45609",
+      "last_updated": "2026-12-05T18:23:20+00:00",
       "original_url": "https://code.claude.com/docs/en/env-vars",
       "path": "/docs/en/env-vars",
       "section": "docs",
@@ -1025,8 +1025,8 @@
       "title": "Environment variables"
     },
     "errors.md": {
-      "hash": "919868256b211945071ef71d6e743988aa0c7e9a8ce2b534bdb07d72416120c3",
-      "last_updated": "2026-12-05T00:41:00+00:00",
+      "hash": "dc33b466b02aa8ee3de9d31ea8c0aa783319953205e47578f4b82657b3e26d22",
+      "last_updated": "2026-12-05T18:23:20+00:00",
       "original_url": "https://code.claude.com/docs/en/errors",
       "path": "/docs/en/errors",
       "section": "docs",
@@ -1105,8 +1105,8 @@
       "title": "Claude Code GitHub Actions"
     },
     "github-enterprise-server.md": {
-      "hash": "91f9031970e1a44d94c6c12cecfb65ce8e48b8c8e9aad9c03a1f9435ae24bff6",
-      "last_updated": "2026-12-03T00:57:04+00:00",
+      "hash": "078cbda2735e509def4b065b3b0f86b0127c9e51b00f66c2e95f47d20f03d26f",
+      "last_updated": "2026-12-05T18:23:22+00:00",
       "original_url": "https://code.claude.com/docs/en/github-enterprise-server",
       "path": "/docs/en/github-enterprise-server",
       "section": "docs",
@@ -1385,8 +1385,8 @@
       "title": "Monitoring"
     },
     "network-config.md": {
-      "hash": "1f2691c4394aab39f1597d4e755a99a3ed3e9502f96ce8681065c0017124a854",
-      "last_updated": "2026-12-02T03:32:23+00:00",
+      "hash": "b127efe996c31c167d519a2fb3129012adfa592d921dd9d6bd8e839f8afb4572",
+      "last_updated": "2026-12-05T18:23:29+00:00",
       "original_url": "https://code.claude.com/docs/en/network-config",
       "path": "/docs/en/network-config",
       "section": "docs",
@@ -1415,8 +1415,8 @@
       "title": "Overview"
     },
     "permission-modes.md": {
-      "hash": "f04499803094009ac3900e6be46c4c616b4bbed6aa774fb66abcc19feeda85e6",
-      "last_updated": "2026-12-05T00:41:10+00:00",
+      "hash": "639ce90e90f78e2659bf0ad8c88e4b096b5b5a6e7d40b8deba5d28a6f440fce1",
+      "last_updated": "2026-12-05T18:23:30+00:00",
       "original_url": "https://code.claude.com/docs/en/permission-modes",
       "path": "/docs/en/permission-modes",
       "section": "docs",
@@ -1865,8 +1865,8 @@
       "title": "Choose a sandbox environment"
     },
     "sandboxing.md": {
-      "hash": "de0ee6ec213f0b54a500253f601009c34c4f130365992cddb9aca29dd48bc78d",
-      "last_updated": "2026-12-02T21:27:57+00:00",
+      "hash": "5b2c6bf947922fac583c37134c5e313d8d9ac53ea10e24981ee82b1fda80b787",
+      "last_updated": "2026-12-05T18:23:41+00:00",
       "original_url": "https://code.claude.com/docs/en/sandboxing",
       "path": "/docs/en/sandboxing",
       "section": "docs",
@@ -1905,8 +1905,8 @@
       "title": "Security"
     },
     "self-hosted-environments-configuration.md": {
-      "hash": "11e1b383309c5790388ddaa40bba51c026ffb7ce64064e4e8bc8f349980a08bc",
-      "last_updated": "2026-12-03T06:44:59+00:00",
+      "hash": "e3707fa1459a1653ff9a7819c289606f93b9d9b49dff41e55ea6deef6c149e2e",
+      "last_updated": "2026-12-05T18:23:42+00:00",
       "original_url": "https://code.claude.com/docs/en/self-hosted-environments-configuration",
       "path": "/docs/en/self-hosted-environments-configuration",
       "section": "docs",
@@ -1945,8 +1945,8 @@
       "title": "Self-hosted environments quickstart"
     },
     "self-hosted-environments-reference.md": {
-      "hash": "6a7b92a2aec78de55add328b1eac99213ad7a88e2324669573286bea8e9e6e9f",
-      "last_updated": "2026-12-03T03:33:44+00:00",
+      "hash": "49b923b08375d919f28e3c802b74c09a6a5a3d31591b059c3ea62f5085a83b8a",
+      "last_updated": "2026-12-05T18:23:43+00:00",
       "original_url": "https://code.claude.com/docs/en/self-hosted-environments-reference",
       "path": "/docs/en/self-hosted-environments-reference",
       "section": "docs",
@@ -1985,8 +1985,8 @@
       "title": "Configure server-managed settings"
     },
     "sessions.md": {
-      "hash": "e7d56c183808639942fd054997dd34a3f387721fef4b7eb6eec85bc48317b43c",
-      "last_updated": "2026-12-05T00:41:23+00:00",
+      "hash": "6b388f121330a6aa998b07c641529edf609862d79dfcfb0bea20a79e7b518f10",
+      "last_updated": "2026-12-05T18:23:44+00:00",
       "original_url": "https://code.claude.com/docs/en/sessions",
       "path": "/docs/en/sessions",
       "section": "docs",
@@ -2005,8 +2005,8 @@
       "title": "Example settings files"
     },
     "settings-reference.md": {
-      "hash": "d7ea48cc131a29e18615541d9f64698221dade4a10cc6d40162c041c10cc9fdf",
-      "last_updated": "2026-12-05T00:41:24+00:00",
+      "hash": "c6429b5ec73abacb8030bdbf0b17bec9d5f86b04d554a51d1d6c7cb2c00d32ec",
+      "last_updated": "2026-12-05T18:23:45+00:00",
       "original_url": "https://code.claude.com/docs/en/settings-reference",
       "path": "/docs/en/settings-reference",
       "section": "docs",
@@ -2085,8 +2085,8 @@
       "title": "Customize your status line"
     },
     "sub-agents.md": {
-      "hash": "fd799069f15c5afc234ef36a25e3eeffacdaf63d1dbdb4f387424b030473e9f4",
-      "last_updated": "2026-12-03T06:45:03+00:00",
+      "hash": "6e32b29b93b7d98a12e421b30c639ae01e7460bfd47c6e74d64ec403cba012d5",
+      "last_updated": "2026-12-05T18:23:46+00:00",
       "original_url": "https://code.claude.com/docs/en/sub-agents",
       "path": "/docs/en/sub-agents",
       "section": "docs",
@@ -2229,7 +2229,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-05T00:41:29+00:00",
+  "last_updated": "2026-12-05T18:23:49+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
