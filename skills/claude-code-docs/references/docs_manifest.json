@@ -755,8 +755,8 @@
       "title": "Configure cloud environments"
     },
     "code-mode.md": {
-      "hash": "a64b90ad423640e80c2ca04da52624cf4009b6e05bcffe455fc6bf3ef94de9de",
-      "last_updated": "2026-12-03T06:44:27+00:00",
+      "hash": "167c3a50501d18c3480feb44a46f4090628b81e82507dfd77235d4a0449fca00",
+      "last_updated": "2026-12-06T18:23:08+00:00",
       "original_url": "https://code.claude.com/docs/en/code-mode",
       "path": "/docs/en/code-mode",
       "section": "docs",
@@ -1015,8 +1015,8 @@
       "title": "Development containers"
     },
     "env-vars.md": {
-      "hash": "bf3bc0b70a48a663e224b2e23399d015f72c1b099cb86e033830e9ab16c45609",
-      "last_updated": "2026-12-05T18:23:20+00:00",
+      "hash": "98f210d2f5ae7d544d3761e962176be3d1ff0044e56185c2bc3cb9c6fa697376",
+      "last_updated": "2026-12-06T18:23:15+00:00",
       "original_url": "https://code.claude.com/docs/en/env-vars",
       "path": "/docs/en/env-vars",
       "section": "docs",
@@ -1025,8 +1025,8 @@
       "title": "Environment variables"
     },
     "errors.md": {
-      "hash": "dc33b466b02aa8ee3de9d31ea8c0aa783319953205e47578f4b82657b3e26d22",
-      "last_updated": "2026-12-05T18:23:20+00:00",
+      "hash": "3c5fa6a10ac4c85b1585538b906363c94e555517404b8a493f6eb46babe3cf72",
+      "last_updated": "2026-12-06T18:23:15+00:00",
       "original_url": "https://code.claude.com/docs/en/errors",
       "path": "/docs/en/errors",
       "section": "docs",
@@ -1325,8 +1325,8 @@
       "title": "Connect to MCP servers"
     },
     "mcp.md": {
-      "hash": "ff76069870ce7745f3ec6b1ec2c790c1fcf54260d8af51db97f55703155aa6c5",
-      "last_updated": "2026-12-04T21:22:03+00:00",
+      "hash": "37f60fd8e4a8e6c3e6a9a6d4e4cf663f9b0d6ba578684f7d786f47dcd9a53184",
+      "last_updated": "2026-12-06T18:23:22+00:00",
       "original_url": "https://code.claude.com/docs/en/mcp",
       "path": "/docs/en/mcp",
       "section": "docs",
@@ -1415,8 +1415,8 @@
       "title": "Overview"
     },
     "permission-modes.md": {
-      "hash": "639ce90e90f78e2659bf0ad8c88e4b096b5b5a6e7d40b8deba5d28a6f440fce1",
-      "last_updated": "2026-12-05T18:23:30+00:00",
+      "hash": "5622f0f9eafb2d6db6fdd365a85060453ee974b2ad0fcd6829bc386241a8adc2",
+      "last_updated": "2026-12-06T18:23:25+00:00",
       "original_url": "https://code.claude.com/docs/en/permission-modes",
       "path": "/docs/en/permission-modes",
       "section": "docs",
@@ -1985,8 +1985,8 @@
       "title": "Configure server-managed settings"
     },
     "sessions.md": {
-      "hash": "6b388f121330a6aa998b07c641529edf609862d79dfcfb0bea20a79e7b518f10",
-      "last_updated": "2026-12-05T18:23:44+00:00",
+      "hash": "353027fbead18d7f84170acdb5c3bc68cb74ab675cdbd32fb7920f159cb17727",
+      "last_updated": "2026-12-06T18:23:39+00:00",
       "original_url": "https://code.claude.com/docs/en/sessions",
       "path": "/docs/en/sessions",
       "section": "docs",
@@ -2045,8 +2045,8 @@
       "title": "Share a cloud or Remote Control session"
     },
     "ship-command-troubleshooting.md": {
-      "hash": "f3701199974195854bc105510ca746d20005dafc4d599eacb584e465bf8a4bd3",
-      "last_updated": "2026-12-03T06:45:02+00:00",
+      "hash": "02d28a32baf194ca39beacbfa5a111cf76b45e24dbf6f6d88e750bfb04ed62a2",
+      "last_updated": "2026-12-06T18:23:41+00:00",
       "original_url": "https://code.claude.com/docs/en/ship-command-troubleshooting",
       "path": "/docs/en/ship-command-troubleshooting",
       "section": "docs",
@@ -2229,7 +2229,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-05T18:23:49+00:00",
+  "last_updated": "2026-12-06T18:23:44+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
