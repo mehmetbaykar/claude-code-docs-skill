@@ -505,8 +505,8 @@
       "title": "Authentication"
     },
     "auto-mode-classifier-billing.md": {
-      "hash": "e1642dae565b16050cc26ef232a56b9a7f81a19c7458bc2989fc53e9641c81ca",
-      "last_updated": "2026-11-29T00:44:49+00:00",
+      "hash": "a6c902624eed2880775db4777adab8f2d1336ad6f20196d0ce484007ac3dce64",
+      "last_updated": "2026-12-07T21:22:11+00:00",
       "original_url": "https://code.claude.com/docs/en/auto-mode-classifier-billing",
       "path": "/docs/en/auto-mode-classifier-billing",
       "section": "docs",
@@ -1015,8 +1015,8 @@
       "title": "Development containers"
     },
     "env-vars.md": {
-      "hash": "98f210d2f5ae7d544d3761e962176be3d1ff0044e56185c2bc3cb9c6fa697376",
-      "last_updated": "2026-12-06T18:23:15+00:00",
+      "hash": "a116039b3461ca52dc1c0c1554f8f3e0df0c789b756dad16f7c0cd1fc3f2d0a0",
+      "last_updated": "2026-12-07T21:22:24+00:00",
       "original_url": "https://code.claude.com/docs/en/env-vars",
       "path": "/docs/en/env-vars",
       "section": "docs",
@@ -1025,8 +1025,8 @@
       "title": "Environment variables"
     },
     "errors.md": {
-      "hash": "bab1ef485e2fb8d0cdf78f4b584d91ec8e8a4c3aed514b727067a84510ef3014",
-      "last_updated": "2026-12-07T15:23:17+00:00",
+      "hash": "b24e18814e1d8feb3c21240621ff0993dd755fe1e5049b79bf78953be7ba9d57",
+      "last_updated": "2026-12-07T21:22:25+00:00",
       "original_url": "https://code.claude.com/docs/en/errors",
       "path": "/docs/en/errors",
       "section": "docs",
@@ -1185,8 +1185,8 @@
       "title": "Automate actions with hooks"
     },
     "hooks.md": {
-      "hash": "d4219de08305126722f1ff1b8d9477cc42825bf916c07704d6116f5c194f165f",
-      "last_updated": "2026-12-05T00:41:04+00:00",
+      "hash": "c894648c96c495a507fe00a87f208118953d7ffc322aba01d81a0c9086b04942",
+      "last_updated": "2026-12-07T21:22:28+00:00",
       "original_url": "https://code.claude.com/docs/en/hooks",
       "path": "/docs/en/hooks",
       "section": "docs",
@@ -1375,8 +1375,8 @@
       "title": "Model configuration"
     },
     "monitoring-usage.md": {
-      "hash": "b09f9d297e37f78bdc599ffd7a3e11f99c10f6a15fe8758606fbfe76cc59e2d7",
-      "last_updated": "2026-12-07T18:26:40+00:00",
+      "hash": "0b0bbc22c8d46a99f8c12ec4defdfcbb5565491514fe37d5ae09dd4ceb557b61",
+      "last_updated": "2026-12-07T21:22:34+00:00",
       "original_url": "https://code.claude.com/docs/en/monitoring-usage",
       "path": "/docs/en/monitoring-usage",
       "section": "docs",
@@ -1415,8 +1415,8 @@
       "title": "Overview"
     },
     "permission-modes.md": {
-      "hash": "4774a3151518d6ef509f8029d50469dd0ac7c9f159398091f41bf8013601b80c",
-      "last_updated": "2026-12-07T15:23:28+00:00",
+      "hash": "6953844418e927a433ecbd1550225854af6808dcad35f77a5279a1060f36ab26",
+      "last_updated": "2026-12-07T21:22:35+00:00",
       "original_url": "https://code.claude.com/docs/en/permission-modes",
       "path": "/docs/en/permission-modes",
       "section": "docs",
@@ -2229,7 +2229,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-07T18:27:03+00:00",
+  "last_updated": "2026-12-07T21:22:55+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
