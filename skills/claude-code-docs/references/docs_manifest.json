@@ -775,8 +775,8 @@
       "title": "Code Review costs and usage"
     },
     "code-review-customize.md": {
-      "hash": "d3e34907a48f37c473b4bf9a7e9a086b4d20b1683a9a08357e14416a566bc345",
-      "last_updated": "2026-12-03T06:44:28+00:00",
+      "hash": "8f1022501372f56f3fb8100c478412a1eaef5627b2c3208191c4293285faa276",
+      "last_updated": "2026-12-07T18:26:24+00:00",
       "original_url": "https://code.claude.com/docs/en/code-review-customize",
       "path": "/docs/en/code-review-customize",
       "section": "docs",
@@ -785,8 +785,8 @@
       "title": "Customize Code Review"
     },
     "code-review-local.md": {
-      "hash": "071a246a1f0259845f17761dc0d74ec6164f6c72fa18650ad9d8b69225a3b097",
-      "last_updated": "2026-12-03T06:44:28+00:00",
+      "hash": "583e43d977b650c8a489049f740feaee978cf047fe9da2260adfdb875cd06109",
+      "last_updated": "2026-12-07T18:26:24+00:00",
       "original_url": "https://code.claude.com/docs/en/code-review-local",
       "path": "/docs/en/code-review-local",
       "section": "docs",
@@ -865,8 +865,8 @@
       "title": "Communications kit"
     },
     "computer-use.md": {
-      "hash": "2c2d1ef04c8faee9788fa41f00fef383e1b450b0b0021aaeedbfc6840b67c5c5",
-      "last_updated": "2026-12-07T15:23:13+00:00",
+      "hash": "383b8453b2258ea5b9b3d339f0acc04497e8f445856a64f4fb15185672671825",
+      "last_updated": "2026-12-07T18:26:26+00:00",
       "original_url": "https://code.claude.com/docs/en/computer-use",
       "path": "/docs/en/computer-use",
       "section": "docs",
@@ -1375,8 +1375,8 @@
       "title": "Model configuration"
     },
     "monitoring-usage.md": {
-      "hash": "f622dfeeac0d2bc0ec4d23fc15016e393fcae6bd63f0540e74b4639baadaaa7c",
-      "last_updated": "2026-12-05T00:41:09+00:00",
+      "hash": "b09f9d297e37f78bdc599ffd7a3e11f99c10f6a15fe8758606fbfe76cc59e2d7",
+      "last_updated": "2026-12-07T18:26:40+00:00",
       "original_url": "https://code.claude.com/docs/en/monitoring-usage",
       "path": "/docs/en/monitoring-usage",
       "section": "docs",
@@ -2115,8 +2115,8 @@
       "title": "Enterprise deployment overview"
     },
     "tools-reference.md": {
-      "hash": "893b2ba472d3548e1643d7649508a854e9a57e7afd03ccbe3ab9e84fa3db82d8",
-      "last_updated": "2026-12-05T00:41:27+00:00",
+      "hash": "ef955dee9e23f5622be8992ce84e5fa76e05ff5fc7922b3bf4c0a9bdce4e5db2",
+      "last_updated": "2026-12-07T18:27:00+00:00",
       "original_url": "https://code.claude.com/docs/en/tools-reference",
       "path": "/docs/en/tools-reference",
       "section": "docs",
@@ -2229,7 +2229,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-07T15:23:49+00:00",
+  "last_updated": "2026-12-07T18:27:03+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
