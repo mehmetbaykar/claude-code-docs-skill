@@ -1265,8 +1265,8 @@
       "title": "Connect Claude Code to an LLM gateway"
     },
     "llm-gateway-protocol.md": {
-      "hash": "b7d51d167906d1bc25cb9228a7204d68458e4c14df7252b1b1140712a7ac9c1b",
-      "last_updated": "2026-12-08T00:41:04+00:00",
+      "hash": "7caa1c8b83dcd86285713dd6ff7900b1a595249b98cea030db8901c24d1635f3",
+      "last_updated": "2026-12-08T03:25:13+00:00",
       "original_url": "https://code.claude.com/docs/en/llm-gateway-protocol",
       "path": "/docs/en/llm-gateway-protocol",
       "section": "docs",
@@ -2229,7 +2229,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-08T00:41:31+00:00",
+  "last_updated": "2026-12-08T03:25:38+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
