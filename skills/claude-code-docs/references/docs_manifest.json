@@ -1115,8 +1115,8 @@
       "title": "Claude Code with GitHub Enterprise Server"
     },
     "gitlab-ci-cd.md": {
-      "hash": "68271d8a020f1ae2c4a3c4679ed1fbc3f5ab3a0fb2ab6fd3e2551b769709aa6f",
-      "last_updated": "2026-11-29T00:45:05+00:00",
+      "hash": "52a4cc180ae4c3a50dad78f7b7c1019e36bb039684e45af781bcff9e09f9a6e5",
+      "last_updated": "2026-12-09T18:27:34+00:00",
       "original_url": "https://code.claude.com/docs/en/gitlab-ci-cd",
       "path": "/docs/en/gitlab-ci-cd",
       "section": "docs",
@@ -1175,8 +1175,8 @@
       "title": "Set up Claude Code (local mode) for a HIPAA-ready organization"
     },
     "hooks-guide.md": {
-      "hash": "f3f20fceecc694e97c4cc00f2ed6e3feb943f7c1b4863ae37d0fba7cbc7c642f",
-      "last_updated": "2026-12-05T00:41:04+00:00",
+      "hash": "d899eeac97431eede97b67d1c2e8e4cb5b870bfbde246fa2cd68afd2beebb77e",
+      "last_updated": "2026-12-09T18:27:36+00:00",
       "original_url": "https://code.claude.com/docs/en/hooks-guide",
       "path": "/docs/en/hooks-guide",
       "section": "docs",
@@ -1185,8 +1185,8 @@
       "title": "Automate actions with hooks"
     },
     "hooks.md": {
-      "hash": "c894648c96c495a507fe00a87f208118953d7ffc322aba01d81a0c9086b04942",
-      "last_updated": "2026-12-07T21:22:28+00:00",
+      "hash": "3a06723697159ddf962df37dbf2232e8505563a1f8bf6e5319b64475f204acc1",
+      "last_updated": "2026-12-09T18:27:36+00:00",
       "original_url": "https://code.claude.com/docs/en/hooks",
       "path": "/docs/en/hooks",
       "section": "docs",
@@ -2085,8 +2085,8 @@
       "title": "Customize your status line"
     },
     "sub-agents.md": {
-      "hash": "f8676b7b4b9732d70809998ea1defc134a070b207d50400e807a6195fc96612f",
-      "last_updated": "2026-12-09T00:41:55+00:00",
+      "hash": "2b7f23362c30ed76fdaa7aa4f931eba606ab848627fa7b5fe42bee415127a019",
+      "last_updated": "2026-12-09T18:28:03+00:00",
       "original_url": "https://code.claude.com/docs/en/sub-agents",
       "path": "/docs/en/sub-agents",
       "section": "docs",
@@ -2229,7 +2229,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-09T15:26:55+00:00",
+  "last_updated": "2026-12-09T18:28:06+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
