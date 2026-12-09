@@ -22,27 +22,27 @@ If you already saw an **LSP plugin recommendation** dialog, see [Accept or dismi
 
 ## Install a code intelligence plugin
 
-A code intelligence plugin tells Claude Code which command starts the language server and which file extensions it handles. It doesn't include the language server. Install the language server binary first, then the plugin, then confirm the server starts.
+A code intelligence plugin tells Claude Code which command starts the language server and which file extensions it handles. Install the language server binary first, then the plugin, then confirm the server starts.
 
 **1. Install the language server binary**
 
-Find your language in the table below and install the binary in its row. If your language isn't listed, see [Add a language without an official plugin](#add-a-language-without-an-official-plugin).
+Install the binary for your language. The following table lists languages with their plugin and binary. If your language isn't listed, see [Add a language without an official plugin](#add-a-language-without-an-official-plugin).
 
 | Language | Plugin | Binary |
 | :- | :- | :- |
 | C/C++ | [`clangd-lsp`](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/clangd-lsp) | `clangd` |
-| C# | [`csharp-lsp`](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/csharp-lsp) | `csharp-ls` |
-| Go | [`gopls-lsp`](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/gopls-lsp) | `gopls` |
-| Java | [`jdtls-lsp`](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/jdtls-lsp) | `jdtls` |
-| Kotlin | [`kotlin-lsp`](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/kotlin-lsp) | `kotlin-lsp` |
+| C# | [`csharp-lsp`](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/csharp-lsp) | `csharp-ls`, a .NET tool |
+| Go | [`gopls-lsp`](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/gopls-lsp) | `gopls`, installed with `go install` |
+| Java | [`jdtls-lsp`](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/jdtls-lsp) | `jdtls`, from Eclipse JDT.LS |
+| Kotlin | [`kotlin-lsp`](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/kotlin-lsp) | `kotlin-lsp`, from JetBrains' Homebrew tap |
 | Liquid | [`liquid-lsp`](https://github.com/Shopify/liquid-skills/tree/main/plugins/liquid-lsp) | `shopify`, from the Shopify CLI |
-| Lua | [`lua-lsp`](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/lua-lsp) | `lua-language-server` |
-| PHP | [`php-lsp`](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/php-lsp) | `intelephense` |
-| Python | [`pyright-lsp`](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/pyright-lsp) | `pyright-langserver` |
-| Ruby | [`ruby-lsp`](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/ruby-lsp) | `ruby-lsp` |
-| Rust | [`rust-analyzer-lsp`](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/rust-analyzer-lsp) | `rust-analyzer` |
-| Swift | [`swift-lsp`](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/swift-lsp) | `sourcekit-lsp` |
-| TypeScript and JavaScript | [`typescript-lsp`](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/typescript-lsp) | `typescript-language-server` |
+| Lua | [`lua-lsp`](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/lua-lsp) | `lua-language-server`, from Homebrew, a Linux package manager or its releases page |
+| PHP | [`php-lsp`](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/php-lsp) | `intelephense`, installed with npm |
+| Python | [`pyright-lsp`](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/pyright-lsp) | `pyright-langserver`, from the `pyright` package |
+| Ruby | [`ruby-lsp`](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/ruby-lsp) | `ruby-lsp`, a gem |
+| Rust | [`rust-analyzer-lsp`](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/rust-analyzer-lsp) | `rust-analyzer`, a rustup component |
+| Swift | [`swift-lsp`](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/swift-lsp) | `sourcekit-lsp`, included with the Swift toolchain |
+| TypeScript and JavaScript | [`typescript-lsp`](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/typescript-lsp) | `typescript-language-server`, installed with npm |
 
 Anthropic maintains every plugin in the table except `liquid-lsp`, which Shopify maintains and the official marketplace lists.
 
@@ -58,7 +58,7 @@ In the VS Code extension or the desktop app, follow [Install a plugin](https://c
 /plugin install typescript-lsp@claude-plugins-official
 ```
 
-A confirmation message says whether the plugin is active now or needs `/reload-plugins`. If the install fails with `Marketplace "claude-plugins-official" not found`, see the [troubleshooting entry for that error](https://code.claude.com/docs/en/plugins/troubleshooting.md#marketplace-claude-plugins-official-not-found). To control where the plugin is installed, or to run the install from your shell instead of inside Claude Code, see [Install plugins](https://code.claude.com/docs/en/plugins/install.md).
+If the install fails with `Marketplace "claude-plugins-official" not found`, see the [troubleshooting entry for that error](https://code.claude.com/docs/en/plugins/troubleshooting.md#marketplace-claude-plugins-official-not-found). To control where the plugin is installed, or to run the install from your shell instead of inside Claude Code, see [Install plugins](https://code.claude.com/docs/en/plugins/install.md).
 
 **3. Confirm the server starts**
 
@@ -86,20 +86,19 @@ If a language server binary is already on your `PATH` and the plugin that uses i
 
 ### When the recommendation dialog appears
 
-The **LSP plugin recommendation** dialog can appear after Claude edits a file. These conditions decide whether it appears and which plugin it offers:
+The **LSP plugin recommendation** dialog can appear after Claude edits a file. These conditions affect whether it appears and which plugin it offers:
 
 * **A plugin matches the file**: one of the marketplaces you've added, or the official marketplace Claude Code registered for you, lists a code intelligence plugin for that file's extension, and the plugin's binary is installed.
 * **Official first**: when more than one marketplace offers a plugin for the extension, the dialog offers the official marketplace's plugin.
 * **Once per session**: the dialog appears at most once in a session, for the first matching file Claude edits.
-* **Not for cloud sessions**: the dialog never appears when your terminal is attached to a cloud session, such as one you started with [`claude --cloud`](https://code.claude.com/docs/en/claude-code-on-the-web#from-terminal-to-cloud).
 
 ### Respond to the recommendation dialog
 
 The **LSP plugin recommendation** dialog names the plugin and offers these choices:
 
 * **Yes, install**: Claude Code installs the plugin for your user account and prints `<plugin> installed · restart to apply`. Start a new session to load the server.
-* **No, not now**: the dialog closes, and a later session can offer the plugin again. Pressing **Esc** does the same.
-* **Never for this plugin**: the dialog stops appearing for that plugin and still appears for others.
+* **Not now**: the dialog closes, and a later session can offer the plugin again. Pressing **Esc** does the same.
+* **Never for this plugin**: the dialog stops appearing for that plugin.
 * **Disable all LSP recommendations**: the dialog stops appearing for every language.
 
 If you don't choose an option, Claude Code closes it after 30 seconds and counts that as ignored. The count is kept across sessions. After five ignored dialogs, Claude Code stops recommending plugins, the same as if you'd chosen **Disable all LSP recommendations**.

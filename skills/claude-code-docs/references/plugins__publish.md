@@ -61,7 +61,7 @@ In your shell, add a local marketplace that lists the plugin with `claude plugin
 
 **5. Fill in the metadata users see**
 
-Set `description`, `author`, `homepage`, and `repository` in `plugin.json`, and add a `README.md` at the plugin root. `homepage` must parse as a URL. The [manifest reference](https://code.claude.com/docs/en/plugins/manifest-reference.md#fields) lists every field.
+Set `description`, `author`, `homepage`, and `repository` in `plugin.json`, and add a `README.md` at the plugin root. `homepage` must parse as a URL. For what each field accepts, see the [manifest reference](https://code.claude.com/docs/en/plugins/manifest-reference.md#fields).
 
 **6. Run your eval suite**
 
@@ -128,13 +128,13 @@ Users receive a release when they ask for it or when auto-update is on for your 
 
 [Anthropic's directory](https://claude.ai/directory) is the catalog people browse on claude.ai and in Cowork to add plugins and connectors. One listing there reaches people on claude.ai, in Cowork, and in Claude Code. You submit from the developer portal at [claude.ai/directory/manage](https://claude.ai/directory/manage), and [Submit a plugin](https://claude.com/docs/plugins/submit#submit-a-plugin) on claude.com walks through the portal.
 
-Anthropic's official marketplace, `claude-plugins-official`, doesn't take submissions through the directory portal. If you work with an Anthropic partner contact, ask them about an official-marketplace listing.
+Anthropic's official marketplace, `claude-plugins-official`, doesn't take submissions through the directory portal.
 
 To submit a plugin:
 
 **1. Confirm you can submit**
 
-Submitting requires a paid claude.ai plan. On Pro, Max, and Ultra you submit from your own account. On Team and Enterprise, an Owner can submit, and on Enterprise an Owner can also grant the **Directory** permission to other members through a custom role under **Organization settings > Roles**. See [Confirm you can submit to the directory](https://claude.com/docs/directory/publish#confirm-you-can-submit-to-the-directory).
+Submitting requires a paid claude.ai plan. On Pro, Max, and Ultra you submit from your own account. On Team and Enterprise, an Owner can submit, and on Enterprise an Owner can also grant the **Directory** permission to other members through a custom role under [**Organization settings > Roles**](https://claude.ai/admin-settings/roles). See [Confirm you can submit to the directory](https://claude.com/docs/directory/publish#confirm-you-can-submit-to-the-directory).
 
 **2. Validate the plugin locally**
 
@@ -169,9 +169,29 @@ If you publish through your own marketplace and your `plugin.json` sets `version
 
 ### Tag a release
 
-Tag the release in git when other plugins declare a version range on yours, because those ranges resolve against tags. Otherwise you don't need a tag.
+Tag the release in git when other plugins declare a version range on yours, because those ranges resolve against tags.
 
 To tag, run `claude plugin tag` in your shell from the plugin directory. It creates a `{name}--v{version}` tag. Add `--push` to send the tag to `origin`. The [`plugin tag` reference](https://code.claude.com/docs/en/plugins/cli-reference#plugin-tag) lists its flags.
+
+### Offer an earlier compatible release
+
+To keep serving users whose Claude Code version is outside your newest release's [`engines` range](https://code.claude.com/docs/en/plugins/manifest-reference#fields), tag an earlier release that supports their version. Those users can then get that release when they install from your marketplace or update from a lower version. They need Claude Code v2.1.323 or later.
+
+For a `github`, `url`, `git-subdir`, or relative-path [source](https://code.claude.com/docs/en/plugins/marketplace-reference.md#plugin-sources), set up your tags and marketplace entry so that Claude Code can find the release:
+
+* **Tag each release**: set `version` in `plugin.json`, then [create and push a tag](https://code.claude.com/docs/en/plugins/dependencies.md#create-a-release-tag) in [the repository that hosts the plugin](https://code.claude.com/docs/en/plugins/dependencies.md#tag-plugin-releases-for-version-resolution). To tag a past release, check out its commit first
+* **Keep a compatible release among your five highest tags**: Claude Code tries up to five, highest first. It skips pre-release versions and tags at or above the out-of-range release's version, so increment `version` when you change the range
+* **Match the names**: give the entry the same `name` as `plugin.json`, because Claude Code looks up tags by the entry's name
+* **Leave `engines` out of the entry**: set the range in `plugin.json`. Claude Code applies the entry's range to an earlier release that sets none, which can exclude those users
+* **Leave the source unpinned**: omit `ref` and `sha` from the source. For a relative path, tell users to add your marketplace's git repository without a ref such as `#stable`
+* **Plan for users with no GitHub SSH key**: for a source written as `owner/repo`, or a relative path in a marketplace added that way, tell them to set [`CLAUDE_CODE_PLUGIN_PREFER_HTTPS=1`](https://code.claude.com/docs/en/env-vars#variables) so that the tag lookup uses HTTPS
+
+To test the setup:
+
+1. [Install a Claude Code version](https://code.claude.com/docs/en/setup.md#install-a-specific-version), v2.1.323 or later, that the earlier release supports and the newest doesn't.
+2. Add the marketplace from its git host.
+3. With the plugin not yet installed, run `claude plugin install deploy-helper@your-marketplace` in your shell.
+4. Look for text such as `Installed 1.4.0, the newest that works on your version`.
 
 ### Rename or remove a plugin
 

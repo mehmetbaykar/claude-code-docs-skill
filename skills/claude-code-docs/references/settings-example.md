@@ -100,7 +100,7 @@ One team's shared settings, committed to the repository so everyone who clones i
 * **Telemetry goes in managed or personal settings.** Claude Code ignores the [OpenTelemetry exporter variables](https://code.claude.com/docs/en/settings-reference.md#variables-claude-code-ignores-in-env) in a repository's settings files, apart from some values that turn telemetry off. Set them in [managed settings](https://code.claude.com/docs/en/monitoring-usage.md#administrator-configuration) for your organization, or in each person's `~/.claude/settings.json`.
 * **Allow rules wait for trust.** Allow rules and `extraKnownMarketplaces` entries take effect after each person [trusts this folder itself](https://code.claude.com/docs/en/permissions.md#project-allow-rules-and-workspace-trust), not only a parent folder; deny and ask rules apply in every session, trusted or not.
 * **The hook is a script in the repo.** This file's hook runs `.claude/hooks/block-rm.sh`; [How a hook resolves](https://code.claude.com/docs/en/hooks.md#how-a-hook-resolves) walks through writing it.
-* **Rules match the command and path as written.** `Bash(git push *)` doesn't match [`git -C . push`](https://code.claude.com/docs/en/permissions#bash-rule-limits). `Read(./.env)` on its own stops the file tools and commands that name the file, such as `cat .env`, but not [`grep -r` run over the directory](https://code.claude.com/docs/en/permissions#read-and-edit); the `sandbox` block in this file closes that gap, because the sandbox [adds your `Read` deny paths](https://code.claude.com/docs/en/settings-reference#sandbox-filesystem-denyread) to what every sandboxed command can't read.
+* **Rules match the command and path as written.** `Bash(git push *)` doesn't match [`git -C . push`](https://code.claude.com/docs/en/permissions#bash-rule-limits). Outside the sandbox, some Bash commands [can still read a file that a `Read` deny rule covers](https://code.claude.com/docs/en/permissions#what-read-and-edit-rules-cover), such as `grep -r` run from the directory that holds the file.
 
 > [tab] Copyable settings file
 >
@@ -128,7 +128,7 @@ One team's shared settings, committed to the repository so everyone who clones i
 >         "hooks": [
 >           {
 >             "type": "command",
->             "command": "${CLAUDE_PROJECT_DIR}/.claude/hooks/block-rm.sh"
+>             "command": "\"${CLAUDE_PROJECT_DIR}\"/.claude/hooks/block-rm.sh"
 >           }
 >         ]
 >       }
@@ -178,14 +178,14 @@ One team's shared settings, committed to the repository so everyone who clones i
 >     "ask": [
 >       "Bash(git push *)"
 >     ],
->     // Deny reads of env files and the secrets folder by the file tools and file-reading commands
+>     // Deny reads of env files and the secrets folder by the file tools and file commands Claude Code recognizes, such as cat
 >     "deny": [
 >       "Read(./.env)",
 >       "Read(./.env.*)",
 >       "Read(./secrets/**)"
 >     ]
 >   },
->   // Before every Bash command, run a script in the repo that can block it
+>   // Before every Bash tool call, run a script in the repo that can block it
 >   "hooks": {
 >     "PreToolUse": [
 >       {
@@ -193,7 +193,7 @@ One team's shared settings, committed to the repository so everyone who clones i
 >         "hooks": [
 >           {
 >             "type": "command",
->             "command": "${CLAUDE_PROJECT_DIR}/.claude/hooks/block-rm.sh"
+>             "command": "\"${CLAUDE_PROJECT_DIR}\"/.claude/hooks/block-rm.sh"
 >           }
 >         ]
 >       }
@@ -242,12 +242,12 @@ A `managed-settings.json` file that shows the shape of the managed keys, with on
 * [`allowManagedPermissionRulesOnly`](https://code.claude.com/docs/en/settings-reference#allowmanagedpermissionrulesonly) and [`allowManagedMcpServersOnly`](https://code.claude.com/docs/en/settings-reference#allowmanagedmcpserversonly) make the managed permission and MCP allowlists the only ones that apply
 * `allowedMcpServers` pins the MCP server by URL
 * `strictKnownMarketplaces` allows one plugin marketplace
-* `sandbox` sandboxes commands with a fixed network allowlist and no unsandboxed retry. Its `failIfUnavailable` key [stops Claude Code from starting where the sandbox can't run](https://code.claude.com/docs/en/sandboxing.md#enforce-sandboxing-with-managed-settings)
+* `sandbox` sandboxes commands with a fixed network allowlist and no unsandboxed retry. Its `failIfUnavailable` key [stops Claude Code from starting where the sandbox can't run](https://code.claude.com/docs/en/sandboxing.md#enforce-sandboxing-with-managed-settings), except in an Anthropic-hosted environment
 * `requiredMinimumVersion` sets a minimum Claude Code version
 * `cleanupPeriodDays` shortens retention of session transcripts and other local data to seven days
 * `companyAnnouncements` shows a message at startup
 
-Administrators deploy a file like this as `managed-settings.json`, or the same JSON through MDM or [server-managed settings](https://code.claude.com/docs/en/server-managed-settings.md). One deployed file applies to every machine or account it reaches. To give a group different values, deploy a different file or profile to that group, since [server-managed settings don't support per-group policy yet](https://code.claude.com/docs/en/server-managed-settings.md#current-limitations).
+Administrators deploy a file like this as `managed-settings.json`, or the same JSON through MDM or [server-managed settings](https://code.claude.com/docs/en/server-managed-settings.md). One deployed file applies to every machine or account it reaches. To give a group different values, deploy a different file or profile to that group. On an Enterprise plan, you can instead [give the group its own configuration](https://code.claude.com/docs/en/server-managed-settings.md#give-groups-different-settings) in server-managed settings.
 
 > [tab] Copyable settings file
 >
@@ -323,7 +323,7 @@ Administrators deploy a file like this as `managed-settings.json`, or the same J
 >   ],
 >   "enforceAvailableModels": true,
 >   "permissions": {
->     // Deny curl commands and reads of the project's .env file and secrets folder on every machine
+>     // On every machine, deny curl commands, and deny reads of the project's .env file and secrets folder by the file tools and file commands Claude Code recognizes
 >     "deny": [
 >       "Bash(curl *)",
 >       "Read(./.env)",
