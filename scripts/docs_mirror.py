@@ -5,7 +5,7 @@ This file is byte-identical in three repositories:
 
 - mehmetbaykar/claude-code-docs-skill
 - mehmetbaykar/codex-docs-skill
-- mehmetbaykar/cursor-docs-skill
+- mehmetbaykar/grok-build-docs-skill
 
 Each repository describes its product in ``scripts/fetch_docs.py``. Discovery,
 fetching, cleaning, validation, and publishing live here. The CI drift check
@@ -82,7 +82,7 @@ PLUGIN_MANIFESTS = (
 SIBLING_REPOSITORIES = (
     "mehmetbaykar/claude-code-docs-skill",
     "mehmetbaykar/codex-docs-skill",
-    "mehmetbaykar/cursor-docs-skill",
+    "mehmetbaykar/grok-build-docs-skill",
 )
 SHARED_FILES = (
     ".github/dependabot.yml",
@@ -1472,7 +1472,7 @@ def build_index(product: Product, entries: dict[str, dict], skipped: list[dict])
         "",
         (
             f"Invoke this skill with a topic: `/{product.skill} hooks` in Claude Code "
-            f"or Cursor, `${product.skill} hooks` in Codex."
+            f"or Grok Build, `${product.skill} hooks` in Codex."
         ),
         "",
     ]
