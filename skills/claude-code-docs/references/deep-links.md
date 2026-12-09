@@ -36,8 +36,6 @@ The platform that displays the link must allow custom URL schemes. For what GitH
 
 ### What a launched session shows
 
-A deep link never executes anything on its own. The link only chooses a directory and fills the prompt box. If you click a link from a page you do not trust, the prompt is still inert: nothing reaches the model until you read what was filled in and press Enter.
-
 When the session opens, a warning line below the input box reads `Prompt from an external link` and stays visible until you send or clear the prompt. For prompts over 1,000 characters, the warning includes the character count and tells you to scroll and review the full text before pressing Enter, since long prompts can push instructions off screen. Permission rules, `CLAUDE.md`, and trust prompts for the selected directory apply the same way as for any other session.
 
 ## Build a link
@@ -106,7 +104,7 @@ The example below adds an investigation entry point to an incident runbook for a
 3. Post initial findings in #incident.
 ```
 
-To use this in your own runbook, replace `acme/web-gateway` with your service's repository slug. Before engineers click step 2, they must have [sent a prompt in an interactive Claude Code session](#registration-and-supported-platforms) on their machine and opened Claude Code in their local clone.
+To use this in your own runbook, replace `acme/web-gateway` with your service's repository slug. Before engineers click step 2, their machine must have the [`claude-cli://` handler registered](#registration-and-supported-platforms), and they must have run `claude` in their local clone or worktree.
 
 ### Open a link from the shell
 
@@ -155,7 +153,7 @@ Claude Code registers the `claude-cli://` handler with your operating system on 
 * Send anything to an interactive `claude` session, such as a message or `/help`. Starting one and sending nothing doesn't register the handler.
 * Start Claude Code in [agent view](https://code.claude.com/docs/en/agent-view.md), such as with `claude agents`, in a folder you've [trusted](https://code.claude.com/docs/en/permissions.md#project-allow-rules-and-workspace-trust)
 
-You don't run a separate install command. Registration writes to user-level locations only:
+Registration writes to user-level locations only:
 
 | Platform | Handler location |
 | - | - |
@@ -174,6 +172,10 @@ The VS Code extension registers its own handler at `vscode://anthropic.claude-co
 ## Open a Claude Desktop session on an SSH connection
 
 Claude Desktop handles its own `claude://` links. To open a Desktop session on a remote machine over SSH, see [Open an SSH session from a link](https://code.claude.com/docs/en/desktop.md#open-an-ssh-session-from-a-link).
+
+## Open a session in the Claude mobile app
+
+To open the new-session page in the Claude app on iOS or Android, see [Start a session from a link](https://code.claude.com/docs/en/mobile.md#start-a-session-from-a-link).
 
 ## Troubleshooting
 

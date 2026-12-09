@@ -46,14 +46,14 @@ const options = { canUseTool: handleToolRequest };
 
 The callback fires in two cases:
 
-1. **Tool needs approval**: Claude wants to use a tool that isn't auto-approved by a [permission rule](https://code.claude.com/docs/en/agent-sdk/permissions.md) or permission mode. Check `tool_name` for the tool (e.g., `"Bash"`, `"Write"`).
-2. **Claude asks a question**: Claude calls the `AskUserQuestion` tool. Check if `tool_name == "AskUserQuestion"` to handle it differently. If you specify a `tools` array, include `AskUserQuestion` for this to work. See [Handle clarifying questions](#handle-clarifying-questions) for details.
+1. **Tool needs approval**: Claude makes a call that the [permission flow](https://code.claude.com/docs/en/agent-sdk/permissions.md#how-permissions-are-evaluated) hasn't already approved or denied. Check `tool_name` for the tool (for example, `"Bash"`, `"Write"`).
+2. **Claude asks a question**: Claude calls the `AskUserQuestion` tool. Check if `tool_name == "AskUserQuestion"` to handle it differently. If you specify a `tools` array, include `AskUserQuestion` for this to work. For more information, see [Handle clarifying questions](#handle-clarifying-questions).
 
 > [!WARNING]
 >
-> **The callback never fires for auto-approved tools.** Any approval earlier in the [permission evaluation flow](https://code.claude.com/docs/en/agent-sdk/permissions.md#how-permissions-are-evaluated), an allow rule or a mode like `acceptEdits` or `bypassPermissions`, resolves the call before `canUseTool` is consulted. If you list a tool bare in `allowed_tools`, a `canUseTool` check for that tool runs only when the [evaluation flow](https://code.claude.com/docs/en/agent-sdk/permissions.md#how-permissions-are-evaluated) routes the call back to a prompt, such as an ask rule or `plan` mode. For logic that must apply to every tool call, use a [`PreToolUse` hook](https://code.claude.com/docs/en/agent-sdk/hooks), which executes before the rest of the flow and can allow, deny, or modify requests.
+> **An earlier step can allow or deny a call before `canUseTool` runs.** The [permission evaluation flow](https://code.claude.com/docs/en/agent-sdk/permissions.md#how-permissions-are-evaluated) checks deny rules, the permission mode, and allow rules before your callback.
 >
-> An allow rule doesn't pre-approve the [actions no mode auto-approves](https://code.claude.com/docs/en/permission-modes.md#actions-no-mode-auto-approves); see [How permissions are evaluated](https://code.claude.com/docs/en/agent-sdk/permissions.md#how-permissions-are-evaluated) for which of them reach the callback and what happens in `dontAsk` and `auto` mode.
+> To check calls that run without your callback, such as file reads inside your [working directories](https://code.claude.com/docs/en/permissions.md#working-directories), use a [`PreToolUse` hook](https://code.claude.com/docs/en/agent-sdk/hooks), which can allow, deny, or modify them.
 
 You can also use the [`PermissionRequest` hook](https://code.claude.com/docs/en/agent-sdk/hooks#available-hooks) to send external notifications (Slack, email, push) when Claude is waiting for approval.
 
@@ -248,10 +248,13 @@ The `ask_user` and `askUser` helpers in the following snippets stand in for your
 
 > [tab] Approve with changes
 >
-> The user approves but wants to modify the request first. You can change the input before the tool executes. Claude sees the result but isn't told you changed anything. Useful for sanitizing parameters, adding constraints, or scoping access.
+> The user approves but wants to modify the request first. You can change the input before the tool executes. Useful for sanitizing parameters, adding constraints, or scoping access.
 >
 > ```python Python theme={null}
 > async def can_use_tool(tool_name, input_data, context):
+>     if not await ask_user(f"Allow {tool_name}?"):
+>         return PermissionResultDeny(message="User declined")
+>
 >     if tool_name == "Bash":
 >         # User approved, but scope all commands to sandbox
 >         sandboxed_input = {**input_data}
@@ -264,6 +267,10 @@ The `ask_user` and `askUser` helpers in the following snippets stand in for your
 >
 > ```typescript TypeScript theme={null}
 > canUseTool: async (toolName, input) => {
+>   if (!(await askUser(`Allow ${toolName}?`))) {
+>     return { behavior: "deny", message: "User declined" };
+>   }
+>
 >   if (toolName === "Bash") {
 >     // User approved, but scope all commands to sandbox
 >     const sandboxedInput = {
@@ -354,23 +361,28 @@ The `ask_user` and `askUser` helpers in the following snippets stand in for your
 >
 > ```python Python theme={null}
 > async def can_use_tool(tool_name, input_data, context):
->     if tool_name == "Bash" and "rm" in input_data.get("command", ""):
+>     if tool_name == "Bash" and input_data.get("command", "").startswith("rm "):
 >         # User doesn't want to delete, suggest archiving instead
 >         return PermissionResultDeny(
 >             message="User doesn't want to delete files. They asked if you could compress them into an archive instead."
 >         )
+>     if not await ask_user(f"Allow {tool_name}?"):
+>         return PermissionResultDeny(message="User declined")
 >     return PermissionResultAllow(updated_input=input_data)
 > ```
 >
 > ```typescript TypeScript theme={null}
 > canUseTool: async (toolName, input) => {
->   if (toolName === "Bash" && input.command.includes("rm")) {
+>   if (toolName === "Bash" && (input.command as string).startsWith("rm ")) {
 >     // User doesn't want to delete, suggest archiving instead
 >     return {
 >       behavior: "deny",
 >       message:
 >         "User doesn't want to delete files. They asked if you could compress them into an archive instead."
 >     };
+>   }
+>   if (!(await askUser(`Allow ${toolName}?`))) {
+>     return { behavior: "deny", message: "User declined" };
 >   }
 >   return { behavior: "allow", updatedInput: input };
 > };
@@ -613,10 +625,7 @@ For multi-select questions, pass an array of labels or join them with `", "`. Fo
 
 #### Support free-text input
 
-Claude's predefined options won't always cover what users want. To let users type their own answer:
-
-* Display an additional "Other" choice after Claude's options that accepts text input
-* Use the user's custom text as the answer value (not the word "Other")
+Claude's predefined options won't always cover what users want. To let users type their own answer, display an additional "Other" choice after Claude's options that accepts text input. Use the user's custom text as the answer value (not the word "Other").
 
 See the [complete example](#complete-example) below for a full implementation.
 

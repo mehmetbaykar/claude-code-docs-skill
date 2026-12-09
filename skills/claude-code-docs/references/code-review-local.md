@@ -14,9 +14,9 @@ The command works on any plan. The review runs in your own session, so it counts
 
 > [!NOTE]
 >
-> To have every pull request in a repository reviewed automatically on GitHub, see [Code Review](https://code.claude.com/docs/en/code-review.md), a managed service that an Owner turns on for your organization.
+> To have every pull request in a repository reviewed automatically on GitHub, see [Code Review](https://code.claude.com/docs/en/code-review.md), a managed service that an Owner of a Claude organization turns on.
 
-`/review` is an alias of `/code-review`. Before v2.1.223, `/review` was a separate command that ran a single-pass, read-only review of a GitHub pull request.
+`/review` is an alias of `/code-review`.
 
 **1. Run /code-review**
 
@@ -35,7 +35,7 @@ You can also add flags:
 
 **2. Keep working**
 
-The review runs as a background [subagent](https://code.claude.com/docs/en/sub-agents.md) with its own context window, so it doesn't fill your conversation. The findings arrive in your conversation when the review completes.
+In a terminal session, the review runs as a background [subagent](https://code.claude.com/docs/en/sub-agents.md) with its own context window, so it doesn't fill your conversation. The findings arrive in your conversation when the review completes.
 
 **3. Act on the findings**
 
@@ -43,7 +43,9 @@ Ask Claude to fix what the review found. With `--fix` or `--comment`, Claude app
 
 ## Choose what to review
 
-To review something other than your current branch, type a target after the effort level and any flags. Claude receives that text as the review target. A target can be a pull request number, a branch name, a file path, or a Git revision range. Find what you want reviewed in the first column and type what the second column shows:
+To review something other than your current branch, type a target after the effort level and any flags. Claude receives that text as the review target. A target can be a pull request number, a branch name, a file path, or a Git revision range.
+
+The following table shows what to type for common targets:
 
 | To point the review at | Type |
 | :- | :- |
@@ -64,7 +66,9 @@ Check these before you run a review, especially with `--fix`:
 
 * **Edits**: without `--fix`, the review's instructions ask Claude for a report only. With `--fix`, they also ask it to apply the findings to your working tree. Either way, any edit goes through your permission mode.
 * **Rewinding**: a background review applies its `--fix` edits outside your session's [checkpoints](https://code.claude.com/docs/en/checkpointing.md#subagent-edits-not-restored). After one, `/rewind` restores only the files Claude had already edited in your conversation. The review's edits to other files stay, so use git to revert them. When the review [runs in the foreground](#run-in-the-foreground), it edits your working tree during your own turn, so `/rewind` restores its edits as usual.
-* **Instructions**: the review follows your `CLAUDE.md`, including in a non-interactive `-p` run. It doesn't read `REVIEW.md`. That file configures the managed [Code Review service](https://code.claude.com/docs/en/code-review-customize.md#use-review-md-for-review-only-rules) on GitHub pull requests.
+* **`CLAUDE.md`**: the review follows your `CLAUDE.md`, including in a non-interactive `-p` run.
+* **Root `REVIEW.md`**: the review follows the root [`REVIEW.md`](https://code.claude.com/docs/en/code-review-customize#use-review-md-for-review-only-rules) from your `origin` remote's default branch, as of your last fetch. Requires Claude Code v2.1.333 or later.
+* **Subdirectory `REVIEW.md` files**: when you pass a commit range or omit the [target](#choose-what-to-review), the review also follows the default branch's `REVIEW.md` files in [most subdirectories](https://code.claude.com/docs/en/code-review-customize.md#when-a-subdirectory-review-md-doesnt-apply) with committed changes. Requires Claude Code v2.1.334 or later.
 
 ## How findings are reported
 
@@ -92,8 +96,6 @@ When you don't type a level, the review reuses the last level from `low` through
 * **Non-interactive runs**: a level you pass in a non-interactive `-p` run doesn't update the remembered level
 * **`ultra`**: the review neither uses nor updates the remembered level
 * **No level ever typed**: the review uses the session's current effort
-
-Before v2.1.223, a `/code-review` without a level always used the session's current effort.
 
 ### Post findings to a GitLab merge request
 
@@ -159,7 +161,7 @@ To run a cloud review from a script or CI job, use the [`claude ultrareview` sub
 
 `/code-review` is a [bundled skill](https://code.claude.com/docs/en/skills.md#bundled-skills): its instructions are built into Claude Code, so there is no `SKILL.md` file on disk to open or edit. To give every review project rules to follow, add them to your `CLAUDE.md`. To go further, start from one of these pages:
 
-* **Replace the command**: a project or personal skill named `code-review` runs in place of the bundled one, and the `/review` alias keeps running the bundled review. See [Resolve skills that share a name](https://code.claude.com/docs/en/skills.md#resolve-skills-that-share-a-name).
+* **Replace the command**: write a project or personal skill named `code-review` to replace `/code-review`. See [Resolve skills that share a name](https://code.claude.com/docs/en/skills.md#resolve-skills-that-share-a-name).
 * **Build your own reviewer**: write a reviewer [subagent](https://code.claude.com/docs/en/sub-agents.md) or a review [skill](https://code.claude.com/docs/en/skills.md)
 * **Use a neighboring command**: [`/simplify`](https://code.claude.com/docs/en/commands) reviews for cleanup only and applies its fixes, and [`/verify`](https://code.claude.com/docs/en/commands) runs your app to confirm a change works
 

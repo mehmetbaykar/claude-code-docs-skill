@@ -320,9 +320,11 @@ In the TypeScript SDK, you can pass a custom prompt as an array of strings inste
 
 > [!NOTE]
 >
-> Claude Code splits the prompt only when it calls the Claude API directly or runs on [Claude Platform on AWS](https://code.claude.com/docs/en/claude-platform-on-aws.md). In every other configuration, such as Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry, or an [LLM gateway](https://code.claude.com/docs/en/llm-gateway-connect.md), it sends the whole prompt as one block, the same as passing one string. The same happens whenever you set [`CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS=1`](https://code.claude.com/docs/en/llm-gateway-protocol#disable-pre-release-capabilities).
+> Outside the Claude API and [Claude Platform on AWS](https://code.claude.com/docs/en/claude-platform-on-aws.md), such as on Amazon Bedrock or an [LLM gateway](https://code.claude.com/docs/en/llm-gateway-connect.md), splitting the prompt requires Claude Code v2.1.334 or later. You also need v2.1.334 or later when pre-release capabilities are off, such as after you set [`CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS=1`](https://code.claude.com/docs/en/llm-gateway-protocol#disable-pre-release-capabilities). The TypeScript Agent SDK bundles Claude Code v2.1.334 or later from v0.3.334.
 
-To split the prompt, import `SYSTEM_PROMPT_DYNAMIC_BOUNDARY` from `@anthropic-ai/claude-agent-sdk` and pass it as its own array element between the two parts. The SDK sends the strings before the marker as one text block and the strings after it as a second block, each with its own cache breakpoint. In the example below, a support agent loads its triage instructions from a file and receives details about one ticket on each request, so the instructions stay cached while the ticket details change:
+To split the prompt, import `SYSTEM_PROMPT_DYNAMIC_BOUNDARY` from `@anthropic-ai/claude-agent-sdk` and pass it as its own array element between the static part and the per-request part. The SDK sends the strings before the marker as one text block and the strings after it as a second block, each with its own cache breakpoint.
+
+In the example below, a support agent loads its triage instructions from a file and receives details about one ticket on each request:
 
 ```typescript TypeScript
 import { readFile } from "node:fs/promises";
@@ -378,7 +380,7 @@ Recording an `append` or custom prompt by default requires Claude Code v2.1.265 
 
 ## Context Claude Code adds outside the system prompt
 
-System reminders are messages Claude Code adds to the conversation during a session to give Claude context, such as the contents of your CLAUDE.md files or a note that a file changed on disk. Claude Code sends them in the conversation, not in the system prompt, so most reach Claude whether you use the `claude_code` preset or pass your own string as `systemPrompt`.
+System reminders are messages Claude Code adds to the conversation during a session to give Claude context, such as the contents of your CLAUDE.md files. Claude Code sends them in the conversation, not in the system prompt, so most reach Claude whether you use the `claude_code` preset or pass your own string as `systemPrompt`.
 
 This section covers the [reminders most likely to change how your agent behaves](#reminders-claude-code-adds-to-the-conversation), how to [turn off the ones your agent replaces](#turn-off-the-context-your-agent-replaces), and how to [see what Claude received](#see-what-claude-received) in a specific request.
 
@@ -393,7 +395,7 @@ System reminders are text Claude Code adds to the conversation alongside the pro
 * **Available skills**: the names and descriptions of the [skills](https://code.claude.com/docs/en/agent-sdk/skills.md) Claude can call
 * **Available subagents**: the names and descriptions of the [subagents](https://code.claude.com/docs/en/agent-sdk/subagents.md) Claude can start
 * **Task list nudges**: in a [session that has the task-tracking tools](https://code.claude.com/docs/en/agent-sdk/todo-tracking.md#model-availability), a prompt to update the task list when Claude hasn't touched it for several turns
-* **File-changed notes**: a note that a file Claude read earlier has changed on disk
+* **File-changed notes**: a note that a file Claude edited earlier has since changed on disk
 
 Claude Code introduces your CLAUDE.md files with a line telling Claude that the instructions override default behavior.
 
@@ -488,7 +490,7 @@ The four customization methods differ in where they live, how they're shared, an
 | **Persistence** | Per-project file | Saved as files | Session only | Session only |
 | **Reusability** | Per-project | Across projects | Code duplication | Code duplication |
 | **Management** | On filesystem | CLI + files | In code | In code |
-| **Default tools** | Preserved | Preserved | Preserved | Lost (unless included) |
+| **Tool guidance** | Preserved | Preserved | Preserved | Lost (unless included) |
 | **Built-in safety** | Maintained | Maintained | Maintained | Must be added |
 | **Customization level** | Additions only | Additions; can omit coding instructions | Additions only | Complete control |
 | **Version control** | With project | Yes | With code | With code |

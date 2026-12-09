@@ -6,7 +6,7 @@ path: /docs/en/plugins/components
 
 # Add components to a plugin
 
-> Add skills, hooks, MCP servers, and every other component type to a Claude Code plugin, with an example that validates for each.
+> Add skills, hooks, MCP servers, and other component types to a Claude Code plugin, with an example that validates for each.
 
 A Claude Code plugin is built from components, such as skills, agents, hooks, and MCP servers. Each component has a default folder in the plugin, an optional manifest key in `.claude-plugin/plugin.json` that replaces or adds to that folder, and a name the user sees. For each key's full field table, see the [manifest reference](https://code.claude.com/docs/en/plugins/manifest-reference.md#fields).
 
@@ -24,7 +24,7 @@ After you add a component, run `/reload-plugins` in a running session or start a
 
 ## Explore the plugin directory
 
-The explorer shows an example plugin, `my-plugin`, that has one of every kind of component in its default location:
+The explorer shows an example plugin, `my-plugin`, that has these components in their default locations:
 
 * A review skill and an `about` command
 * A security-review subagent
@@ -33,14 +33,13 @@ The explorer shows an example plugin, `my-plugin`, that has one of every kind of
 * An output style and a color theme
 * A route-audit workflow
 * A `hello-plugin` executable
-* Default settings
 * A local MCP server and a Go language server
 
 Each file is the smallest valid example of its format, there to show the shape rather than to be useful: a real skill or agent carries full instructions and often supporting files, and a real hook or monitor does real work. The sections after the explorer use the same files as their examples and link to fuller ones. Select a file or folder to read what it's for, see what goes in it, and find the section that covers it.
 
 What goes in a plugin
 
-This example plugin, `my-plugin`, has one of every kind of component, each in its default location. Select a file or folder to read what it’s for and see what goes in it.
+This example plugin, `my-plugin`, has the components listed here, each in its default location. Select a file or folder to read what it’s for and see what goes in it.
 
 Plugin directory
 
@@ -178,16 +177,6 @@ The hook in `hooks/hooks.json` runs a script, and this folder is where the examp
 ```bash
 #!/bin/bash
 npx prettier --write .
-```
-
-A `settings.json` at the plugin root holds [settings](https://code.claude.com/docs/en/settings-reference.md) that apply while the plugin is enabled, so a plugin can change how the session behaves and not only add components. Only two keys take effect from a plugin, [`agent`](https://code.claude.com/docs/en/settings-reference#agent) and [`subagentStatusLine`](https://code.claude.com/docs/en/settings-reference#subagentstatusline); every other key is dropped. See [Default settings](#default-settings).
-
-This one sets `agent`, which runs the session's main thread as the plugin's own `security-reviewer` agent, so that agent's system prompt, tool restrictions, and model apply to the whole session:
-
-```json
-{
-  "agent": "security-reviewer"
-}
 ```
 
 An [MCP server](https://code.claude.com/docs/en/mcp.md) gives Claude tools from an external system. Declare it in `.mcp.json` at the plugin root. This one starts a local server from a script inside the plugin, and appears in `/mcp` as `plugin:my-plugin:db`:
@@ -433,7 +422,7 @@ A bundle's own manifest can declare settings the server needs from the user in a
 
 Users supply the values in one of two ways:
 
-* **In `/plugin`**: select the plugin on the **Installed** tab and choose **Configure**
+* **In `/plugin`**: for a plugin from a marketplace, select it on the **Installed** tab and choose **Configure**
 * **At install, from the shell**: pass [`--config <server>.<key>=<value>`](https://code.claude.com/docs/en/plugins/cli-reference#plugin-install) to `claude plugin install`. Requires Claude Code v2.1.285 or later, and works only for a bundle packaged inside the plugin.
 
 For transports and authentication, see [MCP](https://code.claude.com/docs/en/mcp.md#plugin-provided-mcp-servers).
@@ -456,7 +445,7 @@ An LSP server gives Claude diagnostics and code navigation for a language. If an
 
 The file maps each server name directly to its configuration, with no wrapper object around the map. `command` is the binary's name, with its arguments in `args`. `extensionToLanguage` needs at least one extension, each starting with `.`.
 
-`claude plugin validate` doesn't read this file. When any entry is invalid, the whole file is skipped at load and `Invalid LSP server config for ".lsp.json"` appears in the `/plugin` **Errors** tab.
+An invalid `.lsp.json` file still passes the `claude plugin validate` command. To check the file, load the plugin and open the `/plugin` **Errors** tab. If any entry is invalid, you see `Invalid LSP server config for ".lsp.json"` and Claude Code skips the file.
 
 Your plugin configures the connection but doesn't install the server binary, and each file extension gets one server:
 
@@ -470,6 +459,13 @@ For `transport`, timeouts, restarts, and the other fields, see [`lspServers`](ht
 Send log output to stderr, not stdout. Claude Code reads a server's stdout as protocol messages only, and accepts message headers up to 64 KiB and a message body up to 32 MiB.
 
 Claude Code disconnects a server that exceeds either limit or writes non-protocol output to stdout, and counts the disconnect as a crash for `restartOnCrash` and `maxRestarts`. When you run with `--debug`, Claude Code writes an error naming the cause to the debug log.
+
+#### Configure a slow language server
+
+If your language server starts slowly, omit `startupTimeout` from the server's [`.lsp.json` or `lspServers` entry](https://code.claude.com/docs/en/plugins/manifest-reference#lspservers) and set `requestTimeout` higher than the time it takes to answer the initialize request. If you don't set `requestTimeout`, requests time out after `60000` milliseconds. The result of a slow startup depends on whether you set `startupTimeout`:
+
+* **Unset**: requests wait for the server. If it takes longer than `requestTimeout` to start, Claude's [LSP tool](https://code.claude.com/docs/en/tools-reference.md#lsp-tool-behavior) calls return an `is still starting` error right away until it's ready.
+* **Set**: if the server doesn't start within `startupTimeout`, the waiting request fails and Claude Code stops the server. Claude Code restarts it on the next request, up to `maxRestarts` times, which is three by default. If the last restart also times out, or if you set `restartOnCrash` to `false`, the server stays stopped until you run `/reload-plugins`.
 
 ### Executables
 
@@ -485,30 +481,6 @@ Make it executable with `chmod +x bin/hello-plugin` and load the plugin. When yo
 Plugin `bin/` directories come after the user's own `PATH` entries, so a plugin can't shadow `git`, `ls`, or another system command.
 
 claude.ai and Cowork don't install a plugin that has a top-level `bin/` directory, including one you [distribute through claude.ai organization settings](https://claude.com/docs/plugins/org-sync#keep-executables-out-of-the-top-level-bin-directory).
-
-### Default settings
-
-To set defaults that apply while the plugin is enabled, add a `settings.json` at the plugin root, or put the same object inline in the `settings` manifest key. Two keys take effect, `agent` and `subagentStatusLine`, and every other key is dropped.
-
-Set `agent` to run one of the plugin's own agents as the main thread:
-
-```json settings.json
-{
-  "agent": "security-reviewer"
-}
-```
-
-Load the plugin and start a session. Claude then answers in the main conversation with the `security-reviewer` agent's system prompt and model.
-
-For everything the key controls, see the [`agent` setting](https://code.claude.com/docs/en/settings-reference#agent).
-
-When the same key is set in more than one place, these rules decide which value applies:
-
-* **File over manifest**: when both exist and `settings.json` sets at least one supported key, `settings.json` applies and the manifest's `settings` is ignored
-* **User settings over plugin defaults**: across settings sources, plugin defaults are the lowest layer, so a user's own `agent` in `~/.claude/settings.json` overrides yours
-* **Two plugins set the same key**: the value from the plugin loaded last applies, and `claude --debug` logs `overrides setting`
-
-For the `subagentStatusLine` shape, see [subagent status lines](https://code.claude.com/docs/en/statusline.md#subagent-status-lines).
 
 ### Themes and output styles
 
@@ -632,7 +604,7 @@ The dialog is part of the interactive `/plugin` interface. When the user does an
 
 To open the same dialog at any time, the user runs `/plugin configure <plugin>@<marketplace>`.
 
-The VS Code extension's [Manage plugins dialog](https://code.claude.com/docs/en/vs-code.md#install-plugins) asks for unset options as a form after an install, and a gear icon on the plugin's row opens the form again with every option.
+After the user installs the plugin from the VS Code extension's [Manage plugins dialog](https://code.claude.com/docs/en/vs-code.md#install-plugins), a form asks for unset options that are marked `required` and have no `default` value.
 
 The `claude plugin install` shell command never prompts for `userConfig` values. To set values from the shell, pass each one as `--config KEY=VALUE` when you install, or pipe a JSON object to [`claude plugin configure --values-stdin`](https://code.claude.com/docs/en/plugins/cli-reference#plugin-configure) afterward.
 

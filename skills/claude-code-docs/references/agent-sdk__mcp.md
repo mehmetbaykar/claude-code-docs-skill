@@ -74,7 +74,9 @@ You can configure MCP servers in code when calling `query()`, or in a `.mcp.json
 
 ### Add a server in code
 
-Pass MCP servers directly in the `mcpServers` option. This example starts a local filesystem MCP server for `/Users/me/projects`. Replace that path with a directory on your machine:
+Pass MCP servers directly in the `mcpServers` option. The example below starts a local filesystem MCP server. The path in `args` has to exist for the server to start.
+
+Replace `/Users/me/projects` with your session's [working directory](https://code.claude.com/docs/en/agent-sdk/configuration.md#set-the-working-directory):
 
 ```typescript TypeScript
 import { query } from "@anthropic-ai/claude-agent-sdk";
@@ -140,24 +142,21 @@ Create a `.mcp.json` file at your project root. The file is picked up when the `
 
 ## Connection timing
 
-Claude Code starts connecting your MCP servers when the session starts, and sends the [init message](#error-handling) once the first-turn wait, if any, ends. How long the first turn waits for a server depends on where you configured it. If you set `permissionPromptToolName`, the first turn always waits for that tool's server, up to `MCP_TIMEOUT`, wherever you configured it.
+Your MCP servers start connecting when the session starts, and the first turn waits for some of them so Claude can use their tools right away.
 
-For a server in `options.mcpServers`, find its type in the first column to see how long the first turn waits for it.
+The following table shows how long the first turn waits for servers from `options.mcpServers`, plugins, and settings files:
 
-| Server type | Delays the first turn? | First-turn wait timeout |
-| :- | :- | :- |
-| stdio server, or HTTP/SSE server without a cached tool list | Yes, until it connects | [`MCP_TIMEOUT`](https://code.claude.com/docs/en/env-vars), 30 seconds by default; the connection fails at that deadline |
-| Remote server with a cached tool list, saved by Claude Code from a previous connection | No; the cached tools are available from the first turn | None; connects on its first tool call, and that deferred connect has its own timeout |
-| In-process [SDK server](#sdk-mcp-servers) | Yes, until it connects and lists its tools | [`MCP_TIMEOUT`](https://code.claude.com/docs/en/env-vars), 30 seconds by default, per connect attempt; the connection fails at that deadline |
+| Server | How long the first turn waits |
+| :- | :- |
+| HTTP or SSE server with a [cached tool list](https://code.claude.com/docs/en/mcp.md#server-status-detail) | No wait. The first turn starts with the cached tools, and the server connects on its first tool call |
+| Any other server that provides your [`permissionPromptToolName`](https://code.claude.com/docs/en/agent-sdk/typescript#options) tool | Up to the [`MCP_TIMEOUT`](https://code.claude.com/docs/en/env-vars) value, 30 seconds by default |
+| Any other stdio, HTTP, or SSE server in `options.mcpServers` | Until the server connects or fails. The connection [times out](#connection-timeouts) after `MCP_TIMEOUT` |
+| In-process [SDK server](#sdk-mcp-servers) in `options.mcpServers` | Until the server connects and lists its tools. Each connect attempt times out after `MCP_TIMEOUT` |
+| Any other server from a plugin or a [settings file](#from-a-config-file) such as `.mcp.json`, when `options.mcpServers` has a stdio, HTTP, or SSE server | Up to `MCP_TIMEOUT` |
+| Any other server from a plugin or a settings file, when you turn [tool search](https://code.claude.com/docs/en/agent-sdk/tool-search.md#configure-tool-search) off, your model lacks it, or you set `ANTHROPIC_BASE_URL` to a [gateway](https://code.claude.com/docs/en/mcp.md#tool-search-through-a-gateway) and leave `ENABLE_TOOL_SEARCH` unset | Up to 2 seconds |
+| Any other server from a plugin or a settings file | Up to 2 seconds for a [named server](#named-servers) or one that sets [`alwaysLoad: true`](#make-startup-wait-for-servers), and no wait for other servers |
 
-A server has a cached tool list only when the [MCP discovery cache](https://code.claude.com/docs/en/mcp.md#server-status-detail) is on.
-
-Servers from [settings files](#from-a-config-file) such as `.mcp.json`, or from plugins, often still show `pending` in the init message. How long the first turn waits for them depends on `options.mcpServers` and tool search:
-
-* **`options.mcpServers` includes a stdio, HTTP, or SSE server**: the first turn waits for the pending settings-file and plugin servers too, up to `MCP_TIMEOUT`.
-* **Otherwise, when `ANTHROPIC_BASE_URL` points to a [gateway](https://code.claude.com/docs/en/mcp.md#tool-search-through-a-gateway) and [`ENABLE_TOOL_SEARCH`](https://code.claude.com/docs/en/mcp#configure-tool-search) is unset**: the first turn waits up to 2 seconds for every pending settings-file and plugin server.
-* **Otherwise, with [tool search](https://code.claude.com/docs/en/agent-sdk/tool-search.md) on, which is the default**: the first turn waits up to 2 seconds, and only for pending servers that set [`alwaysLoad: true`](https://code.claude.com/docs/en/mcp#exempt-a-server-from-deferral) or that you [named](#named-servers). The rest keep connecting in the background, and Claude [reaches their tools](https://code.claude.com/docs/en/mcp.md#tool-availability) once they connect.
-* **Otherwise, with tool search off**: the first turn waits up to 2 seconds for every pending settings-file and plugin server. Tool search is off when your [`ENABLE_TOOL_SEARCH` value or model](https://code.claude.com/docs/en/agent-sdk/tool-search#configure-tool-search) turns it off, or when you exclude the `ToolSearch` tool, for example through `disallowedTools`.
+A server that's still connecting when the first turn starts shows a `pending` status in the [init message](#error-handling). It keeps connecting in the background, and Claude can [use the server's tools](https://code.claude.com/docs/en/mcp.md#tool-availability) once it connects.
 
 ### Named servers
 
@@ -165,15 +164,15 @@ You name a server by listing any of its tools, such as `mcp__github__list_issues
 
 ### Set the first-turn wait yourself
 
-To choose the first-turn wait yourself, set `CLAUDE_CODE_MCP_STARTUP_WAIT_MS` in the [`env` option](https://code.claude.com/docs/en/agent-sdk/configuration#set-environment-variables), for example `CLAUDE_CODE_MCP_STARTUP_WAIT_MS: "5000"`. The first turn then waits up to that many milliseconds for pending settings-file and plugin servers, whether or not tool search is on. The same limit replaces the `MCP_TIMEOUT` wait for the stdio, HTTP, and SSE servers in `options.mcpServers`.
+To lengthen or shorten the first-turn wait, set the `CLAUDE_CODE_MCP_STARTUP_WAIT_MS` environment variable in the [`env` option](https://code.claude.com/docs/en/agent-sdk/configuration#set-environment-variables), for example `CLAUDE_CODE_MCP_STARTUP_WAIT_MS: "5000"`. Requires Claude Code v2.1.274 or later.
+
+The first turn then waits up to that many milliseconds for stdio, HTTP, and SSE servers that are still connecting, wherever you configured them. Set the variable to `0` to skip that wait.
 
 Three waits apply whatever value you set, including `0`:
 
 * **A `permissionPromptToolName` server**: up to `MCP_TIMEOUT`.
 * **An in-process [SDK server](#sdk-mcp-servers)**: up to `MCP_TIMEOUT` per connect attempt.
 * **A still-connecting [named server](#named-servers)**: at least up to 2 seconds, so a value below `2000` doesn't shorten its wait.
-
-Set the variable to `0` to skip the wait for every other server. Servers still pending when the wait ends keep connecting in the background. `CLAUDE_CODE_MCP_STARTUP_WAIT_MS` requires Claude Code v2.1.274 or later.
 
 ### Make startup wait for servers
 
@@ -203,7 +202,7 @@ Use the full tool names in `allowedTools` and in [MCP permission rules](https://
 
 ### Auto-approve with allowedTools
 
-Use `allowedTools` to auto-approve specific MCP tools so Claude can use them without a permission prompt:
+Use `allowedTools` to auto-approve specific MCP tools:
 
 ```typescript TypeScript hidelines={1,-1}
 const _ = {
@@ -390,7 +389,7 @@ Use the `env` field to pass API keys, tokens, and other credentials to the MCP s
 >     mcpServers: {
 >       "api-server": {
 >         command: "npx",
->         args: ["-y", "@your-org/api-mcp-server"],
+>         args: ["-y", ""],
 >         env: {
 >           API_KEY: process.env.API_KEY
 >         }
@@ -406,7 +405,7 @@ Use the `env` field to pass API keys, tokens, and other credentials to the MCP s
 >     mcp_servers={
 >         "api-server": {
 >             "command": "npx",
->             "args": ["-y", "@your-org/api-mcp-server"],
+>             "args": ["-y", ""],
 >             "env": {"API_KEY": os.environ["API_KEY"]},
 >         }
 >     },
@@ -421,7 +420,7 @@ Use the `env` field to pass API keys, tokens, and other credentials to the MCP s
 >   "mcpServers": {
 >     "api-server": {
 >       "command": "npx",
->       "args": ["-y", "@your-org/api-mcp-server"],
+>       "args": ["-y", ""],
 >       "env": {
 >         "API_KEY": "${API_KEY}"
 >       }
@@ -799,7 +798,7 @@ async def main():
 asyncio.run(main())
 ```
 
-A remote server's status can also change after it reports `"connected"`. When the connection to it drops mid-session, Claude Code moves the server back to `"pending"` while [reconnecting](https://code.claude.com/docs/en/mcp.md#automatic-reconnection). A later `mcpServerStatus()` call in TypeScript, or [`ClaudeSDKClient.get_mcp_status()`](https://code.claude.com/docs/en/agent-sdk/python#methods) in Python, can then report `"pending"` for a server you saw connected earlier, with no configuration change on your side.
+A remote server's status can also change after it reports `"connected"`. Claude Code moves the server back to `"pending"` while [reconnecting](https://code.claude.com/docs/en/mcp.md#automatic-reconnection). A later `mcpServerStatus()` call in TypeScript, or [`ClaudeSDKClient.get_mcp_status()`](https://code.claude.com/docs/en/agent-sdk/python#methods) in Python, can then report `"pending"` for a server you saw connected earlier, with no configuration change on your side.
 
 After five reconnection attempts fail, the server reports `"failed"`, or `"needs-auth"` when it needs authorizing again. A `"failed"` HTTP or SSE server can still return to `"connected"` without a call from you, because Claude Code keeps [retrying in the background](https://code.claude.com/docs/en/mcp.md#mid-session-drops-of-a-remote-server) after a transient error. To retry manually, call [`reconnectMcpServer()`](https://code.claude.com/docs/en/agent-sdk/typescript#methods) in TypeScript or [`ClaudeSDKClient.reconnect_mcp_server()`](https://code.claude.com/docs/en/agent-sdk/python#methods) in Python.
 
@@ -890,7 +889,7 @@ To change the token limit, set the [`MAX_MCP_OUTPUT_TOKENS`](https://code.claude
 ## Related resources
 
 * **[Custom tools guide](https://code.claude.com/docs/en/agent-sdk/custom-tools.md)**: Build your own MCP server that runs in-process with your SDK application
-* **[Permissions](https://code.claude.com/docs/en/agent-sdk/permissions.md)**: Control which MCP tools your agent can use with `allowedTools` and `disallowedTools`
+* **[Permissions](https://code.claude.com/docs/en/agent-sdk/permissions.md)**: Pre-approve MCP tools with `allowedTools` and deny them with `disallowedTools`
 * **[TypeScript SDK reference](https://code.claude.com/docs/en/agent-sdk/typescript.md)**: Full API reference including MCP configuration options
 * **[Python SDK reference](https://code.claude.com/docs/en/agent-sdk/python.md)**: Full API reference including MCP configuration options
 * **[MCP server directory](https://github.com/modelcontextprotocol/servers)**: Browse available MCP servers for databases, APIs, and more
