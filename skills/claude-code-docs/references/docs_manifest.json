@@ -995,8 +995,8 @@
       "title": "Claude Code Desktop in WSL"
     },
     "desktop.md": {
-      "hash": "d657515ed65ab791a09186218eb8f04f63c71a0c0965f45b26a652522d9dfe17",
-      "last_updated": "2026-12-08T21:22:12+00:00",
+      "hash": "87ac4297cd519cd19d818c7d753bb39fe59efacf42cf5fdaccc6e9be9fbd515b",
+      "last_updated": "2026-12-09T03:30:17+00:00",
       "original_url": "https://code.claude.com/docs/en/desktop",
       "path": "/docs/en/desktop",
       "section": "docs",
@@ -1305,8 +1305,8 @@
       "title": "Control MCP server access for your organization"
     },
     "managed-settings.md": {
-      "hash": "170bb23c8f0040ef3c1d0fddda08c970d850c6ecd4ef9cb24a3bf0eed7d795f6",
-      "last_updated": "2026-12-08T18:26:01+00:00",
+      "hash": "f6fea77b2922d572ab559e3f09f053c15f0caea52467c97749ad957d6892ad40",
+      "last_updated": "2026-12-09T03:30:26+00:00",
       "original_url": "https://code.claude.com/docs/en/managed-settings",
       "path": "/docs/en/managed-settings",
       "section": "docs",
@@ -1325,8 +1325,8 @@
       "title": "Connect to MCP servers"
     },
     "mcp.md": {
-      "hash": "0e25cfee1dcc9a5dfa923e48521bc9f18ad80e82c4c1dfe30247f73b9859bfd7",
-      "last_updated": "2026-12-08T00:41:05+00:00",
+      "hash": "4fe2487fd933998469afe67887441a7e7c377992debdca6884ad2fa9a7a2955d",
+      "last_updated": "2026-12-09T03:30:27+00:00",
       "original_url": "https://code.claude.com/docs/en/mcp",
       "path": "/docs/en/mcp",
       "section": "docs",
@@ -1545,8 +1545,8 @@
       "title": "Host and maintain a marketplace"
     },
     "plugins__install.md": {
-      "hash": "eab7598912100ab54f6b3b84fae5bde4f15e25c2149bccb326ae9cf2d9cf4a11",
-      "last_updated": "2026-12-08T18:26:07+00:00",
+      "hash": "05e4ade19a19977060cbf4f9b772201de32b2d72bf4955484a127c64aa992cc4",
+      "last_updated": "2026-12-09T03:30:33+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/install",
       "path": "/docs/en/plugins/install",
       "section": "docs",
@@ -1735,8 +1735,8 @@
       "title": "Recommend plugins for your org"
     },
     "plugins__security.md": {
-      "hash": "27b2cf6b9fc4fd73bd945e5d06a09c806365b8aba28264aa038dbd44ae0cecaa",
-      "last_updated": "2026-12-02T21:27:53+00:00",
+      "hash": "05342393df034ea96390cda8d9e55bfed506967356d33a50bdbdc5abba5cbd75",
+      "last_updated": "2026-12-09T03:30:38+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/security",
       "path": "/docs/en/plugins/security",
       "section": "docs",
@@ -1975,8 +1975,8 @@
       "title": "Self-hosted environments"
     },
     "server-managed-settings.md": {
-      "hash": "2caa66189b4e6aa4d2b7089a6daa0c90207a049c5444aa1c4e92013b385c1af8",
-      "last_updated": "2026-12-05T00:41:23+00:00",
+      "hash": "be6ffe7df6626bab3355dc23e2d872e38aa614872b2387a7f7275f9610305664",
+      "last_updated": "2026-12-09T03:30:44+00:00",
       "original_url": "https://code.claude.com/docs/en/server-managed-settings",
       "path": "/docs/en/server-managed-settings",
       "section": "docs",
@@ -2165,8 +2165,8 @@
       "title": "Voice dictation"
     },
     "vs-code.md": {
-      "hash": "b90ea92bceaf43fdcf9234a25c6c3822737dd5e05506b3910b01190b59613503",
-      "last_updated": "2026-12-08T18:26:22+00:00",
+      "hash": "26c2d6de0578820c7d12c0ac7d136f38ee979460d5af97f3716ff342dcb4fa73",
+      "last_updated": "2026-12-09T03:30:49+00:00",
       "original_url": "https://code.claude.com/docs/en/vs-code",
       "path": "/docs/en/vs-code",
       "section": "docs",
@@ -2229,7 +2229,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-09T00:41:58+00:00",
+  "last_updated": "2026-12-09T03:30:50+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
