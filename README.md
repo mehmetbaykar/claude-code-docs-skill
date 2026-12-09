@@ -59,7 +59,7 @@ python3 -m venv .venv
 .venv/bin/python scripts/fetch_docs.py
 ```
 
-[`scripts/fetch_docs.py`](scripts/fetch_docs.py) holds the Claude Code settings. Everything else in `scripts/`, `tests/`, and `.github/` is shared, byte for byte, with [codex-docs-skill](https://github.com/mehmetbaykar/codex-docs-skill) and [cursor-docs-skill](https://github.com/mehmetbaykar/cursor-docs-skill); `SHARED_FILES` in [`scripts/docs_mirror.py`](scripts/docs_mirror.py) lists the files. Change shared files in all three repositories on branches with the same name: CI's drift check (`python scripts/fetch_docs.py --check-drift`) compares against that branch in the other repositories, or their `main`, and fails while the files differ.
+[`scripts/fetch_docs.py`](scripts/fetch_docs.py) holds the Claude Code settings. Everything else in `scripts/`, `tests/`, and `.github/` is shared, byte for byte, with [codex-docs-skill](https://github.com/mehmetbaykar/codex-docs-skill) and [grok-build-docs-skill](https://github.com/mehmetbaykar/grok-build-docs-skill); `SHARED_FILES` in [`scripts/docs_mirror.py`](scripts/docs_mirror.py) lists the files. Change shared files in all three repositories on branches with the same name: CI's drift check (`python scripts/fetch_docs.py --check-drift`) compares against that branch in the other repositories, or their `main`, and fails while the files differ.
 
 ```text
 .
