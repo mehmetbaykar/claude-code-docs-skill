@@ -1015,8 +1015,8 @@
       "title": "Development containers"
     },
     "env-vars.md": {
-      "hash": "fecbcddb19755a931749254a819e561e7d2d93ba68f3ae8202c9105efb752532",
-      "last_updated": "2026-12-08T21:22:13+00:00",
+      "hash": "f38ec01efd4ec0072be5925dc20db298100b2fcfdf9ad9fc670e9a23c2b69b82",
+      "last_updated": "2026-12-09T15:26:21+00:00",
       "original_url": "https://code.claude.com/docs/en/env-vars",
       "path": "/docs/en/env-vars",
       "section": "docs",
@@ -1365,8 +1365,8 @@
       "title": "Claude Code on mobile"
     },
     "model-config.md": {
-      "hash": "84807699b350ee11ae0618a3c4ab1615b3fe7b3132326e6678cac89751226e07",
-      "last_updated": "2026-12-07T15:23:27+00:00",
+      "hash": "78827b8a18078ce8f7de4c30366c3dc9eef47f0483d2113872b838214941ce38",
+      "last_updated": "2026-12-09T15:26:31+00:00",
       "original_url": "https://code.claude.com/docs/en/model-config",
       "path": "/docs/en/model-config",
       "section": "docs",
@@ -2165,8 +2165,8 @@
       "title": "Voice dictation"
     },
     "vs-code.md": {
-      "hash": "26c2d6de0578820c7d12c0ac7d136f38ee979460d5af97f3716ff342dcb4fa73",
-      "last_updated": "2026-12-09T03:30:49+00:00",
+      "hash": "51b1f2f3090bbb5a78ace74c22b37ecf95226b3114a79f9db913913704b9c8e0",
+      "last_updated": "2026-12-09T15:26:54+00:00",
       "original_url": "https://code.claude.com/docs/en/vs-code",
       "path": "/docs/en/vs-code",
       "section": "docs",
@@ -2229,7 +2229,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-09T03:30:50+00:00",
+  "last_updated": "2026-12-09T15:26:55+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
