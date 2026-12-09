@@ -645,8 +645,8 @@
       "title": "Claude apps gateway spend limits"
     },
     "claude-apps-gateway.md": {
-      "hash": "5df2ea2676ea2068efb16641907bb832763c2786c78ce4aae2ff243a2a70c540",
-      "last_updated": "2026-12-03T03:33:12+00:00",
+      "hash": "95dc32a49c067570156e5b85e216c8a6c14a3ee252d1fe14de2e60c6528ab972",
+      "last_updated": "2026-12-09T21:23:38+00:00",
       "original_url": "https://code.claude.com/docs/en/claude-apps-gateway",
       "path": "/docs/en/claude-apps-gateway",
       "section": "docs",
@@ -1015,8 +1015,8 @@
       "title": "Development containers"
     },
     "env-vars.md": {
-      "hash": "f38ec01efd4ec0072be5925dc20db298100b2fcfdf9ad9fc670e9a23c2b69b82",
-      "last_updated": "2026-12-09T15:26:21+00:00",
+      "hash": "319dcfe23830f02c1d9b5f6e133636e9226fcd560d44ae18402d2c801f901b4b",
+      "last_updated": "2026-12-09T21:23:49+00:00",
       "original_url": "https://code.claude.com/docs/en/env-vars",
       "path": "/docs/en/env-vars",
       "section": "docs",
@@ -1255,8 +1255,8 @@
       "title": "Legal and compliance"
     },
     "llm-gateway-connect.md": {
-      "hash": "a696ea0adea6fc47efe15e3fb9efbd477ee9cafefd9d54f229385cea6cee3e9b",
-      "last_updated": "2026-12-03T06:44:41+00:00",
+      "hash": "add6ddd5443e62f3e51dbe968049dea015af16a64f71c48df40f06d368e667a2",
+      "last_updated": "2026-12-09T21:23:56+00:00",
       "original_url": "https://code.claude.com/docs/en/llm-gateway-connect",
       "path": "/docs/en/llm-gateway-connect",
       "section": "docs",
@@ -1305,8 +1305,8 @@
       "title": "Control MCP server access for your organization"
     },
     "managed-settings.md": {
-      "hash": "f6fea77b2922d572ab559e3f09f053c15f0caea52467c97749ad957d6892ad40",
-      "last_updated": "2026-12-09T03:30:26+00:00",
+      "hash": "1a021f8711a3c548461af18646cc54937d0d304aef6b6cac581d7f3bfced5828",
+      "last_updated": "2026-12-09T21:23:57+00:00",
       "original_url": "https://code.claude.com/docs/en/managed-settings",
       "path": "/docs/en/managed-settings",
       "section": "docs",
@@ -1865,8 +1865,8 @@
       "title": "Choose a sandbox environment"
     },
     "sandboxing.md": {
-      "hash": "8883eaeaceedccf0b20fbb6ded3d959061c7d91fddf2a632fc7cc86380b3ee90",
-      "last_updated": "2026-12-08T21:22:34+00:00",
+      "hash": "f4cb470b1b64fd9a0d5297c753d042d99fcab7e96c83cdae8d4ce2d5ea9e8f94",
+      "last_updated": "2026-12-09T21:24:11+00:00",
       "original_url": "https://code.claude.com/docs/en/sandboxing",
       "path": "/docs/en/sandboxing",
       "section": "docs",
@@ -1975,8 +1975,8 @@
       "title": "Self-hosted environments"
     },
     "server-managed-settings.md": {
-      "hash": "be6ffe7df6626bab3355dc23e2d872e38aa614872b2387a7f7275f9610305664",
-      "last_updated": "2026-12-09T03:30:44+00:00",
+      "hash": "7c8f5a7b473f2f540ae0b04aeb38999f538572deda67d5711d87ece47176235c",
+      "last_updated": "2026-12-09T21:24:14+00:00",
       "original_url": "https://code.claude.com/docs/en/server-managed-settings",
       "path": "/docs/en/server-managed-settings",
       "section": "docs",
@@ -2005,8 +2005,8 @@
       "title": "Example settings files"
     },
     "settings-reference.md": {
-      "hash": "0201c5259747d421e4180ddbb73eab6633a74ddca2cf9003f92bda17fe120e8f",
-      "last_updated": "2026-12-08T21:22:38+00:00",
+      "hash": "830bdc3628416c95216737c83b587270204dcefd45492910e521d5eb75af3d7c",
+      "last_updated": "2026-12-09T21:24:16+00:00",
       "original_url": "https://code.claude.com/docs/en/settings-reference",
       "path": "/docs/en/settings-reference",
       "section": "docs",
@@ -2229,7 +2229,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-09T18:28:06+00:00",
+  "last_updated": "2026-12-09T21:24:21+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
