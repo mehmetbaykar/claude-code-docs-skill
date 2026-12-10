@@ -435,8 +435,8 @@
       "title": "Claude Approvals and your GitHub rules"
     },
     "approvals-policy.md": {
-      "hash": "84b770b398b7496997ba15ea097a7b3c34a488a7291ff94c9b2096e0bc84ac43",
-      "last_updated": "2026-12-10T21:24:41+00:00",
+      "hash": "5b9db85929e394a2113822882570389db86ce18ac2e1c456f3ca23a3f891199f",
+      "last_updated": "2026-12-10T23:34:29+00:00",
       "original_url": "https://code.claude.com/docs/en/approvals-policy",
       "path": "/docs/en/approvals-policy",
       "section": "docs",
@@ -545,8 +545,8 @@
       "title": "Champion kit"
     },
     "changelog.md": {
-      "hash": "bb12b12bb1d2f15e852db2cd46d4b830491a9c568c34afd2ed9aeaa60af89d9f",
-      "last_updated": "2026-12-10T00:48:44+00:00",
+      "hash": "d733a83f7ccc9d6728898a3e437699314e7f2ca3c255aa5c3da01f00cdc9692f",
+      "last_updated": "2026-12-10T23:34:31+00:00",
       "original_url": "https://code.claude.com/docs/en/changelog",
       "path": "/docs/en/changelog",
       "section": "docs",
@@ -2259,7 +2259,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-10T21:25:30+00:00",
+  "last_updated": "2026-12-10T23:35:14+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",

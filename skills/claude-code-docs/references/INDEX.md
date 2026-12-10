@@ -2,7 +2,7 @@
 
 Local mirror of the Claude Code documentation from https://code.claude.com/docs/en/.
 
-Invoke this skill with a topic: `/claude-code-docs hooks` in Claude Code or Cursor, `$claude-code-docs hooks` in Codex.
+Invoke this skill with a topic: `/claude-code-docs hooks` in Claude Code or Grok Build, `$claude-code-docs hooks` in Codex.
 
 ## Documentation
 
