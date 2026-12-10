@@ -1158,7 +1158,7 @@ Set the default [permission mode](https://code.claude.com/docs/en/permission-mod
 * **Type**: string, one of:
   * `"default"`: Claude Code runs file reads inside your working directories and [some other actions](https://code.claude.com/docs/en/permission-modes.md#available-modes) without asking
   * `"acceptEdits"`: Claude Code also runs file edits and common filesystem commands such as `mkdir` and `mv` without asking
-  * `"plan"`: Claude Code reads and plans but blocks edits until you approve a plan
+  * `"plan"`: Claude Code reads and plans; see [plan mode](https://code.claude.com/docs/en/permission-modes.md#analyze-before-you-edit-with-plan-mode) for what runs during planning
   * `"auto"`: Claude Code runs without routine prompts; before actions such as shell commands and network requests run, a background classifier checks that they align with your request
   * `"dontAsk"`: Claude Code auto-denies every call that would otherwise prompt, though a [mod](https://code.claude.com/docs/en/plugins/mods/overview.md) you installed can still approve [some of those calls](https://code.claude.com/docs/en/permissions.md#precedence-among-rules-hooks-and-mods). File reads inside your working directories, other actions that need no approval, and pre-approved tools still run, apart from reads from [network paths](https://code.claude.com/docs/en/permissions.md#network-paths)
   * `"bypassPermissions"`: Claude Code runs everything without asking
@@ -4059,7 +4059,7 @@ A name takes effect only when the marketplace is registered on the machine and i
 
 ### `pluginTrustMessage`
 
-Add your organization's own text to the plugin trust warning in the `/plugin` details pane, for example to confirm that plugins from your internal marketplace are vetted. Users who [install from a git address](https://code.claude.com/docs/en/plugins/install.md#install-from-a-git-address) see your text after the install succeeds.
+Add your organization's own text to the plugin trust warning in the `/plugin` details pane, for example to confirm that plugins from your internal marketplace are vetted. On v2.1.339 or later, users who [type `/plugin install`](https://code.claude.com/docs/en/plugins/install#install-a-plugin) with `name@marketplace` or a [git address](https://code.claude.com/docs/en/plugins/install.md#install-from-a-git-address) see your text after the install succeeds.
 
 * **Scope**: [`Managed`](#scopes)
 * **Type**: string
@@ -4555,17 +4555,17 @@ This example allows only the stdio server that the listed `npx` command starts:
 }
 ```
 
-A [`deniedMcpServers`](#deniedmcpservers) entry takes precedence, so a server on both lists is blocked. Once the list contains any `serverCommand` entry, a stdio server must match a `serverCommand` entry, and once it contains any `serverUrl` entry, a remote server must match a `serverUrl` entry: a `serverName` match no longer admits that kind of server. See [Policy-based control with allowlists and denylists](https://code.claude.com/docs/en/managed-mcp.md#policy-based-control-with-allowlists-and-denylists).
+Once the allowlist contains any `serverCommand` entry, a stdio server must match a `serverCommand` entry. Once the allowlist contains any `serverUrl` entry, a remote server must match a `serverUrl` entry. See [Policy-based control with allowlists and denylists](https://code.claude.com/docs/en/managed-mcp.md#policy-based-control-with-allowlists-and-denylists).
 
 ### `allowManagedMcpServersOnly`
 
-Make the managed allowlist the only one that applies. Claude Code then reads [`allowedMcpServers`](#allowedmcpservers) from managed settings alone and ignores allowlists in user, project, and local settings; [`deniedMcpServers`](#deniedmcpservers) still merges from every settings scope, so users can still block servers for themselves. Administrators set it so a user's own settings can't broaden what the managed allowlist permits.
+Make the managed allowlist the only one that applies. Users can still block servers with [`deniedMcpServers`](#deniedmcpservers) entries in their user settings.
 
 * **Scope**: [`Managed`](#scopes)
 * **Type**: Boolean
   * `true`: Claude Code reads `allowedMcpServers` from managed settings alone and ignores allowlists in user, project, and local settings
   * `false`: allowlists from every settings scope merge
-* **Default**: `false`, so allowlists from every settings scope merge
+* **Default**: `false`
 
 This example locks the allowlist to managed settings and allows only the server named `github`:
 
@@ -4582,10 +4582,10 @@ Users can still add MCP servers of their own; only servers that match the manage
 
 ### `deniedMcpServers`
 
-Block specific MCP servers. Claude Code refuses to load a matching server wherever it's defined, including plugin servers, servers passed with `--mcp-config`, servers from `managed-mcp.json`, servers from [`managedMcpServers`](#managedmcpservers), and the claude.ai connectors [it fetches itself](https://code.claude.com/docs/en/mcp.md#how-connectors-reach-claude-code). In-process `type: "sdk"` servers are exempt; the app that started the session registers them.
+Block specific MCP servers. An entry in managed or user settings blocks a matching server wherever it's defined, other than in-process `type: "sdk"` servers. The entry can block servers from `managed-mcp.json` or [`managedMcpServers`](#managedmcpservers), and the claude.ai connectors [Claude Code fetches itself](https://code.claude.com/docs/en/mcp.md#how-connectors-reach-claude-code).
 
-* **Scope**: [`Any file`](#scopes). Entries from every file merge into one denylist, and [`allowManagedMcpServersOnly`](#allowmanagedmcpserversonly) doesn't change that. Deploy it in managed settings to enforce it.
-* **Type**: array of objects, each with exactly one key: `serverName`, a string, so a claude.ai connector's display name such as `"claude.ai Slack"` works; `serverCommand`, an array of the command and its arguments matched exactly; or `serverUrl`, a URL pattern with `*` wildcards
+* **Scope**: [`Any file`](#scopes). For servers users add, entries from every file merge into one denylist. Deploy entries in managed settings to enforce them.
+* **Type**: array of objects, each with exactly [one key](https://code.claude.com/docs/en/managed-mcp.md#match-servers-by-url-command-or-name): `serverName`, `serverCommand`, or `serverUrl`. Denylist `serverName` entries also accept a claude.ai connector's display name, such as `"claude.ai Slack"`
 * **Default**: unset, so no server is blocked; an empty array also blocks nothing
 
 ```json settings.json
@@ -4596,7 +4596,7 @@ Block specific MCP servers. Claude Code refuses to load a matching server wherev
 }
 ```
 
-The denylist takes precedence over [`allowedMcpServers`](#allowedmcpservers), so a server on both lists is blocked. See [Policy-based control with allowlists and denylists](https://code.claude.com/docs/en/managed-mcp.md#policy-based-control-with-allowlists-and-denylists).
+A denied server stays blocked even if it matches an [`allowedMcpServers`](#allowedmcpservers) entry. See [Policy-based control with allowlists and denylists](https://code.claude.com/docs/en/managed-mcp.md#policy-based-control-with-allowlists-and-denylists).
 
 ### `desktopMcpServersListScope`
 
@@ -6205,7 +6205,7 @@ Claude Code ignores this key in `settings.json`.
 
 ### `claudeInChromeDefaultEnabled`
 
-Start every interactive CLI session with [Chrome integration](https://code.claude.com/docs/en/chrome.md) on, without passing `--chrome` each time. If you run [`claude remote-control`](https://code.claude.com/docs/en/remote-control), a session it starts for one of your [project](https://code.claude.com/docs/en/claude-projects.md) threads follows this key too, except in `bypassPermissions` mode. With Claude Code v2.1.287 or later, this key also applies to sessions in the [VS Code extension](https://code.claude.com/docs/en/vs-code.md#automate-browser-tasks-with-chrome): see [Enable Chrome by default](https://code.claude.com/docs/en/chrome.md#enable-chrome-by-default).
+Start every interactive CLI session with [Chrome integration](https://code.claude.com/docs/en/chrome.md) on, without passing `--chrome` each time. If you run [`claude remote-control`](https://code.claude.com/docs/en/remote-control), a session it starts for one of your [project](https://code.claude.com/docs/en/claude-projects.md) threads follows this key too, except in `bypassPermissions` mode. With Claude Code v2.1.287 or later, this key also applies to sessions in the [VS Code extension](https://code.claude.com/docs/en/vs-code-guide.md#automate-browser-tasks-with-chrome): see [Enable Chrome by default](https://code.claude.com/docs/en/chrome.md#enable-chrome-by-default).
 
 You set this key when you turn Chrome on by default from `/chrome` or answer the ["Claude in Chrome extension detected" dialog](https://code.claude.com/docs/en/chrome.md#answer-the-startup-dialog). Appears in `/config` as **Claude in Chrome enabled by default**.
 
