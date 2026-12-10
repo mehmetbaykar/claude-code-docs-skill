@@ -10,7 +10,7 @@ path: /docs/en/sandboxing
 
 The Bash sandbox is a boundary that the operating system enforces around the shell commands Claude runs on your machine. You set which files and network domains those commands can reach, and the limits apply to Bash, PowerShell, and Monitor commands and the processes they start. Sandboxed commands still go through the regular permission flow unless you choose [auto-allow mode](#sandbox-modes), which can run them without asking you.
 
-The sandbox covers shell commands only. Claude's file tools, MCP servers, and hooks [run outside it](#what-runs-outside-the-sandbox).
+The sandbox covers shell commands only. Claude's file tools, MCP servers, and command hooks [run outside it](#what-runs-outside-the-sandbox).
 
 The sandbox runs on macOS, Linux, and WSL2. On native Windows, Claude Code runs commands unsandboxed. To use the sandbox on a Windows machine, run Claude Code inside a WSL2 distribution.
 
@@ -982,6 +982,16 @@ Close the Claude Code sessions running in your working directory, because a runn
 To keep a new folder from being renamed, move any top-level `HEAD` file or symlink out of your working directory before you start a new session there. With no `HEAD`, leave something in a folder to keep it.
 
 Before v2.1.315, a folder could be deleted with its contents. On an earlier version, [update Claude Code](https://code.claude.com/docs/en/setup.md#update-claude-code).
+
+### Writes to an allowed path fail when your home directory is behind a symlink
+
+If the path to your home directory goes through a symlink, sandboxed commands can't write to `~/` paths that you allow with [`allowWrite`](https://code.claude.com/docs/en/settings-reference#sandbox-filesystem-allowwrite), [`permissions.additionalDirectories`](https://code.claude.com/docs/en/settings-reference#permissions-additionaldirectories), or an [`Edit` rule](https://code.claude.com/docs/en/permissions#read-and-edit). On Claude Code v2.1.341 or later, the CLI warns `Sandboxed commands can't write through your symlinked home folder`. To list the affected paths, run `/status` in a CLI session.
+
+To allow the writes, keep your `~/` allow and deny entries and add their real paths. If an administrator manages your sandbox settings, ask them to follow these steps. Update the deny entries before the allowed paths:
+
+1. In your shell, run `cd ~ && /bin/pwd -P` to find your home directory's real path, such as `/data/you`.
+2. For each deny entry that matches, contains, or is inside an allowed path, add that entry's real path beside it. Otherwise the sandbox may not enforce the entry. Check [`denyRead`](https://code.claude.com/docs/en/settings-reference#sandbox-filesystem-denyread), [`denyWrite`](https://code.claude.com/docs/en/settings-reference#sandbox-filesystem-denywrite), [`credentials.files`](https://code.claude.com/docs/en/settings-reference#sandbox-credentials-files), and the `Read` and `Edit` deny rules in each [settings file](https://code.claude.com/docs/en/settings.md). In a permission rule, start the real path with `//`, as in `Read(//data/you/work/secrets/**)`.
+3. Add the real path of each allowed `~/` path. For example, add `/data/you/work` beside `~/work` in `allowWrite`, or `Edit(//data/you/work/**)` beside `Edit(~/work/**)`. Do the same for [`allowRead`](https://code.claude.com/docs/en/settings-reference#sandbox-filesystem-allowread) entries inside those paths.
 
 ### Bubblewrap fails to start inside a container
 
