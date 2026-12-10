@@ -208,9 +208,11 @@ In a rule's own `if`, a comparison with no answer fails the check, whoever appro
 
 ### `advisory`
 
-Under `advisory`, list classifier names or calls, such as `[claude/code_review, repo/change_risk]`. A `repo/` classifier listed here [can run](https://code.claude.com/docs/en/approvals-classifiers.md#when-a-classifier-runs), and each run is billed. List it in a rule that has a `verdict`.
+Under `advisory`, list classifier names or calls, such as `[claude/code_review, repo/change_risk]`. A `repo/` classifier listed here [can run](https://code.claude.com/docs/en/approvals-classifiers.md#when-a-classifier-runs), and each run is billed. If you list `claude/code_review`, you can be [billed for a review at each push](https://code.claude.com/docs/en/approvals-setup.md#what-approvals-costs), even where Code Review is off or [set to review less often](https://code.claude.com/docs/en/code-review-setup.md#set-when-reviews-run).
 
-To keep Code Review's automatic reviews, list `claude/code_review` here, or read it in an `if`, in a rule that has a `verdict` and matches the files you want reviewed.
+To let Approvals reuse a classifier's earlier review or answer after a push, write a condition for that classifier under [`reuse`](#reuse) in an enforced rule. Some pushes can still get a new, billed review.
+
+To keep Code Review's automatic reviews, list `claude/code_review` under `advisory`, or read it in an `if`, in a rule that matches the files you want reviewed. If a rule that names a classifier has an `if` or is in observe mode, give the rule a `verdict`.
 
 ### `reuse`
 
