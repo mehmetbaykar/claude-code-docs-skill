@@ -1,4 +1,4 @@
-# Identical in claude-code-docs-skill, codex-docs-skill, and cursor-docs-skill.
+# Identical in claude-code-docs-skill, codex-docs-skill, and grok-build-docs-skill.
 # Product settings live in scripts/fetch_docs.py.
 name: Update docs mirror
 
