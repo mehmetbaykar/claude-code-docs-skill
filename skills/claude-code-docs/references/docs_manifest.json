@@ -1445,8 +1445,8 @@
       "title": "Platforms and integrations"
     },
     "plugin-evals.md": {
-      "hash": "a5fa0647b302ce48856e993e907a12d7d96afe430142f93f46cae9a3c8ecfcaf",
-      "last_updated": "2026-12-10T00:49:06+00:00",
+      "hash": "f5777998c5ca26883952a12a1eea4ce413fc87498eb03a5611c84ddad6177600",
+      "last_updated": "2026-12-10T09:28:21+00:00",
       "original_url": "https://code.claude.com/docs/en/plugin-evals",
       "path": "/docs/en/plugin-evals",
       "section": "docs",
@@ -2259,7 +2259,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-10T06:39:42+00:00",
+  "last_updated": "2026-12-10T09:28:41+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
