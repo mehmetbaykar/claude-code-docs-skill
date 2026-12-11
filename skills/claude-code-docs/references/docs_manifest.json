@@ -45,8 +45,8 @@
       "title": "Escalate hard decisions with the advisor tool"
     },
     "agent-sdk__agent-loop.md": {
-      "hash": "c08e9d637e703af29068f47dcc66c33f96c16595f15a43c58534e95d151f5681",
-      "last_updated": "2026-12-11T03:29:56+00:00",
+      "hash": "32ec7b77b0dc677d1b1eeb8d72918d69d261190ea2c37517aa1fa96dc0deb592",
+      "last_updated": "2026-12-11T18:29:23+00:00",
       "original_url": "https://code.claude.com/docs/en/agent-sdk/agent-loop",
       "path": "/docs/en/agent-sdk/agent-loop",
       "section": "docs",
@@ -155,8 +155,8 @@
       "title": "Migrate to Claude Agent SDK"
     },
     "agent-sdk__modifying-system-prompts.md": {
-      "hash": "909b998e97f3b2abfc9fa7e9f769906f104c8d4a139e5db41d094b6138c39330",
-      "last_updated": "2026-12-11T03:29:59+00:00",
+      "hash": "09a9d7944fd316679070d543cec5675e66b82eb3b97a56614996eef2e965a440",
+      "last_updated": "2026-12-11T18:29:25+00:00",
       "original_url": "https://code.claude.com/docs/en/agent-sdk/modifying-system-prompts",
       "path": "/docs/en/agent-sdk/modifying-system-prompts",
       "section": "docs",
@@ -735,8 +735,8 @@
       "title": "Work with Claude Tag"
     },
     "cli-reference.md": {
-      "hash": "f181bb72d5b286dc8dec831f23bc4216d07fb2629c2e243e6ca86278bc01eec4",
-      "last_updated": "2026-12-11T15:26:08+00:00",
+      "hash": "7760125cc4806d35e8c12c1948d7daa079b7d313b38a55cc84c7d91178c112e7",
+      "last_updated": "2026-12-11T18:29:41+00:00",
       "original_url": "https://code.claude.com/docs/en/cli-reference",
       "path": "/docs/en/cli-reference",
       "section": "docs",
@@ -1015,8 +1015,8 @@
       "title": "Development containers"
     },
     "env-vars.md": {
-      "hash": "4a22148e047784f188d889664993a6a3f46ba7b90d47c76620668abdcc8b8c9f",
-      "last_updated": "2026-12-11T03:30:26+00:00",
+      "hash": "85a4179fe952d6045bb97f4696a04bac354a2606fe5798458ac9cb33ce003a58",
+      "last_updated": "2026-12-11T18:29:48+00:00",
       "original_url": "https://code.claude.com/docs/en/env-vars",
       "path": "/docs/en/env-vars",
       "section": "docs",
@@ -1155,8 +1155,8 @@
       "title": "Claude Code on Google Cloud's Agent Platform"
     },
     "headless.md": {
-      "hash": "16ab2b5820c64ff3b67387bcef9ee98f2dcfa997f9f5034a373c89efdff51f3d",
-      "last_updated": "2026-12-11T03:30:30+00:00",
+      "hash": "dd31cf3f785afcfa0ee3dfe66d39da610262ec1910bc92cd92ea463b562aaee3",
+      "last_updated": "2026-12-11T18:29:52+00:00",
       "original_url": "https://code.claude.com/docs/en/headless",
       "path": "/docs/en/headless",
       "section": "docs",
@@ -1325,8 +1325,8 @@
       "title": "Connect to MCP servers"
     },
     "mcp.md": {
-      "hash": "4e37848f4e8532f6c98ab7114e31d0029f11f0b547fe6db4e978101039ca7e1d",
-      "last_updated": "2026-12-11T15:26:23+00:00",
+      "hash": "e549107884e2376440d39846ead9b8fda505e65ed1607141121e3d0155992d51",
+      "last_updated": "2026-12-11T18:29:56+00:00",
       "original_url": "https://code.claude.com/docs/en/mcp",
       "path": "/docs/en/mcp",
       "section": "docs",
@@ -1425,8 +1425,8 @@
       "title": "Choose a permission mode"
     },
     "permissions.md": {
-      "hash": "fc127e8e7fbc2a6a7c7c19ae0b70fbe910174ca79493d1a97bf4ffa414eac0df",
-      "last_updated": "2026-12-11T15:26:27+00:00",
+      "hash": "d3a5927b03e3dfa7360a75605b30922733692ef118b714934f6947d5c5e14fec",
+      "last_updated": "2026-12-11T18:29:59+00:00",
       "original_url": "https://code.claude.com/docs/en/permissions",
       "path": "/docs/en/permissions",
       "section": "docs",
@@ -1995,8 +1995,8 @@
       "title": "Manage sessions"
     },
     "settings-example.md": {
-      "hash": "cf484f07eedc8ce25d78cfa899d9cec1e868ed5215145f2b0b61a8882cae89fe",
-      "last_updated": "2026-12-11T03:30:54+00:00",
+      "hash": "f1edd8ddfceb1fc380864375087b9bb27df1e15b8024abbc705f264fea4d0769",
+      "last_updated": "2026-12-11T18:30:13+00:00",
       "original_url": "https://code.claude.com/docs/en/settings-example",
       "path": "/docs/en/settings-example",
       "section": "docs",
@@ -2005,8 +2005,8 @@
       "title": "Example settings files"
     },
     "settings-reference.md": {
-      "hash": "151987564d68c4f141154c9e6ce7c9d8af114a0c29121dd212d186e1f28c17e8",
-      "last_updated": "2026-12-11T15:26:42+00:00",
+      "hash": "7f7a7259b260f398fbad18daaefef79330a960e9b76626f9af1bfef8bda1baa1",
+      "last_updated": "2026-12-11T18:30:14+00:00",
       "original_url": "https://code.claude.com/docs/en/settings-reference",
       "path": "/docs/en/settings-reference",
       "section": "docs",
@@ -2259,7 +2259,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-11T15:26:48+00:00",
+  "last_updated": "2026-12-11T18:30:19+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
