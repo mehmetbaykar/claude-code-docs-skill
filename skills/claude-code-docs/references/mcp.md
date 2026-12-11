@@ -2019,11 +2019,11 @@ Anthropic doesn't scan skills from other connectors or servers, including Direct
 
 When you sign in with `/login` on a Pro, Max, or Ultra plan, MCP skills are on. With `/login` on a Team or Enterprise plan, they're off until your organization [turns them on](#turn-on-skills-for-an-organization).
 
-With a [long-lived token](https://code.claude.com/docs/en/authentication.md#generate-a-long-lived-token) from any of these plans, MCP skills are on. With an API key or a Console login, they're rolling out: off now, and on by default when the rollout reaches you. For a token, a key, or a Console login, claude.ai connectors don't load, so you can use skills only from other MCP servers.
+With an API key or a Console login, MCP skills are on. They're also on with a [long-lived token](https://code.claude.com/docs/en/authentication.md#generate-a-long-lived-token) from a Pro, Max, Ultra, Team, or Enterprise plan. For these sign-ins, claude.ai connectors don't load, so you can use skills only from other MCP servers.
 
 #### Where MCP skills are supported
 
-You can use MCP skills in a terminal, including in JetBrains IDEs, and in local sessions you start in the Desktop app. In the VS Code extension, they're rolling out and turn on without a setting.
+You can use MCP skills in the VS Code extension, in local sessions you start in the Desktop app, and in a terminal, including in JetBrains IDEs.
 
 You also need a Fable model, or Claude Opus 4.8, Sonnet 5, Haiku 5.5, or later, and a direct connection to Anthropic with [feature flag fetching](https://code.claude.com/docs/en/env-vars.md#features-that-need-feature-flag-fetching) on. If your setup matches one of these, MCP skills aren't supported:
 
@@ -2031,6 +2031,8 @@ You also need a Fable model, or Claude Opus 4.8, Sonnet 5, Haiku 5.5, or later, 
 * **Servers in the Desktop app**: connectors, Desktop extensions, and servers from [`claude_desktop_config.json`](https://code.claude.com/docs/en/desktop#mcp-servers-from-the-claude-desktop-chat-app)
 * **Connections**: cloud providers, a custom `ANTHROPIC_BASE_URL`, `apiKeyHelper`, and `ANTHROPIC_AUTH_TOKEN`
 * **Compliance settings**: organizations with a setting such as [HIPAA](https://code.claude.com/docs/en/hipaa-setup.md) or [zero data retention](https://code.claude.com/docs/en/zero-data-retention.md). For connectors, this includes [customer-managed encryption keys](https://platform.claude.com/docs/en/manage-claude/cmek).
+
+With an API key, a Console login, or a long-lived token, MCP skills are also off if your organization uses customer-managed encryption keys or has product feedback turned off.
 
 To use an MCP skill from your phone or browser, connect to an interactive terminal session over [Remote Control](https://code.claude.com/docs/en/remote-control.md), then ask Claude to use the skill. In Claude Code v2.1.332 or later, you can also send the skill's command. A command you send needs the same [approval](#approvals-for-mcp-skills) as a skill Claude loads.
 

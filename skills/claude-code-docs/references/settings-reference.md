@@ -976,12 +976,12 @@ List the tool uses Claude Code approves without asking you. In an MCP rule, `*` 
 * **Default**: unset
 * **Per-session overrides**: `--allowedTools` adds allow rules for one session, and a deny rule from any settings file still blocks a tool it names
 
-This example approves `git diff` and lets Claude Code read your `.zshrc` without asking:
+This example lets Claude Code read your `.zshrc` without asking:
 
 ```json settings.json
 {
   "permissions": {
-    "allow": ["Bash(git diff *)", "Read(~/.zshrc)"]
+    "allow": ["Read(~/.zshrc)"]
   }
 }
 ```
@@ -2270,7 +2270,7 @@ Deny sandboxed commands access to hosts outside the allowlist instead of prompti
 * **Scope**: [`User or managed`](#scopes). A repository can't turn it on or off.
 * **Type**: Boolean
   * `true`: Claude Code denies sandboxed commands access to hosts outside the allowlist
-  * `false`: unless another trusted settings file sets `true`, Claude Code decides a host outside the allowlist by permission mode instead of denying it outright: in auto mode it checks the host against the command's [per-command allowed domains](https://code.claude.com/docs/en/sandboxing.md#per-command-allowed-domains-in-auto-mode), in `dontAsk` mode it denies, in `bypassPermissions` mode and in interactive terminal plan-mode sessions where bypass is available it allows, and otherwise it asks you
+  * `false`: Claude Code allows, prompts for, or refuses a host outside the allowlist [by permission mode](https://code.claude.com/docs/en/sandboxing.md#hosts-outside-your-allowed-domains), unless another trusted settings file sets `true`
 * **Default**: `false`
 
 ```json settings.json

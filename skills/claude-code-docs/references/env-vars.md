@@ -618,6 +618,7 @@ Claude Code turns some features on through feature flags it fetches from Anthrop
 * A session where you set `CLAUDE_CODE_DISABLE_FEATURE_FLAGS`, `DISABLE_TELEMETRY`, `DO_NOT_TRACK`, or `CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC`; each variable's row in the [variables table](#variables) says which values turn fetching off
 * A session on a [third-party provider](https://code.claude.com/docs/en/third-party-integrations.md), such as Amazon Bedrock, Claude Platform on AWS, Google Cloud's Agent Platform, or Microsoft Foundry, unless a host platform that embeds Claude Code sets `CLAUDE_CODE_PROVIDER_MANAGED_BY_HOST`
 * A [Claude apps gateway](https://code.claude.com/docs/en/claude-apps-gateway) session
+* A session that the VS Code extension starts while VS Code's telemetry setting is off
 
 With fetching off, you can't:
 
