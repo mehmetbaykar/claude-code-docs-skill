@@ -4,6 +4,18 @@ source: https://code.claude.com/docs/en/auto-mode-classifier-billing
 path: /docs/en/auto-mode-classifier-billing
 ---
 
+---
+agent:
+instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.
+endpoint: https://code.claude.com/docs/.well-known/search?q={query}
+method: GET
+documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
+---
+
+> ## Documentation Index
+> Fetch the complete documentation index at: https://code.claude.com/docs/llms.txt
+> Use this file to discover all available pages before exploring further.
+
 # Auto mode classifier request charges
 
 > Resolve Claude Code's auto mode notice saying this session isn't eligible: what it means, why it appears, and what to do.

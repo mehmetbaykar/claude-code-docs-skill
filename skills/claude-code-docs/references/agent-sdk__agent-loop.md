@@ -4,6 +4,18 @@ source: https://code.claude.com/docs/en/agent-sdk/agent-loop
 path: /docs/en/agent-sdk/agent-loop
 ---
 
+---
+agent:
+instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.
+endpoint: https://code.claude.com/docs/.well-known/search?q={query}
+method: GET
+documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
+---
+
+> ## Documentation Index
+> Fetch the complete documentation index at: https://code.claude.com/docs/llms.txt
+> Use this file to discover all available pages before exploring further.
+
 # How the agent loop works
 
 > Understand the message lifecycle, tool execution, context window, and architecture that power your SDK agents.
