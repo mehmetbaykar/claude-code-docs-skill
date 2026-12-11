@@ -4,6 +4,18 @@ source: https://code.claude.com/docs/en/approvals-classifiers
 path: /docs/en/approvals-classifiers
 ---
 
+---
+agent:
+instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.
+endpoint: https://code.claude.com/docs/.well-known/search?q={query}
+method: GET
+documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
+---
+
+> ## Documentation Index
+> Fetch the complete documentation index at: https://code.claude.com/docs/llms.txt
+> Use this file to discover all available pages before exploring further.
+
 # Claude Approvals classifiers
 
 > Let a Claude Approvals rule depend on Code Review's answer or on a question you define. Add a classifier, read its answer, and limit what a run costs.

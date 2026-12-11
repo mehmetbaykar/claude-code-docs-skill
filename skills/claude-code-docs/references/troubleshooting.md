@@ -4,6 +4,18 @@ source: https://code.claude.com/docs/en/troubleshooting
 path: /docs/en/troubleshooting
 ---
 
+---
+agent:
+instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.
+endpoint: https://code.claude.com/docs/.well-known/search?q={query}
+method: GET
+documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
+---
+
+> ## Documentation Index
+> Fetch the complete documentation index at: https://code.claude.com/docs/llms.txt
+> Use this file to discover all available pages before exploring further.
+
 # Troubleshooting
 
 > Fix high CPU or memory usage, hangs, auto-compact thrashing, and search problems in Claude Code, and find the right page for other issues.
@@ -137,7 +149,9 @@ To get the text without OSC 52:
 
 ### Search and discovery issues
 
-If the Search tool, `@file` mentions, custom agents, or custom skills aren't finding files, the bundled `ripgrep` binary may not run on your system. Install your platform's `ripgrep` package and tell Claude Code to use it instead:
+If the Search tool or `@file` mentions aren't finding files, the bundled `ripgrep` binary may not run on your system.
+
+Install your platform's `ripgrep` package and tell Claude Code to use it instead:
 
 > [tab] macOS
 >

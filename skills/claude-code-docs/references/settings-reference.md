@@ -4,6 +4,18 @@ source: https://code.claude.com/docs/en/settings-reference
 path: /docs/en/settings-reference
 ---
 
+---
+agent:
+instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.
+endpoint: https://code.claude.com/docs/.well-known/search?q={query}
+method: GET
+documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
+---
+
+> ## Documentation Index
+> Fetch the complete documentation index at: https://code.claude.com/docs/llms.txt
+> Use this file to discover all available pages before exploring further.
+
 # All settings
 
 > Reference for Claude Code settings.json keys: where each one goes, its type and default, and a paste-ready example, with an index of keys.
