@@ -401,9 +401,9 @@ Claude Code reconnects a remote server that drops mid-session and retries an HTT
 
 Claude Code first tries to reconnect a dropped remote server up to five times with exponential backoff, starting at a one-second delay and doubling it each time:
 
-* **In an interactive session**: `/mcp` shows the server as pending while Claude Code reconnects. After five failed attempts, Claude Code marks the server as failed, or as needing authentication when the server needs authorizing again. When it marks the server as failed, a notification tells you whether Claude Code is still retrying:
-  * `MCP server "<name>" disconnected · still retrying · open /mcp to reconnect now`: Claude Code can keep retrying the server for up to about a day. In `/mcp`, the failed server shows as `retrying`. You can wait, or reconnect it from `/mcp`. To stop the retries, [disable the server for the project](#disable-a-server-without-removing-it) from `/mcp`.
-  * `MCP server "<name>" disconnected · open /mcp to reconnect`: Claude Code isn't retrying the server in the background. Reconnect it from `/mcp`.
+* **In an interactive session**: `/mcp` shows the server as pending while Claude Code reconnects. After five failed attempts, Claude Code marks the server as failed, or as needing authentication when the server needs authorizing again. Reconnect a failed server from `/mcp`.
+
+  If `/mcp` shows the failed server as `retrying`, you can wait. Claude Code can keep retrying for up to about a day. To stop the retries, [disable the server for the project](#disable-a-server-without-removing-it) from `/mcp`.
 * **In [`claude -p`](https://code.claude.com/docs/en/headless) runs and [Agent SDK](https://code.claude.com/docs/en/agent-sdk/overview.md) sessions**: Claude Code makes the same five attempts, with no `/mcp` panel to show them. If all five fail, the run continues without the server's tools:
   * **After a transient error, such as a 5xx response or a timeout**: Claude Code keeps retrying an HTTP or SSE server in the background. Retries last up to about half an hour, or about a day for some servers, and the server's tools become available again when one connects.
 
@@ -592,14 +592,14 @@ MCP tasks work in the cloud with [claude.ai connectors](#use-mcp-servers-from-cl
 
 * [Cloud sessions](https://code.claude.com/docs/en/claude-code-on-the-web.md) you start yourself in Anthropic-hosted environments
 * Claude Code's [cloud scheduled tasks](https://code.claude.com/docs/en/routines.md) that you create yourself and run in Anthropic-hosted environments
-* New chats in the [unified Claude experience](https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude) on Pro, Max, Ultra, and Team plans
+* New sessions that you start with the **Cowork** option in the message box and that [run in the cloud](https://support.claude.com/en/articles/15811196-what-to-expect-with-claude-cowork-in-the-cloud)
+* New chats in the [unified Claude experience](https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude) on Pro, Max, Ultra, Team, and Enterprise plans
 
-Not every existing chat has tasks. If a tool that works only as a task fails in an existing chat on one of those plans, try a new chat.
+Not every existing chat has tasks. If a tool that works only as a task fails in a chat or Cowork session, try a new one. If it also fails in the new chat or session, run the tool from a terminal session.
 
 Only some accounts get MCP tasks in these other places:
 
-* New chats in the unified Claude experience on Free and Enterprise plans
-* The **Cowork** option, on accounts without the unified experience, where the message box offers a choice of **Chat** or **Cowork**
+* New chats in the unified Claude experience on the Free plan
 * [Recurring work that you schedule](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-cowork) from a chat or from Cowork
 
 You can't turn MCP tasks on for your account in a setting. If a tool that works only as a task fails in one of those places, run it from a terminal session on a paid plan.
@@ -609,8 +609,9 @@ In cloud sessions, servers from `.mcp.json` or a plugin get no tasks, so a tool 
 Expect calls without tasks in cases such as these, and run a tool that needs tasks from a terminal session:
 
 * [Project](https://code.claude.com/docs/en/claude-projects.md) threads
-* Incognito chats
+* Incognito chats on Free, Team, and Enterprise plans
 * Claude Code's cloud scheduled tasks in [self-hosted environments](https://code.claude.com/docs/en/self-hosted-environments)
+* Chats and Cowork sessions in organizations with [HIPAA](https://code.claude.com/docs/en/hipaa-setup.md) or [zero data retention](https://code.claude.com/docs/en/zero-data-retention.md) enabled
 
 In cloud sessions and chats that have tasks, a [subagent](https://code.claude.com/docs/en/sub-agents.md)'s call can become a task too. This needs a subagent that the main conversation started and that isn't a [fork](https://code.claude.com/docs/en/sub-agents.md#fork-the-current-conversation). The subagent gets the result if the task ends within two minutes. For a longer task, [the result](#mcp-task-results-in-the-cloud) goes to the main conversation.
 

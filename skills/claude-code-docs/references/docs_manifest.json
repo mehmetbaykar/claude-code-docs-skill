@@ -235,8 +235,8 @@
       "title": "Securely deploying AI agents"
     },
     "agent-sdk__session-storage.md": {
-      "hash": "fc50f97a6285d61ddeea7d37cb3970285bdef881b26e4a28f8e906a62441fd62",
-      "last_updated": "2026-12-11T03:30:01+00:00",
+      "hash": "a3c1b74e2e6657bebbe439d448bf4f91098c01d30f208529e6431c3070195d29",
+      "last_updated": "2026-12-11T15:25:54+00:00",
       "original_url": "https://code.claude.com/docs/en/agent-sdk/session-storage",
       "path": "/docs/en/agent-sdk/session-storage",
       "section": "docs",
@@ -345,8 +345,8 @@
       "title": "TypeScript SDK V2 session API (removed)"
     },
     "agent-sdk__typescript.md": {
-      "hash": "53973eff5e3c4d15fb7e6251135658b76f8eccaf40cbb74f73c032b9ebed09a4",
-      "last_updated": "2026-12-11T03:30:04+00:00",
+      "hash": "d73841ab05ecef71a2fef7e50ca479986b46187f641fc9063be442c7d4a84e22",
+      "last_updated": "2026-12-11T15:25:56+00:00",
       "original_url": "https://code.claude.com/docs/en/agent-sdk/typescript",
       "path": "/docs/en/agent-sdk/typescript",
       "section": "docs",
@@ -515,8 +515,8 @@
       "title": "Auto mode classifier request charges"
     },
     "auto-mode-config.md": {
-      "hash": "15aa0f812504a7339970625ba839187b7f3954981aaf688cb1253a59e324b438",
-      "last_updated": "2026-12-11T03:30:09+00:00",
+      "hash": "61466426fb16cd4ddd93792847b36192e544557d0c37fb8d42cbb81422e4c463",
+      "last_updated": "2026-12-11T15:26:01+00:00",
       "original_url": "https://code.claude.com/docs/en/auto-mode-config",
       "path": "/docs/en/auto-mode-config",
       "section": "docs",
@@ -525,8 +525,8 @@
       "title": "Configure auto mode"
     },
     "best-practices.md": {
-      "hash": "7016413a60dec136c76efcb348f2dfcefe0f4072baa7bc5bb3649362fd8ba292",
-      "last_updated": "2026-12-11T03:30:10+00:00",
+      "hash": "3b011e9a472c2d328c5932e774cc0d456c9a0a6f9a2e3ded025592681d0237aa",
+      "last_updated": "2026-12-11T15:26:01+00:00",
       "original_url": "https://code.claude.com/docs/en/best-practices",
       "path": "/docs/en/best-practices",
       "section": "docs",
@@ -735,8 +735,8 @@
       "title": "Work with Claude Tag"
     },
     "cli-reference.md": {
-      "hash": "c603ecc152ad5f55654ae91b5f426181c7adc6722cec23d3e4b0688c428d9612",
-      "last_updated": "2026-12-11T03:30:17+00:00",
+      "hash": "f181bb72d5b286dc8dec831f23bc4216d07fb2629c2e243e6ca86278bc01eec4",
+      "last_updated": "2026-12-11T15:26:08+00:00",
       "original_url": "https://code.claude.com/docs/en/cli-reference",
       "path": "/docs/en/cli-reference",
       "section": "docs",
@@ -785,8 +785,8 @@
       "title": "Customize Code Review"
     },
     "code-review-local.md": {
-      "hash": "ad7950d8bd70b561783cabd31a9cd0a00ca6ab0b57a1589a97c8bb52b3df3636",
-      "last_updated": "2026-12-11T03:30:19+00:00",
+      "hash": "94c036bb2671f668cfeb3a82d98f9e9e711597d0116c950b7a22e40399b5cd95",
+      "last_updated": "2026-12-11T15:26:09+00:00",
       "original_url": "https://code.claude.com/docs/en/code-review-local",
       "path": "/docs/en/code-review-local",
       "section": "docs",
@@ -835,8 +835,8 @@
       "title": "Code Review"
     },
     "commands.md": {
-      "hash": "8af04645b73122f61990ca70c8edebd68383654005c9e3d165aa070f1dd94234",
-      "last_updated": "2026-12-11T03:30:20+00:00",
+      "hash": "a103aaab62010e18eb8e5ec497c29183f1c777ecf630eabdfe0b54ea967d8e48",
+      "last_updated": "2026-12-11T15:26:11+00:00",
       "original_url": "https://code.claude.com/docs/en/commands",
       "path": "/docs/en/commands",
       "section": "docs",
@@ -875,8 +875,8 @@
       "title": "Let Claude use your computer from the CLI"
     },
     "context-window.md": {
-      "hash": "d5b8b8857e3b85d1a53589155288d7797c0f0a36db57ac905f330da915dfc8b4",
-      "last_updated": "2026-12-11T03:30:21+00:00",
+      "hash": "53847045238ed284fd191068a6b6a28ab9d26105a4e56a7e51d7ea580b13c76f",
+      "last_updated": "2026-12-11T15:26:12+00:00",
       "original_url": "https://code.claude.com/docs/en/context-window",
       "path": "/docs/en/context-window",
       "section": "docs",
@@ -1025,8 +1025,8 @@
       "title": "Environment variables"
     },
     "errors.md": {
-      "hash": "75716271c4f4b17565e880ea19bd753c9bfba3ed2a8a9866da2951bc8037e73b",
-      "last_updated": "2026-12-11T03:30:26+00:00",
+      "hash": "a56d5fb7d0da17bf5205b9830d015ad557204fb244418298657686f9978c7060",
+      "last_updated": "2026-12-11T15:26:16+00:00",
       "original_url": "https://code.claude.com/docs/en/errors",
       "path": "/docs/en/errors",
       "section": "docs",
@@ -1185,8 +1185,8 @@
       "title": "Automate actions with hooks"
     },
     "hooks.md": {
-      "hash": "f59c05e9e796b02c2840efea1b1f2d729a1e2ce89067c0be9d4c92afcde3bd49",
-      "last_updated": "2026-12-11T03:30:30+00:00",
+      "hash": "291d2154a643900ffcedf1949fe5c26ade76781566c6e31480f3dbc0adc56451",
+      "last_updated": "2026-12-11T15:26:19+00:00",
       "original_url": "https://code.claude.com/docs/en/hooks",
       "path": "/docs/en/hooks",
       "section": "docs",
@@ -1225,8 +1225,8 @@
       "title": "JetBrains IDEs"
     },
     "keybindings.md": {
-      "hash": "9cafbc7064656c4ff18a02d1b7e39fe20154a99d9e39b1b128253649aef81127",
-      "last_updated": "2026-12-11T03:30:32+00:00",
+      "hash": "4de478e351e743dc4c937aeba8d87778e352bb162a12e41424b9850208a113ee",
+      "last_updated": "2026-12-11T15:26:21+00:00",
       "original_url": "https://code.claude.com/docs/en/keybindings",
       "path": "/docs/en/keybindings",
       "section": "docs",
@@ -1325,8 +1325,8 @@
       "title": "Connect to MCP servers"
     },
     "mcp.md": {
-      "hash": "b0ddf59519df948196539318217c3e5e39312489c78fd2908bc7d168073a3924",
-      "last_updated": "2026-12-11T12:33:19+00:00",
+      "hash": "4e37848f4e8532f6c98ab7114e31d0029f11f0b547fe6db4e978101039ca7e1d",
+      "last_updated": "2026-12-11T15:26:23+00:00",
       "original_url": "https://code.claude.com/docs/en/mcp",
       "path": "/docs/en/mcp",
       "section": "docs",
@@ -1335,8 +1335,8 @@
       "title": "Connect Claude Code to tools via MCP"
     },
     "memory.md": {
-      "hash": "59410964cc2dfb3641cff4fa8ffa9c8962e97bc56a3b0b29179c02a3c53d172c",
-      "last_updated": "2026-12-11T03:30:35+00:00",
+      "hash": "c418d5bd195f250e9bf98f3215749f86c2ac0d7ac04ce1d9bfc4a7255ae92afc",
+      "last_updated": "2026-12-11T15:26:24+00:00",
       "original_url": "https://code.claude.com/docs/en/memory",
       "path": "/docs/en/memory",
       "section": "docs",
@@ -1375,8 +1375,8 @@
       "title": "Model configuration"
     },
     "monitoring-usage.md": {
-      "hash": "d30c715ae641dd4737be04afca5098536b6f659d868e3adccaa67b375e6d716c",
-      "last_updated": "2026-12-11T03:30:36+00:00",
+      "hash": "d52f986f80e2a614295e45ca3af58a1de9311eacc713ddbe44bf309823a622e7",
+      "last_updated": "2026-12-11T15:26:26+00:00",
       "original_url": "https://code.claude.com/docs/en/monitoring-usage",
       "path": "/docs/en/monitoring-usage",
       "section": "docs",
@@ -1415,8 +1415,8 @@
       "title": "Overview"
     },
     "permission-modes.md": {
-      "hash": "3c60194bca17a3cac81063cdd35f5dae79c55f8b62f4679abd8b12a3cf0b2ece",
-      "last_updated": "2026-12-11T03:30:37+00:00",
+      "hash": "65c4de3eb81a8a6f47cb3eddbe42036b9d337e00e87f42030e150d5d7f9925fe",
+      "last_updated": "2026-12-11T15:26:27+00:00",
       "original_url": "https://code.claude.com/docs/en/permission-modes",
       "path": "/docs/en/permission-modes",
       "section": "docs",
@@ -1425,8 +1425,8 @@
       "title": "Choose a permission mode"
     },
     "permissions.md": {
-      "hash": "9dfe54d33263fd241b8df718925d09ac9b7c266de9f0ef6dffcf2c7f5a05e88e",
-      "last_updated": "2026-12-11T03:30:38+00:00",
+      "hash": "fc127e8e7fbc2a6a7c7c19ae0b70fbe910174ca79493d1a97bf4ffa414eac0df",
+      "last_updated": "2026-12-11T15:26:27+00:00",
       "original_url": "https://code.claude.com/docs/en/permissions",
       "path": "/docs/en/permissions",
       "section": "docs",
@@ -1745,8 +1745,8 @@
       "title": "Plugin security and trust"
     },
     "plugins__troubleshooting.md": {
-      "hash": "585bb2622552e00239f836a570fd9b10c91a87322df8c82b6f25398e1aef0d0e",
-      "last_updated": "2026-12-11T03:30:47+00:00",
+      "hash": "048f22bff69441309403b26539b80b844177dcda57581d6273055a4a7a9ed156",
+      "last_updated": "2026-12-11T15:26:35+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/troubleshooting",
       "path": "/docs/en/plugins/troubleshooting",
       "section": "docs",
@@ -1835,8 +1835,8 @@
       "title": "Quickstart"
     },
     "remote-control.md": {
-      "hash": "ad8592015cf0b7e66c8355cf5910a5dbfbf19a96de5a09b54b5fdebcad0dbe08",
-      "last_updated": "2026-12-11T03:30:49+00:00",
+      "hash": "5e4f023b46190ba7c19c1b30c9264b49ce26029eecbb58413e36f33353edcdda",
+      "last_updated": "2026-12-11T15:26:38+00:00",
       "original_url": "https://code.claude.com/docs/en/remote-control",
       "path": "/docs/en/remote-control",
       "section": "docs",
@@ -1945,8 +1945,8 @@
       "title": "Self-hosted environments quickstart"
     },
     "self-hosted-environments-reference.md": {
-      "hash": "cc51ed66c6a8bf82abacd0f185c4b5aff8be6d9707e903a2ef34d8b5586197e5",
-      "last_updated": "2026-12-11T03:30:53+00:00",
+      "hash": "9a674afd88fb07c06d5a451e1eaa2592ec0a51c805dfbf9f169582ce73812635",
+      "last_updated": "2026-12-11T15:26:41+00:00",
       "original_url": "https://code.claude.com/docs/en/self-hosted-environments-reference",
       "path": "/docs/en/self-hosted-environments-reference",
       "section": "docs",
@@ -2005,8 +2005,8 @@
       "title": "Example settings files"
     },
     "settings-reference.md": {
-      "hash": "d32b9a4c0c6f1d442d36afc217184d09a1d887f7fd2f519ca6dbd45a0e1f190a",
-      "last_updated": "2026-12-11T03:30:54+00:00",
+      "hash": "151987564d68c4f141154c9e6ce7c9d8af114a0c29121dd212d186e1f28c17e8",
+      "last_updated": "2026-12-11T15:26:42+00:00",
       "original_url": "https://code.claude.com/docs/en/settings-reference",
       "path": "/docs/en/settings-reference",
       "section": "docs",
@@ -2025,8 +2025,8 @@
       "title": "Settings files and precedence"
     },
     "setup.md": {
-      "hash": "d15ab20b5cf40a5003afb24dac69129aa686436aa68f980011944b9cfe9c24e9",
-      "last_updated": "2026-12-11T03:30:55+00:00",
+      "hash": "913f16b4e9dfce6ada0b6dc4417552d496b5a86aa55d290b3e8727104fee4283",
+      "last_updated": "2026-12-11T15:26:43+00:00",
       "original_url": "https://code.claude.com/docs/en/setup",
       "path": "/docs/en/setup",
       "section": "docs",
@@ -2085,8 +2085,8 @@
       "title": "Customize your status line"
     },
     "sub-agents.md": {
-      "hash": "a304fbe9e03737feb4d9ebaf79b2077403a72784a30975305e8f62deb6e91db8",
-      "last_updated": "2026-12-11T03:30:56+00:00",
+      "hash": "c31b4795ace94de1c0bd3112d7e99e4926e5c6669da4dd8d67a833a27a235e33",
+      "last_updated": "2026-12-11T15:26:44+00:00",
       "original_url": "https://code.claude.com/docs/en/sub-agents",
       "path": "/docs/en/sub-agents",
       "section": "docs",
@@ -2095,8 +2095,8 @@
       "title": "Create custom subagents"
     },
     "terminal-config.md": {
-      "hash": "bbab0d769d4762208b3731dbfe95a9e57a6d18aa4058085248646a9f2e2d1f55",
-      "last_updated": "2026-12-11T03:30:57+00:00",
+      "hash": "a86074e297b7232a9b5d911efd41d0b9a59c0ab84584656a74e7da7602bd1611",
+      "last_updated": "2026-12-11T15:26:44+00:00",
       "original_url": "https://code.claude.com/docs/en/terminal-config",
       "path": "/docs/en/terminal-config",
       "section": "docs",
@@ -2185,8 +2185,8 @@
       "title": "VS Code extension settings and shortcuts"
     },
     "vs-code-troubleshooting.md": {
-      "hash": "67a175decfff5f52cc7c88b7698219b1cb74593b2391e49ef90cedb965742d78",
-      "last_updated": "2026-12-11T03:30:59+00:00",
+      "hash": "d7d7a76567e0dcc5a23f78de6e4893f0acf61857ea4f5dd874267b1a993fdd3a",
+      "last_updated": "2026-12-11T15:26:47+00:00",
       "original_url": "https://code.claude.com/docs/en/vs-code-troubleshooting",
       "path": "/docs/en/vs-code-troubleshooting",
       "section": "docs",
@@ -2225,8 +2225,8 @@
       "title": "Orchestrate subagents at scale with dynamic workflows"
     },
     "worktrees.md": {
-      "hash": "3c9cfa20d01520c44ad52e4d75a3afcd3a6dc3c81978f57d355343f382ca38e4",
-      "last_updated": "2026-12-11T03:31:00+00:00",
+      "hash": "2034e4145c52d6d06bb77f5b67c8bf53895e95abdda0b6c99e85e803f9cf1185",
+      "last_updated": "2026-12-11T15:26:48+00:00",
       "original_url": "https://code.claude.com/docs/en/worktrees",
       "path": "/docs/en/worktrees",
       "section": "docs",
@@ -2259,7 +2259,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-11T12:33:42+00:00",
+  "last_updated": "2026-12-11T15:26:48+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
