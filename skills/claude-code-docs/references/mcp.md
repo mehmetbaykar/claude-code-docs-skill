@@ -567,13 +567,14 @@ Keep an Agent SDK or stream-json session's input open, because the run [doesn't 
 
 #### MCP tasks in VS Code and the desktop app
 
-MCP tasks can work in the [VS Code extension](https://code.claude.com/docs/en/vs-code.md) and in local [desktop app](https://code.claude.com/docs/en/desktop.md) sessions. In both, you need Claude Code v2.1.331 or later and a session that [fetches feature flags](https://code.claude.com/docs/en/env-vars.md#features-that-need-feature-flag-fetching).
+MCP tasks can work in the [VS Code extension](https://code.claude.com/docs/en/vs-code.md) and in local [desktop app](https://code.claude.com/docs/en/desktop.md) sessions. In both, you need Claude Code v2.1.331 or later and a session that [fetches feature flags](https://code.claude.com/docs/en/env-vars.md#features-that-need-feature-flag-fetching). For a [claude.ai connector](#use-mcp-servers-from-claude-ai) in the desktop app, you also need [Claude Desktop v18.57950.2 or later](https://code.claude.com/docs/en/desktop.md#check-your-version).
+
+If a claude.ai connector's task asks a question in a local desktop app session, answer on the card that appears. If that session can't show the question at all, the app asks the connector's server to cancel the task.
 
 Use a terminal session in these cases:
 
-* **claude.ai connector in the desktop app**: it gets no tasks in local sessions
-* **Server from `claude_desktop_config.json`**: it gets no tasks either, so [add it to the CLI](#installing-mcp-servers) first
-* **Task that asks questions**: unless you set an [`Elicitation` hook](https://code.claude.com/docs/en/hooks#elicitation) that accepts the request, Claude Code asks the server to cancel the task if you decline or if no form or prompt opens. You can answer without a terminal in these cases:
+* **Server from `claude_desktop_config.json`**: it doesn't get tasks, so [add it to the CLI](#installing-mcp-servers) first
+* **Task that asks questions, except a claude.ai connector's task in the desktop app**: unless you set an [`Elicitation` hook](https://code.claude.com/docs/en/hooks#elicitation) that accepts the request, Claude Code asks the server to cancel the task if you decline or if no form or prompt opens. You can answer without a terminal in these cases:
   * **VS Code**: a form can open on Claude Code v2.1.339 or later with the [**New Look** setting](https://code.claude.com/docs/en/vs-code-settings.md#turn-the-new-look-on-or-off) on
   * **Desktop app**: a prompt can open if the task asks while Claude is still replying to your message
 
@@ -1958,7 +1959,7 @@ MCP Apps UI resources are entries with a `ui://` URI or the `text/html;profile=m
 
 ## Use skills from MCP servers
 
-With Skills over MCP, a server can provide [skills](https://code.claude.com/docs/en/skills.md) alongside its tools. This works for [claude.ai connectors](#use-mcp-servers-from-claude-ai), [servers you add](#installing-mcp-servers), and [servers from plugins](#plugin-provided-mcp-servers). To serve skills from a server you build, implement the [Skills extension](https://modelcontextprotocol.io/extensions/skills/overview), an extension to MCP that defines how servers list and deliver skills. If you also publish a plugin, see [Choose between plugin skills and MCP skills](#choose-between-plugin-skills-and-mcp-skills) to decide where each skill goes.
+With Skills over MCP, a server can provide [skills](https://code.claude.com/docs/en/skills.md) alongside its tools. This works for [claude.ai connectors](#use-mcp-servers-from-claude-ai), [servers you add](#installing-mcp-servers), and [servers from plugins](#plugin-provided-mcp-servers). To serve skills from a server you build, implement the [Skills extension](https://modelcontextprotocol.io/extensions/skills/overview), an extension to MCP that defines how servers list and deliver skills.
 
 > [!NOTE]
 >
@@ -2071,16 +2072,13 @@ Normal [resource reads](#use-mcp-resources) from MCP servers are still allowed w
 
 If you publish both a [plugin](https://code.claude.com/docs/en/plugins/overview.md) and an MCP server, put a skill in the plugin when the skill is the same for every user. Serve a skill from the server when the skill's content depends on the user's account with your service, such as the account's organization, role, or settings. To get a plugin skill, users who connect to your server need the plugin too.
 
-Before you choose, compare who can use each kind of skill, how you publish and change it, and which features you can use in it:
-
-| Aspect | [Plugin skill](https://code.claude.com/docs/en/plugins/components.md#skills) | MCP skill |
-| :- | :- | :- |
-| Who can use it | Users who have your plugin [loaded](https://code.claude.com/docs/en/plugins/loading.md#check-which-stage-a-plugin-reached) | Users who connect to your server, if MCP skills are [available to them](#requirements-for-skills-from-mcp-servers) and [your server's skills load](#troubleshoot-mcp-skills) |
-| How you publish it | Save it in the plugin's `skills/` directory | List every file with its SHA-256 digest, as the [Skills extension](https://modelcontextprotocol.io/extensions/skills/overview) describes |
-| How you change it | Release a [plugin update](https://code.claude.com/docs/en/plugins/publish.md#ship-updates-to-users) | On a server you host, change it there |
-| The `allowed-tools` field and [`!` commands](https://code.claude.com/docs/en/skills#inject-dynamic-context) | You can use them | You can't use them. For other limits, see [Skills from MCP servers](https://code.claude.com/docs/en/skills.md#skills-from-mcp-servers) |
-
 Put each skill in either the plugin or the server, because a skill in both can appear twice. For example, if `my-plugin` and a server that users add as `docs` both have a `pdf` skill, users and Claude can see `my-plugin:pdf` and `docs:pdf`.
+
+Before you serve an MCP skill, check its requirements and limits, for example:
+
+* **Files**: have the server list every file in the skill with its SHA-256 digest, as the [Skills extension](https://modelcontextprotocol.io/extensions/skills/overview) describes
+* **Features**: you can use the [`allowed-tools` field](https://code.claude.com/docs/en/skills#pre-approve-tools-for-a-skill) and [`!` commands](https://code.claude.com/docs/en/skills#inject-dynamic-context) in a [plugin skill](https://code.claude.com/docs/en/plugins/components.md#skills), but not in an MCP skill. For other unsupported features, see [Skills from MCP servers](https://code.claude.com/docs/en/skills.md#skills-from-mcp-servers).
+* **Availability**: check [which users can use MCP skills](#requirements-for-skills-from-mcp-servers) and [why a server's skills might not load](#troubleshoot-mcp-skills)
 
 ### Troubleshoot MCP skills
 
