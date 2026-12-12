@@ -545,8 +545,8 @@
       "title": "Champion kit"
     },
     "changelog.md": {
-      "hash": "810ce63cc19b6c5fd68e033d47ec815541ab6191eac318bdd844336b663da5df",
-      "last_updated": "2026-12-11T03:30:11+00:00",
+      "hash": "48dfcf1d925acf73e299a5149f8b459cc06f10b2275be1bec8d079df31bedc6d",
+      "last_updated": "2026-12-12T00:47:53+00:00",
       "original_url": "https://code.claude.com/docs/en/changelog",
       "path": "/docs/en/changelog",
       "section": "docs",
@@ -945,8 +945,8 @@
       "title": "Launch sessions from links"
     },
     "desktop-ios-simulator.md": {
-      "hash": "8525404d60739a7a4c51579c109a6c6008631d8ca4e887369b4358c72b8c990b",
-      "last_updated": "2026-12-11T03:30:24+00:00",
+      "hash": "99353ae5c632e761dd99a87c45babf1703cf6cfe7465fc69eb4462e2039a2b9e",
+      "last_updated": "2026-12-12T00:48:04+00:00",
       "original_url": "https://code.claude.com/docs/en/desktop-ios-simulator",
       "path": "/docs/en/desktop-ios-simulator",
       "section": "docs",
@@ -1275,8 +1275,8 @@
       "title": "Connect Claude Code to an LLM gateway"
     },
     "llm-gateway-protocol.md": {
-      "hash": "620a2c269cd06f5e7fd4f43fdd92f7c976283b7474c068095b014686e6f9d843",
-      "last_updated": "2026-12-11T03:30:33+00:00",
+      "hash": "48ddda9e95e25e0deee1893134e360704a96f5c0754d2a932f8b6b16c7f458a0",
+      "last_updated": "2026-12-12T00:48:13+00:00",
       "original_url": "https://code.claude.com/docs/en/llm-gateway-protocol",
       "path": "/docs/en/llm-gateway-protocol",
       "section": "docs",
@@ -1295,8 +1295,8 @@
       "title": "Roll out an LLM gateway for your organization"
     },
     "llm-gateway.md": {
-      "hash": "690d5388dea9f49f68b3d3c7278ecc78325959d3406833123eaf506b5bd4cec6",
-      "last_updated": "2026-12-11T03:30:33+00:00",
+      "hash": "ce56232fa4eb322b8b85a352b7df216081ce033a7a024bed59509d74017cc9a4",
+      "last_updated": "2026-12-12T00:48:12+00:00",
       "original_url": "https://code.claude.com/docs/en/llm-gateway",
       "path": "/docs/en/llm-gateway",
       "section": "docs",
@@ -2265,8 +2265,8 @@
       "title": "Get started with Claude Code in the cloud"
     },
     "workflows.md": {
-      "hash": "39cbc136fd6755ba2b93c3b43ad33bcd5afec8fc7cba59a10cc6845d4265de07",
-      "last_updated": "2026-12-11T03:31:00+00:00",
+      "hash": "9c81e166f7d2da33df2cb732c4215c4bc5f04a7af90cf20b13a7516a13f52ecd",
+      "last_updated": "2026-12-12T00:48:38+00:00",
       "original_url": "https://code.claude.com/docs/en/workflows",
       "path": "/docs/en/workflows",
       "section": "docs",
@@ -2309,7 +2309,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-11T21:24:11+00:00",
+  "last_updated": "2026-12-12T00:48:38+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
