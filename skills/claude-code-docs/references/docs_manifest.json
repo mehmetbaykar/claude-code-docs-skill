@@ -1795,8 +1795,8 @@
       "title": "Set up PR Steward"
     },
     "pr-steward-troubleshooting.md": {
-      "hash": "9ca8b4f9c3d13bbc22b8284450a64bcb65519816d0e9d84005100a9810f4fd7d",
-      "last_updated": "2026-12-11T03:30:48+00:00",
+      "hash": "b452755dad8219dbff024cd160a9953db02534364bee4d0c078ff6f4eee7b167",
+      "last_updated": "2026-12-12T03:29:03+00:00",
       "original_url": "https://code.claude.com/docs/en/pr-steward-troubleshooting",
       "path": "/docs/en/pr-steward-troubleshooting",
       "section": "docs",
@@ -2309,7 +2309,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-12T00:48:38+00:00",
+  "last_updated": "2026-12-12T03:29:15+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
