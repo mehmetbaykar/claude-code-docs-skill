@@ -785,8 +785,8 @@
       "title": "Customize Code Review"
     },
     "code-review-local.md": {
-      "hash": "11fd23fc9d93e7f44731b5895ea30f8cdec2d3c83ee023742bd57b801a51e4c5",
-      "last_updated": "2026-12-11T21:23:32+00:00",
+      "hash": "e57942b6b59e2226c97c87f4753f51221adb1265a461f647e573e466ca70af00",
+      "last_updated": "2026-12-14T18:28:07+00:00",
       "original_url": "https://code.claude.com/docs/en/code-review-local",
       "path": "/docs/en/code-review-local",
       "section": "docs",
@@ -2309,7 +2309,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-12T03:29:15+00:00",
+  "last_updated": "2026-12-14T18:28:46+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
