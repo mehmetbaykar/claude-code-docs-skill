@@ -375,8 +375,8 @@
       "title": "Orchestrate teams of Claude Code sessions"
     },
     "agent-view.md": {
-      "hash": "9fd6d1a0a1ab430fe27dc8bcd856b21feeef600a38fe48c48d5101677abe84fd",
-      "last_updated": "2026-12-11T21:23:19+00:00",
+      "hash": "f7fbd762bb73e93df4bc973f1cb5a9683ef532d6f9bb201d5bfbe7fc66ba0a36",
+      "last_updated": "2026-12-15T15:26:02+00:00",
       "original_url": "https://code.claude.com/docs/en/agent-view",
       "path": "/docs/en/agent-view",
       "section": "docs",
@@ -1005,8 +1005,8 @@
       "title": "Development containers"
     },
     "env-vars.md": {
-      "hash": "b33df2ec870d5fb1b159f6540115657103559afdc5a9d19a21e16c6570162123",
-      "last_updated": "2026-12-14T21:24:01+00:00",
+      "hash": "5368db7fa6db70f7c3f382d20c54e658bcc298d5a962b1894db66ca5a41ec172",
+      "last_updated": "2026-12-15T15:26:19+00:00",
       "original_url": "https://code.claude.com/docs/en/env-vars",
       "path": "/docs/en/env-vars",
       "section": "docs",
@@ -1325,8 +1325,8 @@
       "title": "Connect to MCP servers"
     },
     "mcp.md": {
-      "hash": "45041cced2e3b5c6da0dd9f6f4234ff949ef54d6ecbdca4b80aef657ebf166b3",
-      "last_updated": "2026-12-14T21:24:10+00:00",
+      "hash": "26f9bf846f17962b37de6b195a1c0a5628d9b39a40ec1152037f495ca4236107",
+      "last_updated": "2026-12-15T15:26:28+00:00",
       "original_url": "https://code.claude.com/docs/en/mcp",
       "path": "/docs/en/mcp",
       "section": "docs",
@@ -2299,7 +2299,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-15T00:48:56+00:00",
+  "last_updated": "2026-12-15T15:26:53+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
