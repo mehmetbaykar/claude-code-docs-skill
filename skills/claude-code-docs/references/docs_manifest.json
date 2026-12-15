@@ -485,8 +485,8 @@
       "title": "Claude Approvals"
     },
     "artifacts.md": {
-      "hash": "9f6acb4a855cfa02d5f0332369dfd142dfbb0d68f0c472d9f46757a68e80a2bd",
-      "last_updated": "2026-12-14T21:23:44+00:00",
+      "hash": "83fbb31d77cafce7e6ce755ee51e4dc2ba974881bdff815d6cae95a73ceed6f9",
+      "last_updated": "2026-12-15T00:48:08+00:00",
       "original_url": "https://code.claude.com/docs/en/artifacts",
       "path": "/docs/en/artifacts",
       "section": "docs",
@@ -545,8 +545,8 @@
       "title": "Champion kit"
     },
     "changelog.md": {
-      "hash": "48dfcf1d925acf73e299a5149f8b459cc06f10b2275be1bec8d079df31bedc6d",
-      "last_updated": "2026-12-12T00:47:53+00:00",
+      "hash": "d3304753f0ea5eda6bd65c392ed82d75dcbbf334d6e11f58945c05fa9711702b",
+      "last_updated": "2026-12-15T00:48:10+00:00",
       "original_url": "https://code.claude.com/docs/en/changelog",
       "path": "/docs/en/changelog",
       "section": "docs",
@@ -835,8 +835,8 @@
       "title": "Code Review"
     },
     "commands.md": {
-      "hash": "e1683e44aadf06e404cf0229c2aa43b7ed80b7e08ebdff218e9df5b61f361873",
-      "last_updated": "2026-12-14T21:23:56+00:00",
+      "hash": "1ea15359b70090c2d641d0f3193229b7e4c27f92891b7ec10c8f8323d2bb0ee7",
+      "last_updated": "2026-12-15T00:48:19+00:00",
       "original_url": "https://code.claude.com/docs/en/commands",
       "path": "/docs/en/commands",
       "section": "docs",
@@ -1775,8 +1775,8 @@
       "title": "What PR Steward can access"
     },
     "pr-steward-setup.md": {
-      "hash": "7138ea2d6506612c02050c6b40425df1713f0a5d33ef846368b945da092fee80",
-      "last_updated": "2026-12-11T03:30:48+00:00",
+      "hash": "2c406b6de5e6c35a2d5f821c39551a063da49db9d0ebb0014272e802910b63a2",
+      "last_updated": "2026-12-15T00:48:43+00:00",
       "original_url": "https://code.claude.com/docs/en/pr-steward-setup",
       "path": "/docs/en/pr-steward-setup",
       "section": "docs",
@@ -1785,8 +1785,8 @@
       "title": "Set up PR Steward"
     },
     "pr-steward-troubleshooting.md": {
-      "hash": "b452755dad8219dbff024cd160a9953db02534364bee4d0c078ff6f4eee7b167",
-      "last_updated": "2026-12-12T03:29:03+00:00",
+      "hash": "a895ec34b843e84acb66b6ab36c6262e44be64b425fa5b3811e73927b697ab04",
+      "last_updated": "2026-12-15T00:48:44+00:00",
       "original_url": "https://code.claude.com/docs/en/pr-steward-troubleshooting",
       "path": "/docs/en/pr-steward-troubleshooting",
       "section": "docs",
@@ -1795,8 +1795,8 @@
       "title": "Troubleshoot PR Steward"
     },
     "pr-steward.md": {
-      "hash": "a9f7c94074dc4748c4f3e1e121902bad89ab047534b67e3dbbe99b37d8e6bb4f",
-      "last_updated": "2026-12-11T03:30:47+00:00",
+      "hash": "41026236f88ae2f0d92c5015f0baefdcbb0c1fb6aff69ffcca1c8f5c21d7225c",
+      "last_updated": "2026-12-15T00:48:43+00:00",
       "original_url": "https://code.claude.com/docs/en/pr-steward",
       "path": "/docs/en/pr-steward",
       "section": "docs",
@@ -2299,7 +2299,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-14T21:24:38+00:00",
+  "last_updated": "2026-12-15T00:48:56+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
