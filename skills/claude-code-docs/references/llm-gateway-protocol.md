@@ -373,6 +373,7 @@ The two values tell you what to check next:
 * **`Enabled` both times, and the command ran**: your gateway is returning [`safeguard_results`](#beta-header-and-body-field-pairs). To check tool-use IDs too, [compare a logged request](#compare-a-logged-auto-mode-request). This test covers streamed responses only, so check your gateway's handling of non-streaming responses for the same fields.
 * **`Enabled` both times, but the session shows `auto mode's check had no usable answer` or [`gave no verdict`](https://code.claude.com/docs/en/errors#the-server-returned-no-safety-verdict)**: check for timeouts or buffering that cut responses short. Then check anything that rewrites the response body. For causes outside the gateway, such as a hook, see the linked entry.
 * **`not offered here` in the value**: the checks aren't available to this session, so contact support.
+* **`not offered for this model` in the value**: the session runs on an older Amazon Bedrock model, so switch to a model or inference profile that [auto mode supports](https://code.claude.com/docs/en/permission-modes.md#eliminate-prompts-with-auto-mode).
 * **`Disabled` as soon as the session starts**: Claude Code sends requests without the checks. For the session you're testing, remove [`CLAUDE_CODE_AUTO_MODE_SERVER=0`](https://code.claude.com/docs/en/env-vars) from settings files and the shell. If your gateway accepts beta features, remove [`CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS=1`](#disable-pre-release-capabilities) too.
 
   If your `ANTHROPIC_BASE_URL` gateway needs `CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS=1`, keep it and set `CLAUDE_CODE_AUTO_MODE_SERVER=1` in the shell or user settings. If managed settings set `CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS`, set `CLAUDE_CODE_AUTO_MODE_SERVER=1` there too.
@@ -393,6 +394,10 @@ Compare that request and its response on both sides of the gateway, and [pass th
 If the upstream's response has no `safeguard_results` field, check that the route ends at a Claude model in a [format the upstream accepts](#format-mismatch-with-the-upstream). The checks also might not [have reached that platform yet](https://code.claude.com/docs/en/auto-mode-classifier-billing.md#why-the-notice-appears).
 
 If developers see `Request too large` or another size error, check your request size limits, because requests with `safeguards` can be up to about 1 MB larger.
+
+### Update Claude Code for custom model names
+
+To keep the checks working when a gateway or Microsoft Foundry model name contains the ID of an older model than it serves, use Claude Code v2.1.348 or later. With a name like that, checks on versions before v2.1.347 can fail for tool calls that a [hook](https://code.claude.com/docs/en/hooks.md) changed and for work that a [subagent](https://code.claude.com/docs/en/sub-agents.md) returns. Skip v2.1.347, which can fail behind some gateways.
 
 ## Model discovery
 

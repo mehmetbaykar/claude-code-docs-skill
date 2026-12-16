@@ -392,6 +392,7 @@ Pairing a `SessionStart` hook with a `CwdChanged` hook fixes this. `SessionStart
   "hooks": {
     "SessionStart": [
       {
+        "matcher": "startup|resume|clear|fork",
         "hooks": [
           {
             "type": "command",
