@@ -785,8 +785,8 @@
       "title": "Customize Code Review"
     },
     "code-review-local.md": {
-      "hash": "5d3af56e4564c9c277c981580b04adc71e85d18905cd9399e6ea0020323f0a93",
-      "last_updated": "2026-12-16T00:40:19+00:00",
+      "hash": "defb78861b687ebe0f736a46e4988950424c5ae54d77b6abccdbc3215881cdf3",
+      "last_updated": "2026-12-16T06:28:40+00:00",
       "original_url": "https://code.claude.com/docs/en/code-review-local",
       "path": "/docs/en/code-review-local",
       "section": "docs",
@@ -1985,8 +1985,8 @@
       "title": "Customize sessions in self-hosted environments"
     },
     "self-hosted-environments-deploy.md": {
-      "hash": "02253c3f9ddd6db1441b28d8354323cc618b2a26915eba43545544c6f21a07f0",
-      "last_updated": "2026-12-16T00:40:53+00:00",
+      "hash": "2d5a9a6935707a580943d8eb9fa1b83254dfb720f4cb5823154d4a97df0497e8",
+      "last_updated": "2026-12-16T06:29:10+00:00",
       "original_url": "https://code.claude.com/docs/en/self-hosted-environments-deploy",
       "path": "/docs/en/self-hosted-environments-deploy",
       "section": "docs",
@@ -2015,8 +2015,8 @@
       "title": "Self-hosted environments quickstart"
     },
     "self-hosted-environments-reference.md": {
-      "hash": "a1cfa0ce12c5a4273572ab25e52b881e654bcd3fd0109be4c0879fd96cedd012",
-      "last_updated": "2026-12-16T00:40:54+00:00",
+      "hash": "d74123fe8e048c849397cfa6f6a4564e102a1bff83b94421f003d6dd0b996686",
+      "last_updated": "2026-12-16T06:29:11+00:00",
       "original_url": "https://code.claude.com/docs/en/self-hosted-environments-reference",
       "path": "/docs/en/self-hosted-environments-reference",
       "section": "docs",
@@ -2329,7 +2329,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-16T03:23:10+00:00",
+  "last_updated": "2026-12-16T06:29:18+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
