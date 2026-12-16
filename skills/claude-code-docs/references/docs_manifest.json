@@ -505,8 +505,8 @@
       "title": "Authentication"
     },
     "auto-mode-classifier-billing.md": {
-      "hash": "6c32f7492081a301080e8d45b7f9bec02389b076eb6af97064cdb2139ddd96f8",
-      "last_updated": "2026-12-11T03:30:09+00:00",
+      "hash": "331577719a315ebc9709944b9c12357ec21aa66082b883352e9b1dcfd2d6df37",
+      "last_updated": "2026-12-16T18:22:06+00:00",
       "original_url": "https://code.claude.com/docs/en/auto-mode-classifier-billing",
       "path": "/docs/en/auto-mode-classifier-billing",
       "section": "docs",
@@ -745,8 +745,8 @@
       "title": "CLI reference"
     },
     "cloud-environments.md": {
-      "hash": "f2bd101964edf2f7915c269f03c588c28ffbb5f814ebd4b25c810842d9db3cf2",
-      "last_updated": "2026-12-16T15:21:53+00:00",
+      "hash": "f5ea35fce6cd61f816dc8d0dd6c63fd1a7b3e91140467f32a5fe595bbd19e410",
+      "last_updated": "2026-12-16T18:22:13+00:00",
       "original_url": "https://code.claude.com/docs/en/cloud-environments",
       "path": "/docs/en/cloud-environments",
       "section": "docs",
@@ -1295,8 +1295,8 @@
       "title": "Connect Claude Code to an LLM gateway"
     },
     "llm-gateway-protocol.md": {
-      "hash": "4827a48ddbf1da05a0deeec40a6248bdcdb25ec27b841b88b1f77f3065348be3",
-      "last_updated": "2026-12-16T00:40:34+00:00",
+      "hash": "914c483d4f6a8a1bab796d03cc9e4d98551f16b45cbb19b08371c840b4af129a",
+      "last_updated": "2026-12-16T18:22:27+00:00",
       "original_url": "https://code.claude.com/docs/en/llm-gateway-protocol",
       "path": "/docs/en/llm-gateway-protocol",
       "section": "docs",
@@ -1355,8 +1355,8 @@
       "title": "Connect to MCP servers"
     },
     "mcp.md": {
-      "hash": "cb1fd99e39c17957f0bdee3a75a9e6b89dcdaae2a929c04408ee50b0c4d4fb6a",
-      "last_updated": "2026-12-16T15:22:08+00:00",
+      "hash": "2d8740d78ce01c99c2646002292dfbd795ad8937592bf5baf1a7e10d0d67ad93",
+      "last_updated": "2026-12-16T18:22:28+00:00",
       "original_url": "https://code.claude.com/docs/en/mcp",
       "path": "/docs/en/mcp",
       "section": "docs",
@@ -2329,7 +2329,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-16T15:22:31+00:00",
+  "last_updated": "2026-12-16T18:22:51+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
