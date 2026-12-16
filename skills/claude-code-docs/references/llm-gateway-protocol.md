@@ -98,6 +98,12 @@ Bridging that difference is your gateway's job. [Feature pass-through](#feature-
 
 If your upstream is Amazon Bedrock or Google Cloud's Agent Platform, you can avoid the bridging by exposing that provider's format instead. [Route to a cloud provider through a gateway](https://code.claude.com/docs/en/llm-gateway-connect.md#route-to-a-cloud-provider-through-a-gateway) shows the client configuration for that format.
 
+#### Keep auto mode's server-side review when you forward to Amazon Bedrock
+
+To keep auto mode's [server-side classifier review](https://code.claude.com/docs/en/permission-modes.md#server-side-classifier-review) when your gateway accepts the Anthropic Messages format and forwards to Amazon Bedrock, send the requests to Bedrock's [InvokeModel API](#api-formats) or [Mantle endpoint](https://code.claude.com/docs/en/amazon-bedrock.md#use-the-mantle-endpoint). The review isn't supported through the Converse API.
+
+To ask for the review on InvokeModel, move the `anthropic-beta` header values that Amazon Bedrock accepts, including [the review's value](#beta-header-and-body-field-pairs), into the `anthropic_beta` body field as an array. Keep the `safeguards` field in the body.
+
 ## How the connection method changes client behavior
 
 The way a developer connects to your gateway determines which model IDs, `anthropic-beta` values, and request fields Claude Code sends, and which defaults it applies. Your gateway sees one of three client behaviors:
@@ -316,9 +322,9 @@ The developer's requests keep working without any change on the gateway, with th
 
 ### `fallback_check` in `metadata.user_id`
 
-Claude Code adds `"fallback_check":1` to the JSON string in `metadata.user_id` on some of its own classifier requests, when [auto mode's server-side checks](https://code.claude.com/docs/en/permission-modes.md#server-side-classifier-review) don't reach an interactive terminal session. If your gateway forwards `metadata.user_id` and the API's responses unchanged, it needs no change for this key. Don't reject a request that has the key: after some rejections, Claude Code denies the action the request was checking.
+Claude Code adds `"fallback_check":1` to the JSON string in `metadata.user_id` on some of its own classifier requests, when [auto mode's server-side checks](https://code.claude.com/docs/en/permission-modes.md#server-side-classifier-review) don't reach a session. Don't reject a request that has the key: after some rejections, Claude Code denies the action the request was checking.
 
-Where [the API has stopped accepting these requests from an organization](https://code.claude.com/docs/en/auto-mode-classifier-billing.md#stop-approval-prompts-behind-a-gateway), it returns a `400` whose `error.details.error_code` is `auto_mode_gateway_check_retired`. Claude Code then asks the developer to approve the action. If your gateway rewrites errors, keep the `400` status and keep `auto_mode_gateway_check_retired` in `error.details.error_code` or the error message.
+Where [the API has stopped accepting these requests from an organization](https://code.claude.com/docs/en/auto-mode-classifier-billing.md#stop-approval-prompts-behind-a-gateway), it returns a `400` whose `error.details.error_code` is `auto_mode_gateway_check_retired`. If your gateway rewrites errors, keep the `400` status and keep `auto_mode_gateway_check_retired` in `error.details.error_code` or the error message.
 
 ### `cc_entrypoint` in `metadata.user_id`
 
