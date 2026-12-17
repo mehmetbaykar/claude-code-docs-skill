@@ -495,8 +495,8 @@
       "title": "Share session output as artifacts"
     },
     "authentication.md": {
-      "hash": "e98f339ceb9d806380988ff119de2a9615059ecd21728b1dc83a88a4ac30a3cf",
-      "last_updated": "2026-12-17T00:37:09+00:00",
+      "hash": "69fb05667c2d1018bc3bb0396dcf69f710542eb3579248f281debbeaf655cd49",
+      "last_updated": "2026-12-17T21:21:47+00:00",
       "original_url": "https://code.claude.com/docs/en/authentication",
       "path": "/docs/en/authentication",
       "section": "docs",
@@ -595,8 +595,8 @@
       "title": "Use Claude Code with Chrome"
     },
     "claude-apps-gateway-config.md": {
-      "hash": "cafd7505564a44fa0ef411d3c675e0561ca915766bebe7da588bfc5a7737016f",
-      "last_updated": "2026-12-16T00:40:12+00:00",
+      "hash": "6ee54635aca4840df63a48e47c8f33b5a6f992b84f5aea62b41111996e1517cb",
+      "last_updated": "2026-12-17T21:21:50+00:00",
       "original_url": "https://code.claude.com/docs/en/claude-apps-gateway-config",
       "path": "/docs/en/claude-apps-gateway-config",
       "section": "docs",
@@ -605,8 +605,8 @@
       "title": "Claude apps gateway configuration"
     },
     "claude-apps-gateway-deploy.md": {
-      "hash": "faf9c3d167a6174d5f5f3c4b8decdafad6ac22e19c79568efc0d99ede7c616a6",
-      "last_updated": "2026-12-15T21:25:29+00:00",
+      "hash": "343545a2ddae9b172e4419642a079723ddfeb148a980c7a083c4716398d10981",
+      "last_updated": "2026-12-17T21:21:50+00:00",
       "original_url": "https://code.claude.com/docs/en/claude-apps-gateway-deploy",
       "path": "/docs/en/claude-apps-gateway-deploy",
       "section": "docs",
@@ -615,8 +615,8 @@
       "title": "Claude apps gateway deployment and operations"
     },
     "claude-apps-gateway-on-aws.md": {
-      "hash": "e5fca637bc3e2818fece4c7a9f742c35e8af5a716ad2fee276f2a447aaa4c5e3",
-      "last_updated": "2026-12-14T21:23:49+00:00",
+      "hash": "db185e4d368a619a0010b6d086125347add4c83525b2126eabace6a09a702ff0",
+      "last_updated": "2026-12-17T21:21:50+00:00",
       "original_url": "https://code.claude.com/docs/en/claude-apps-gateway-on-aws",
       "path": "/docs/en/claude-apps-gateway-on-aws",
       "section": "docs",
@@ -625,8 +625,8 @@
       "title": "Deploy Claude apps gateway on AWS"
     },
     "claude-apps-gateway-on-gcp.md": {
-      "hash": "dff9c86521288981cfd61327ff60acc647f9640947bfdf091ec21785835c8fd4",
-      "last_updated": "2026-12-11T03:30:14+00:00",
+      "hash": "b79662e79acba7cb0c432488530eb8b7d9b7d90e8f2032a6fea09d86cfb100b3",
+      "last_updated": "2026-12-17T21:21:51+00:00",
       "original_url": "https://code.claude.com/docs/en/claude-apps-gateway-on-gcp",
       "path": "/docs/en/claude-apps-gateway-on-gcp",
       "section": "docs",
@@ -635,8 +635,8 @@
       "title": "Deploy Claude apps gateway on Google Cloud"
     },
     "claude-apps-gateway-spend-limits.md": {
-      "hash": "e28b8185936e4a64722864afced4412585260c0c7c685b800077eb0ee603e43f",
-      "last_updated": "2026-12-17T06:29:22+00:00",
+      "hash": "f065aee0553af411582488d8aa6d4003fd55a034ef0b0b50dd2b13395268a43b",
+      "last_updated": "2026-12-17T21:21:51+00:00",
       "original_url": "https://code.claude.com/docs/en/claude-apps-gateway-spend-limits",
       "path": "/docs/en/claude-apps-gateway-spend-limits",
       "section": "docs",
@@ -645,8 +645,8 @@
       "title": "Claude apps gateway spend limits"
     },
     "claude-apps-gateway.md": {
-      "hash": "f701beb4cb97d2c92828aa77e87bfe1fa9ee4890cd61beec9df04402949dd8d3",
-      "last_updated": "2026-12-16T21:21:50+00:00",
+      "hash": "543bd3131c936367221079c958cd34028ff5503faa8492afa6111261fc0889d4",
+      "last_updated": "2026-12-17T21:21:50+00:00",
       "original_url": "https://code.claude.com/docs/en/claude-apps-gateway",
       "path": "/docs/en/claude-apps-gateway",
       "section": "docs",
@@ -885,8 +885,8 @@
       "title": "Run Claude Code behind a corporate launcher"
     },
     "costs.md": {
-      "hash": "8c9f8db7cbe55f6e5718d8c07f4b7c67ab0c5cced299a0fb478f775ca56c3668",
-      "last_updated": "2026-12-17T03:21:51+00:00",
+      "hash": "960e8ef44fe13df3f645ef437b0fdbd92a1a9e17dd42e625126550ce68ddc6b0",
+      "last_updated": "2026-12-17T21:21:58+00:00",
       "original_url": "https://code.claude.com/docs/en/costs",
       "path": "/docs/en/costs",
       "section": "docs",
@@ -1105,8 +1105,8 @@
       "title": "Fullscreen rendering"
     },
     "gateways.md": {
-      "hash": "6986bd0a15b3211f3e96c18f3091cca6e7c9e6ee6527b18608a4dd36ab9eb1fd",
-      "last_updated": "2026-12-14T21:24:03+00:00",
+      "hash": "f14632d7e08ca04cd19efc7c66293b08100f2d8813451017b2bee7d27eaaaf9c",
+      "last_updated": "2026-12-17T21:22:04+00:00",
       "original_url": "https://code.claude.com/docs/en/gateways",
       "path": "/docs/en/gateways",
       "section": "docs",
@@ -1175,8 +1175,8 @@
       "title": "Keep Claude working toward a goal"
     },
     "google-vertex-ai.md": {
-      "hash": "75834e2165a77d8bb31e2a4fcbcad007493e38eb8cdc3c785c219735ca440772",
-      "last_updated": "2026-12-16T00:40:30+00:00",
+      "hash": "0deda0be391545ef280b83e898f68e19bed83c53d75eb3b84a667b1a4d829859",
+      "last_updated": "2026-12-17T21:22:06+00:00",
       "original_url": "https://code.claude.com/docs/en/google-vertex-ai",
       "path": "/docs/en/google-vertex-ai",
       "section": "docs",
@@ -1295,8 +1295,8 @@
       "title": "Connect Claude Code to an LLM gateway"
     },
     "llm-gateway-protocol.md": {
-      "hash": "cc7341f5f0fec5479633984808a23df3a556f36d43d0613898e6933d948e719a",
-      "last_updated": "2026-12-17T15:23:12+00:00",
+      "hash": "3f2e8fd7d73a23617a4b3935df252777aec12152847cc264c2c198dc369bad4a",
+      "last_updated": "2026-12-17T21:22:10+00:00",
       "original_url": "https://code.claude.com/docs/en/llm-gateway-protocol",
       "path": "/docs/en/llm-gateway-protocol",
       "section": "docs",
@@ -1405,8 +1405,8 @@
       "title": "Model configuration"
     },
     "monitoring-usage.md": {
-      "hash": "251ead758f23317a66d6f1011170a273d18fd0c34e7e3692cc12ddce61922a9d",
-      "last_updated": "2026-12-17T18:22:39+00:00",
+      "hash": "0978dfc26027a67db424ca9c35401784ffdf69069718584c881f9b87a3978fe0",
+      "last_updated": "2026-12-17T21:22:12+00:00",
       "original_url": "https://code.claude.com/docs/en/monitoring-usage",
       "path": "/docs/en/monitoring-usage",
       "section": "docs",
@@ -2075,8 +2075,8 @@
       "title": "Example settings files"
     },
     "settings-reference.md": {
-      "hash": "ce04612cd1cdd998fe120fb285c629f9c266a8d17add857537f3454ba1faeaa1",
-      "last_updated": "2026-12-17T15:23:45+00:00",
+      "hash": "2720fbf58d423679021b9257af3ee054b8d905afa770bd32d81520abc66a6828",
+      "last_updated": "2026-12-17T21:22:30+00:00",
       "original_url": "https://code.claude.com/docs/en/settings-reference",
       "path": "/docs/en/settings-reference",
       "section": "docs",
@@ -2329,7 +2329,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-17T18:23:02+00:00",
+  "last_updated": "2026-12-17T21:22:36+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
