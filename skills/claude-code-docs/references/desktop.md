@@ -344,7 +344,7 @@ To get the full pane back, click **Expand** in the minimized pane's header. To c
 
 ### Run commands in the terminal
 
-The integrated terminal lets you run commands alongside your session without switching to another app. To open it, [select **Terminal**](#arrange-your-workspace) or press **Ctrl+\`** on macOS or Windows. The terminal opens in your session's working directory and shares the same environment as Claude, so commands like `npm test` or `git status` see the same files Claude is editing.
+The integrated terminal lets you run commands alongside your session without switching to another app. To open it, [select **Terminal**](#arrange-your-workspace) or press **Ctrl+\`** on macOS or Windows. The terminal opens in your session's working directory, so commands like `npm test` or `git status` see the same files that Claude is editing.
 
 To open a second terminal tab, click **+** above the terminal, then select **Terminal** if a menu opens.
 

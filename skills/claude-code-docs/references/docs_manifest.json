@@ -505,8 +505,8 @@
       "title": "Authentication"
     },
     "auto-mode-classifier-billing.md": {
-      "hash": "331577719a315ebc9709944b9c12357ec21aa66082b883352e9b1dcfd2d6df37",
-      "last_updated": "2026-12-16T18:22:06+00:00",
+      "hash": "0c09724507af1c001f859ed8b661e28d7b5248ab18b8f1f8140ccb978ef12118",
+      "last_updated": "2026-12-17T18:22:15+00:00",
       "original_url": "https://code.claude.com/docs/en/auto-mode-classifier-billing",
       "path": "/docs/en/auto-mode-classifier-billing",
       "section": "docs",
@@ -985,8 +985,8 @@
       "title": "Manage SSH sessions for your organization"
     },
     "desktop-ssh-troubleshooting.md": {
-      "hash": "355a9d6093497d2795c1ee857f72d763db1cc9dd8dc08304a424c3d2c8a37096",
-      "last_updated": "2026-12-17T00:37:23+00:00",
+      "hash": "63df76582c455c7532992ac88d438a3c05a2862825f05827896c986963d21b75",
+      "last_updated": "2026-12-17T18:22:29+00:00",
       "original_url": "https://code.claude.com/docs/en/desktop-ssh-troubleshooting",
       "path": "/docs/en/desktop-ssh-troubleshooting",
       "section": "docs",
@@ -995,8 +995,8 @@
       "title": "Troubleshoot SSH sessions in Claude Desktop"
     },
     "desktop-ssh.md": {
-      "hash": "da6f326cedad33b2bea7772bc4afb86689059c71cc4c9c2fdc1afa01452b6bdf",
-      "last_updated": "2026-12-17T00:37:22+00:00",
+      "hash": "dde551c7771c27475c3e3be967989b5d9aaa1bff4524da16c5d6b46ce5d74c57",
+      "last_updated": "2026-12-17T18:22:28+00:00",
       "original_url": "https://code.claude.com/docs/en/desktop-ssh",
       "path": "/docs/en/desktop-ssh",
       "section": "docs",
@@ -1015,8 +1015,8 @@
       "title": "Claude Code Desktop in WSL"
     },
     "desktop.md": {
-      "hash": "69af18e20fc6188ddeb0be4b1f008014e517a633164336d8d7787c523e915703",
-      "last_updated": "2026-12-17T15:22:59+00:00",
+      "hash": "4c2dcd03e2c6c9e4089b36bb51cc23f927ae02bb3e1435009386935d734d94ae",
+      "last_updated": "2026-12-17T18:22:27+00:00",
       "original_url": "https://code.claude.com/docs/en/desktop",
       "path": "/docs/en/desktop",
       "section": "docs",
@@ -1405,8 +1405,8 @@
       "title": "Model configuration"
     },
     "monitoring-usage.md": {
-      "hash": "dc81ec9fb33333584790f391c65848a0382eacd4d73febda089aa2b60902f01c",
-      "last_updated": "2026-12-17T15:23:17+00:00",
+      "hash": "251ead758f23317a66d6f1011170a273d18fd0c34e7e3692cc12ddce61922a9d",
+      "last_updated": "2026-12-17T18:22:39+00:00",
       "original_url": "https://code.claude.com/docs/en/monitoring-usage",
       "path": "/docs/en/monitoring-usage",
       "section": "docs",
@@ -1415,8 +1415,8 @@
       "title": "Monitoring"
     },
     "network-config.md": {
-      "hash": "4412d4a3601d64c31082cea27d5d483dbe578f32ab280ae015e666dafef8ac30",
-      "last_updated": "2026-12-16T21:22:13+00:00",
+      "hash": "85fd3c329dd930f8f9dc2238e238fde13f7e24940d77e6199c9030169ae36f9c",
+      "last_updated": "2026-12-17T18:22:39+00:00",
       "original_url": "https://code.claude.com/docs/en/network-config",
       "path": "/docs/en/network-config",
       "section": "docs",
@@ -2145,8 +2145,8 @@
       "title": "Extend Claude with skills"
     },
     "statusline.md": {
-      "hash": "1fad49e19432d858d1c85edc8d1a4fcce2df0fdd7875d79f5c08aaf04b784e73",
-      "last_updated": "2026-12-17T03:22:22+00:00",
+      "hash": "4f5dabcf0cdf50d5cd98b4656005336a47264adefe7acca531c90aa2dd8d1aa8",
+      "last_updated": "2026-12-17T18:22:58+00:00",
       "original_url": "https://code.claude.com/docs/en/statusline",
       "path": "/docs/en/statusline",
       "section": "docs",
@@ -2329,7 +2329,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-17T15:23:53+00:00",
+  "last_updated": "2026-12-17T18:23:02+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
