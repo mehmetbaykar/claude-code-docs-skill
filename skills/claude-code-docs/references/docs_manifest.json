@@ -495,8 +495,8 @@
       "title": "Share session output as artifacts"
     },
     "authentication.md": {
-      "hash": "97c485572197c7f6eeaccf25ea912477bd306042ac438dad6a13ea3fbddd523a",
-      "last_updated": "2026-12-16T21:21:47+00:00",
+      "hash": "e98f339ceb9d806380988ff119de2a9615059ecd21728b1dc83a88a4ac30a3cf",
+      "last_updated": "2026-12-17T00:37:09+00:00",
       "original_url": "https://code.claude.com/docs/en/authentication",
       "path": "/docs/en/authentication",
       "section": "docs",
@@ -545,8 +545,8 @@
       "title": "Champion kit"
     },
     "changelog.md": {
-      "hash": "ea68956403e1440aecacd9266c3aab1af37f1d739ee15406ef276d5558831f7d",
-      "last_updated": "2026-12-16T00:40:10+00:00",
+      "hash": "0056a37a653e19f26e8b23dbb27189db2006fedcec14887a89df7fcf51941e04",
+      "last_updated": "2026-12-17T00:37:10+00:00",
       "original_url": "https://code.claude.com/docs/en/changelog",
       "path": "/docs/en/changelog",
       "section": "docs",
@@ -885,8 +885,8 @@
       "title": "Run Claude Code behind a corporate launcher"
     },
     "costs.md": {
-      "hash": "0d4cd58c4e29f3cb2bd2e520437d943f9a8e4e14991e9eb1da0fa1195d9254dc",
-      "last_updated": "2026-12-16T00:40:22+00:00",
+      "hash": "6346a7c37b5cc5c54cf4807279e1c972a1666b16ee9171fd52bb1565780609e6",
+      "last_updated": "2026-12-17T00:37:20+00:00",
       "original_url": "https://code.claude.com/docs/en/costs",
       "path": "/docs/en/costs",
       "section": "docs",
@@ -975,8 +975,8 @@
       "title": "Schedule recurring tasks in Claude Code Desktop"
     },
     "desktop-ssh-admin.md": {
-      "hash": "90c69e3b57f50ba9b053f19848abecf438a29f2e1f67fb8b143a9469516878de",
-      "last_updated": "2026-12-16T03:22:38+00:00",
+      "hash": "a4b7ef8d1d2617ff82f7ed262fc5ba9fb5974f577ffd8650abc4614190efdf3f",
+      "last_updated": "2026-12-17T00:37:22+00:00",
       "original_url": "https://code.claude.com/docs/en/desktop-ssh-admin",
       "path": "/docs/en/desktop-ssh-admin",
       "section": "docs",
@@ -985,8 +985,8 @@
       "title": "Manage SSH sessions for your organization"
     },
     "desktop-ssh-troubleshooting.md": {
-      "hash": "bd8d669cbd25c1091197ae6a6f09087e20b0a6388f42857d0e6cbdb00ec2d926",
-      "last_updated": "2026-12-15T18:30:45+00:00",
+      "hash": "355a9d6093497d2795c1ee857f72d763db1cc9dd8dc08304a424c3d2c8a37096",
+      "last_updated": "2026-12-17T00:37:23+00:00",
       "original_url": "https://code.claude.com/docs/en/desktop-ssh-troubleshooting",
       "path": "/docs/en/desktop-ssh-troubleshooting",
       "section": "docs",
@@ -995,8 +995,8 @@
       "title": "Troubleshoot SSH sessions in Claude Desktop"
     },
     "desktop-ssh.md": {
-      "hash": "68fcd1d89c45d8d73728f16a1e0533b26362031a6adb4b1afd8fbe2c2e773fbf",
-      "last_updated": "2026-12-15T18:30:45+00:00",
+      "hash": "da6f326cedad33b2bea7772bc4afb86689059c71cc4c9c2fdc1afa01452b6bdf",
+      "last_updated": "2026-12-17T00:37:22+00:00",
       "original_url": "https://code.claude.com/docs/en/desktop-ssh",
       "path": "/docs/en/desktop-ssh",
       "section": "docs",
@@ -1015,8 +1015,8 @@
       "title": "Claude Code Desktop in WSL"
     },
     "desktop.md": {
-      "hash": "cf3f1aabce5e04720fa8e65aa99677369b58c70269a172f6c2a5200ba5281be9",
-      "last_updated": "2026-12-16T21:22:00+00:00",
+      "hash": "f9e7cf4debb5c21e9c78bcacdb7b1745fe824fc7dbceb3fad97e01e5855556f4",
+      "last_updated": "2026-12-17T00:37:21+00:00",
       "original_url": "https://code.claude.com/docs/en/desktop",
       "path": "/docs/en/desktop",
       "section": "docs",
@@ -1045,8 +1045,8 @@
       "title": "Environment variables"
     },
     "errors.md": {
-      "hash": "482a1532032b7199e9f1eb8e722e663653619f156d69da8838b62eebd7efa823",
-      "last_updated": "2026-12-16T21:22:03+00:00",
+      "hash": "e571c1d4a8a327b11172471b88fe9a5da8035d071934ef9b79a00e1724046cc3",
+      "last_updated": "2026-12-17T00:37:24+00:00",
       "original_url": "https://code.claude.com/docs/en/errors",
       "path": "/docs/en/errors",
       "section": "docs",
@@ -1215,8 +1215,8 @@
       "title": "Automate actions with hooks"
     },
     "hooks.md": {
-      "hash": "8b7e1862fd798aebe9dff493a7c2d372a41b8c55ca70368e5e44bc19e832cdb5",
-      "last_updated": "2026-12-16T21:22:07+00:00",
+      "hash": "1d36e9b8bfeaa5084d01bbfe4dbe18073524d7c84676b922072ef1f663576bd2",
+      "last_updated": "2026-12-17T00:37:28+00:00",
       "original_url": "https://code.claude.com/docs/en/hooks",
       "path": "/docs/en/hooks",
       "section": "docs",
@@ -1325,8 +1325,8 @@
       "title": "Other LLM gateways"
     },
     "managed-mcp.md": {
-      "hash": "d7bd15e6191a22f8a7a4a0d75c5678c6b9ace83e96d0d5606c20f793dbb1f88d",
-      "last_updated": "2026-12-11T03:30:34+00:00",
+      "hash": "489ec236d4029196f36fcb1ddb86af3103baeb40fe2f331ee638c7ba4c4df218",
+      "last_updated": "2026-12-17T00:37:31+00:00",
       "original_url": "https://code.claude.com/docs/en/managed-mcp",
       "path": "/docs/en/managed-mcp",
       "section": "docs",
@@ -1625,8 +1625,8 @@
       "title": "Measure plugin cost and usage"
     },
     "plugins__mods__admin.md": {
-      "hash": "8c64e2f0eb3d23b686445c280e9d47e1cb8f761b89e5291e37a6e2f5f5edbadd",
-      "last_updated": "2026-12-16T21:22:18+00:00",
+      "hash": "089fc3d150fc9d75bb6909ac048d383cc0e2cdaf49136181f5493ce935e5b622",
+      "last_updated": "2026-12-17T00:37:39+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/mods/admin",
       "path": "/docs/en/plugins/mods/admin",
       "section": "docs",
@@ -1655,8 +1655,8 @@
       "title": "Create a mod"
     },
     "plugins__mods__events.md": {
-      "hash": "5c3261ff8e24ae4b267e1bdb91efb0fdf038460094549aead1f407c81832b2cb",
-      "last_updated": "2026-12-11T03:30:43+00:00",
+      "hash": "1b9ab4c3f4363e808da8a7f3757941820e1e4c5886d10fc6afb3ec16203c2a96",
+      "last_updated": "2026-12-17T00:37:40+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/mods/events",
       "path": "/docs/en/plugins/mods/events",
       "section": "docs",
@@ -1675,8 +1675,8 @@
       "title": "Interface gallery for mods"
     },
     "plugins__mods__interface.md": {
-      "hash": "7898b270f127ebc8002005929f955b76cdf45ffd0a5eee6aed75df97a909311a",
-      "last_updated": "2026-12-11T03:30:44+00:00",
+      "hash": "5738f0c60f319a7fd5ac1940b38f10893a568b6d24c24592affddcb6d03bd29c",
+      "last_updated": "2026-12-17T00:37:40+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/mods/interface",
       "path": "/docs/en/plugins/mods/interface",
       "section": "docs",
@@ -1695,8 +1695,8 @@
       "title": "Mods overview"
     },
     "plugins__mods__reference.md": {
-      "hash": "c34f14f90e54694619cd661469c46f91d0f3de7fa71da9c8d577989ff651c830",
-      "last_updated": "2026-12-16T21:22:20+00:00",
+      "hash": "fdf555bcc607b9d4ada46a9fb8b98f6b7b56a3bdcd6d25f2ae7189b8bbfd6c9a",
+      "last_updated": "2026-12-17T00:37:41+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/mods/reference",
       "path": "/docs/en/plugins/mods/reference",
       "section": "docs",
@@ -2295,8 +2295,8 @@
       "title": "Orchestrate subagents at scale with dynamic workflows"
     },
     "worktrees.md": {
-      "hash": "b6095ed81050337d873eec5caefd13d2d88b1773082d8bc70991b6cc061e0b1a",
-      "last_updated": "2026-12-16T00:41:02+00:00",
+      "hash": "4ecd041ab14b97f0295f3be02d7fa55607d61ba45ed0c00515bd3b0cb73e766a",
+      "last_updated": "2026-12-17T00:37:56+00:00",
       "original_url": "https://code.claude.com/docs/en/worktrees",
       "path": "/docs/en/worktrees",
       "section": "docs",
@@ -2329,7 +2329,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-16T21:22:38+00:00",
+  "last_updated": "2026-12-17T00:37:57+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
