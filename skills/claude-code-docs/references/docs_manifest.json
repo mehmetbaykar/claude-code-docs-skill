@@ -225,8 +225,8 @@
       "title": "Quickstart"
     },
     "agent-sdk__secure-deployment.md": {
-      "hash": "1e23691179c23e9d0bb7057648a463b188b6112f5d44046cd09ccdf244e01ae8",
-      "last_updated": "2026-12-16T15:21:39+00:00",
+      "hash": "b3015999ee21774b8011b9999804c9b6a11dfd5a9a058f46ec0813fdd6b690b2",
+      "last_updated": "2026-12-17T06:29:12+00:00",
       "original_url": "https://code.claude.com/docs/en/agent-sdk/secure-deployment",
       "path": "/docs/en/agent-sdk/secure-deployment",
       "section": "docs",
@@ -295,8 +295,8 @@
       "title": "Get structured output from agents"
     },
     "agent-sdk__subagents.md": {
-      "hash": "8543637383f6b432f3241cff6aa7fcca84842e1220b7437d42a2fa64de34f0d7",
-      "last_updated": "2026-12-11T03:30:03+00:00",
+      "hash": "a5b43a50e7aaef3498e860e9eef8280a7623daa50b81f8d2d8382b24f9c23dc4",
+      "last_updated": "2026-12-17T06:29:13+00:00",
       "original_url": "https://code.claude.com/docs/en/agent-sdk/subagents",
       "path": "/docs/en/agent-sdk/subagents",
       "section": "docs",
@@ -345,8 +345,8 @@
       "title": "TypeScript SDK V2 session API (removed)"
     },
     "agent-sdk__typescript.md": {
-      "hash": "f6b48c882c03216bdb0d555b2730dc31dffe8be7ce9957fa3172b1af50d756cd",
-      "last_updated": "2026-12-16T21:21:42+00:00",
+      "hash": "66aee02f030422c6e796294da47f0f182f70a01819242b1d81d2218a0f25320e",
+      "last_updated": "2026-12-17T06:29:14+00:00",
       "original_url": "https://code.claude.com/docs/en/agent-sdk/typescript",
       "path": "/docs/en/agent-sdk/typescript",
       "section": "docs",
@@ -375,8 +375,8 @@
       "title": "Orchestrate teams of Claude Code sessions"
     },
     "agent-view.md": {
-      "hash": "2352fc34dabd606626fd186f788469804678512a2e665c15b3d73508db674655",
-      "last_updated": "2026-12-16T21:21:43+00:00",
+      "hash": "fcf2ec0071d27f4a06bb320d705f4c743a741ef367e4272cf056c053ca122578",
+      "last_updated": "2026-12-17T06:29:15+00:00",
       "original_url": "https://code.claude.com/docs/en/agent-view",
       "path": "/docs/en/agent-view",
       "section": "docs",
@@ -585,8 +585,8 @@
       "title": "Checkpointing"
     },
     "chrome.md": {
-      "hash": "f031812b357c5a800db0bffab29a252e007ecedcaaaf86b07d6fff58bdf24d82",
-      "last_updated": "2026-12-16T00:40:11+00:00",
+      "hash": "2389ef0f95b3fcf15102b095471eb9855b43d4946c654685a8fc57c8941d56a8",
+      "last_updated": "2026-12-17T06:29:21+00:00",
       "original_url": "https://code.claude.com/docs/en/chrome",
       "path": "/docs/en/chrome",
       "section": "docs",
@@ -635,8 +635,8 @@
       "title": "Deploy Claude apps gateway on Google Cloud"
     },
     "claude-apps-gateway-spend-limits.md": {
-      "hash": "10f806fbf0b8b80d229f40e73f0f52e271330113a23175467094899653fa57a4",
-      "last_updated": "2026-12-11T03:30:14+00:00",
+      "hash": "e28b8185936e4a64722864afced4412585260c0c7c685b800077eb0ee603e43f",
+      "last_updated": "2026-12-17T06:29:22+00:00",
       "original_url": "https://code.claude.com/docs/en/claude-apps-gateway-spend-limits",
       "path": "/docs/en/claude-apps-gateway-spend-limits",
       "section": "docs",
@@ -655,8 +655,8 @@
       "title": "Claude apps gateway for Amazon Bedrock, Claude Platform on AWS, Google Cloud, and Microsoft Foundry"
     },
     "claude-code-on-the-web.md": {
-      "hash": "9f966421ad3fbb1fb1b0eb224aede645d9600227c4bc9063aecf7a78d689c324",
-      "last_updated": "2026-12-16T21:21:52+00:00",
+      "hash": "620e795399d3a9c24a213beb49dab1d279af92c5a24df311ada33cbbe2fd575f",
+      "last_updated": "2026-12-17T06:29:22+00:00",
       "original_url": "https://code.claude.com/docs/en/claude-code-on-the-web",
       "path": "/docs/en/claude-code-on-the-web",
       "section": "docs",
@@ -665,8 +665,8 @@
       "title": "Use Claude Code in the cloud"
     },
     "claude-directory.md": {
-      "hash": "bde44358784d27c56d127ade7b1a3a01ab8ff31a83c9bf2a7e613c2f4ef67ac6",
-      "last_updated": "2026-12-17T03:21:45+00:00",
+      "hash": "4b1bcdcd206c93a0db6b38ebee2a3406764c9437a3ef2299e7940cee28c5dea6",
+      "last_updated": "2026-12-17T06:29:23+00:00",
       "original_url": "https://code.claude.com/docs/en/claude-directory",
       "path": "/docs/en/claude-directory",
       "section": "docs",
@@ -835,8 +835,8 @@
       "title": "Code Review"
     },
     "commands.md": {
-      "hash": "cf620edfbab811d4ec499ad3930750e46b569f1700ffb19d8eca02f975846e80",
-      "last_updated": "2026-12-17T03:21:49+00:00",
+      "hash": "7471c8ac05d45cc44b65ee567b3b9bcff55acda139dbb90bdb8d36c2529e14bf",
+      "last_updated": "2026-12-17T06:29:27+00:00",
       "original_url": "https://code.claude.com/docs/en/commands",
       "path": "/docs/en/commands",
       "section": "docs",
@@ -905,8 +905,8 @@
       "title": "Message your other Claude Code sessions"
     },
     "data-usage.md": {
-      "hash": "6b128183e331487d0afcd44d7888bcbd3c698396d507880f20ae5804c7527cb6",
-      "last_updated": "2026-12-11T03:30:23+00:00",
+      "hash": "f00be04fe31310201d3ebe8c942bc9aa07ee31ec725fd89138d7eff6aea1c63d",
+      "last_updated": "2026-12-17T06:29:29+00:00",
       "original_url": "https://code.claude.com/docs/en/data-usage",
       "path": "/docs/en/data-usage",
       "section": "docs",
@@ -915,8 +915,8 @@
       "title": "Data usage"
     },
     "debug-your-config.md": {
-      "hash": "27cd3d67145359c8ea9548b557bb3823d9a8437ff159c778ccba0cbad0fffba0",
-      "last_updated": "2026-12-11T21:23:35+00:00",
+      "hash": "ff0bf7c73ce13782dc223248dfbfae0ad7f7f0e7752006cc102792ef66c0c832",
+      "last_updated": "2026-12-17T06:29:29+00:00",
       "original_url": "https://code.claude.com/docs/en/debug-your-config",
       "path": "/docs/en/debug-your-config",
       "section": "docs",
@@ -1015,8 +1015,8 @@
       "title": "Claude Code Desktop in WSL"
     },
     "desktop.md": {
-      "hash": "2be8edbfb6937732748f87194ed13716c835dc9384598efe808696a968e8a129",
-      "last_updated": "2026-12-17T03:21:52+00:00",
+      "hash": "38caed3beb84434810fe91873debaf56c1b885701723395f3a2ccf8d83544af8",
+      "last_updated": "2026-12-17T06:29:30+00:00",
       "original_url": "https://code.claude.com/docs/en/desktop",
       "path": "/docs/en/desktop",
       "section": "docs",
@@ -1035,8 +1035,8 @@
       "title": "Development containers"
     },
     "env-vars.md": {
-      "hash": "6f7a534e70eddc86e35b6e36881f329880cdfa49f36a812d2f3931127e6b3e69",
-      "last_updated": "2026-12-16T21:22:02+00:00",
+      "hash": "9896952ad16aaa06c639bf4878fa39df116ec638381ba5403c287ffa4f4eb388",
+      "last_updated": "2026-12-17T06:29:32+00:00",
       "original_url": "https://code.claude.com/docs/en/env-vars",
       "path": "/docs/en/env-vars",
       "section": "docs",
@@ -1045,8 +1045,8 @@
       "title": "Environment variables"
     },
     "errors.md": {
-      "hash": "1ca3a315cf8a3200a3b11bc5333a6ad49705e229f74e44264f92f965b2c292a1",
-      "last_updated": "2026-12-17T03:21:55+00:00",
+      "hash": "8d7ab8ca70b22f7eed0af9bf4cdb4ed9c68e8e272d4aee5071c7d865285d52ad",
+      "last_updated": "2026-12-17T06:29:32+00:00",
       "original_url": "https://code.claude.com/docs/en/errors",
       "path": "/docs/en/errors",
       "section": "docs",
@@ -1155,8 +1155,8 @@
       "title": "Claude Code GitLab CI/CD"
     },
     "glossary.md": {
-      "hash": "769eb1fa4585e14d926996c37f38b447db60e529fb720ec4bcdc2e1bb4b795f8",
-      "last_updated": "2026-12-16T00:40:30+00:00",
+      "hash": "5cbe86aaa97c7e58674e65081319aea89ca4d3ec1af01e92b1a6d92b3af3bea3",
+      "last_updated": "2026-12-17T06:29:35+00:00",
       "original_url": "https://code.claude.com/docs/en/glossary",
       "path": "/docs/en/glossary",
       "section": "docs",
@@ -1355,8 +1355,8 @@
       "title": "Connect to MCP servers"
     },
     "mcp.md": {
-      "hash": "6aef11a76af425a6866229e76404249c8bd53be5f6c1c45fc857fae7b01578f2",
-      "last_updated": "2026-12-16T21:22:11+00:00",
+      "hash": "a038df865abe5d79f460c139015e626d80e475753b488b9a90d82b424b672396",
+      "last_updated": "2026-12-17T06:29:40+00:00",
       "original_url": "https://code.claude.com/docs/en/mcp",
       "path": "/docs/en/mcp",
       "section": "docs",
@@ -1365,8 +1365,8 @@
       "title": "Connect Claude Code to tools via MCP"
     },
     "memory.md": {
-      "hash": "1826aef1bfdc64ad37e1e4a4f591e810d27f1cccbb69fd5859fc82303bf1dece",
-      "last_updated": "2026-12-17T03:22:03+00:00",
+      "hash": "123b9a4667ffbf7dcacb585b7ab25fa0a90ac45504803f998383aed1c32b7bcb",
+      "last_updated": "2026-12-17T06:29:40+00:00",
       "original_url": "https://code.claude.com/docs/en/memory",
       "path": "/docs/en/memory",
       "section": "docs",
@@ -1405,8 +1405,8 @@
       "title": "Model configuration"
     },
     "monitoring-usage.md": {
-      "hash": "ad57f849857c27fbdae72eef985818690abb4b623fa210ac5b45da378b9c298a",
-      "last_updated": "2026-12-17T03:22:04+00:00",
+      "hash": "d4cc0e1ca7514acecd44730c0aceaa80f67571ac42245192aeaf61c9aa5556af",
+      "last_updated": "2026-12-17T06:29:41+00:00",
       "original_url": "https://code.claude.com/docs/en/monitoring-usage",
       "path": "/docs/en/monitoring-usage",
       "section": "docs",
@@ -1835,8 +1835,8 @@
       "title": "PR Steward"
     },
     "prompt-caching.md": {
-      "hash": "4222a5e7d04b759614f731b6cf42e7fd7ad231ac7eedd49e9a0219ec4bcf9f15",
-      "last_updated": "2026-12-16T15:22:20+00:00",
+      "hash": "e23f315c8838e1c5d37caace8385a951bc0bffa3441723cc3eb7dcfdf6a13a6d",
+      "last_updated": "2026-12-17T06:29:52+00:00",
       "original_url": "https://code.claude.com/docs/en/prompt-caching",
       "path": "/docs/en/prompt-caching",
       "section": "docs",
@@ -1885,8 +1885,8 @@
       "title": "Automate work with scheduled tasks"
     },
     "sandbox-admin-config.md": {
-      "hash": "647d28094e0a174f15163001dd55da0e27a4018acf7a2cfd37cc5b836bdad269",
-      "last_updated": "2026-12-16T21:22:25+00:00",
+      "hash": "ba1b92ecbf3c285bb44bc4295b51bd0e3fcbaf50809d132bd258fb3bb947f8fc",
+      "last_updated": "2026-12-17T06:29:53+00:00",
       "original_url": "https://code.claude.com/docs/en/sandbox-admin-config",
       "path": "/docs/en/sandbox-admin-config",
       "section": "docs",
@@ -1975,8 +1975,8 @@
       "title": "Security"
     },
     "self-hosted-environments-configuration.md": {
-      "hash": "79ee82816eb24502f469861acdc306ddc6b6d6bda433c014f9a6fe0f6c6872ae",
-      "last_updated": "2026-12-17T03:22:18+00:00",
+      "hash": "ea6ce76db48e20ecccd8ba4d53d05d94dea3be074e8fcb9a29e715fca3904b04",
+      "last_updated": "2026-12-17T06:29:55+00:00",
       "original_url": "https://code.claude.com/docs/en/self-hosted-environments-configuration",
       "path": "/docs/en/self-hosted-environments-configuration",
       "section": "docs",
@@ -2005,8 +2005,8 @@
       "title": "Verify session identity in self-hosted environments"
     },
     "self-hosted-environments-quickstart.md": {
-      "hash": "8481ca5217367d5e187c07f7371a44f20cdd432ebe7e81c09352cb8e95ea0176",
-      "last_updated": "2026-12-17T03:22:19+00:00",
+      "hash": "55f4c792df54be865fa914e51a01f8373c5a6ebafec84360ee7bc6d8a29315e9",
+      "last_updated": "2026-12-17T06:29:56+00:00",
       "original_url": "https://code.claude.com/docs/en/self-hosted-environments-quickstart",
       "path": "/docs/en/self-hosted-environments-quickstart",
       "section": "docs",
@@ -2015,8 +2015,8 @@
       "title": "Self-hosted environments quickstart"
     },
     "self-hosted-environments-reference.md": {
-      "hash": "c47c312771dedf23d21ab11c69f82f324fd1a9f4cfb77c2916f13bf40e09427b",
-      "last_updated": "2026-12-17T03:22:19+00:00",
+      "hash": "e02860b87d26bb5a2f30bf95225a67e14d8ec0c18bb52ca54def6e3b914e27c2",
+      "last_updated": "2026-12-17T06:29:56+00:00",
       "original_url": "https://code.claude.com/docs/en/self-hosted-environments-reference",
       "path": "/docs/en/self-hosted-environments-reference",
       "section": "docs",
@@ -2055,8 +2055,8 @@
       "title": "Configure server-managed settings"
     },
     "sessions.md": {
-      "hash": "0423eb946eafce3054d34306ab7219665701dc1c496a10756d04c2b66b4d9adb",
-      "last_updated": "2026-12-16T21:22:30+00:00",
+      "hash": "b4bedd2a170f459ded6f6a39013dd242b74039ee80ac83bc03aa6a42af3dfe16",
+      "last_updated": "2026-12-17T06:29:57+00:00",
       "original_url": "https://code.claude.com/docs/en/sessions",
       "path": "/docs/en/sessions",
       "section": "docs",
@@ -2075,8 +2075,8 @@
       "title": "Example settings files"
     },
     "settings-reference.md": {
-      "hash": "9eb0b09f511a039f564e130c1ae5b1ca4b337c6d5927b2a54dc29f8a14600e75",
-      "last_updated": "2026-12-17T03:22:20+00:00",
+      "hash": "2d8b43dd401676522e9f801e84bc1e9a01536f4466533319ce06b17a26d5d7c2",
+      "last_updated": "2026-12-17T06:29:58+00:00",
       "original_url": "https://code.claude.com/docs/en/settings-reference",
       "path": "/docs/en/settings-reference",
       "section": "docs",
@@ -2185,8 +2185,8 @@
       "title": "Enterprise deployment overview"
     },
     "tools-reference.md": {
-      "hash": "8eff2e9893ea99bf729b316353c2f02e09bb77b93e0e3740805a3c6e5224e3b9",
-      "last_updated": "2026-12-17T03:22:23+00:00",
+      "hash": "694f70cf0149cc65d528bfd8c603050cff66eff00f882366ae29e5537313c97e",
+      "last_updated": "2026-12-17T06:30:00+00:00",
       "original_url": "https://code.claude.com/docs/en/tools-reference",
       "path": "/docs/en/tools-reference",
       "section": "docs",
@@ -2329,7 +2329,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-17T03:22:26+00:00",
+  "last_updated": "2026-12-17T06:30:03+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
