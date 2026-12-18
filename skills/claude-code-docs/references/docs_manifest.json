@@ -25,8 +25,8 @@
       "title": "Use Claude Code with a screen reader"
     },
     "admin-setup.md": {
-      "hash": "492fcd32d1f64d1c70b049cc4a0fd37c05976149febbb5ea301b9d2dac961512",
-      "last_updated": "2026-12-17T15:22:31+00:00",
+      "hash": "28d797432f6c33c1630627457ed31e87b0709f8ae4f1be18fd01230935f731d4",
+      "last_updated": "2026-12-18T18:23:38+00:00",
       "original_url": "https://code.claude.com/docs/en/admin-setup",
       "path": "/docs/en/admin-setup",
       "section": "docs",
@@ -425,8 +425,8 @@
       "title": "Claude Approvals classifiers"
     },
     "approvals-github-rules.md": {
-      "hash": "42898239ffa4473f1d3a3c457a726d0a49b1be57993f035c289e8ce7571032cf",
-      "last_updated": "2026-12-17T15:22:44+00:00",
+      "hash": "cc53f4f5040f5c726e131b5263620305abb7b37ebc04ace6b46581b8e1b0936a",
+      "last_updated": "2026-12-18T18:23:49+00:00",
       "original_url": "https://code.claude.com/docs/en/approvals-github-rules",
       "path": "/docs/en/approvals-github-rules",
       "section": "docs",
@@ -435,8 +435,8 @@
       "title": "Claude Approvals and your GitHub rules"
     },
     "approvals-policy.md": {
-      "hash": "7e51453a1b85f791231dd51aa60c243b2dcf5ef215197eea941bee72d990c34e",
-      "last_updated": "2026-12-18T00:37:30+00:00",
+      "hash": "be117a5f82619061bda6a33b1d01fa84976450552c43a45887430d96e167e0d8",
+      "last_updated": "2026-12-18T18:23:49+00:00",
       "original_url": "https://code.claude.com/docs/en/approvals-policy",
       "path": "/docs/en/approvals-policy",
       "section": "docs",
@@ -445,8 +445,8 @@
       "title": "Claude Approvals policy file reference"
     },
     "approvals-pull-requests.md": {
-      "hash": "64134b9796f55a7a82b0062515e99bafface4a6a4b66b4b8685af037e8d6ce14",
-      "last_updated": "2026-12-17T15:22:44+00:00",
+      "hash": "a10fe4333d59cd1de84cff6af34a548dbe29288a0c7e84f29a44bdeecd515b7a",
+      "last_updated": "2026-12-18T18:23:49+00:00",
       "original_url": "https://code.claude.com/docs/en/approvals-pull-requests",
       "path": "/docs/en/approvals-pull-requests",
       "section": "docs",
@@ -455,8 +455,8 @@
       "title": "Work with Claude Approvals on a pull request"
     },
     "approvals-setup.md": {
-      "hash": "e8a5dc22fa918644aaba64d4fdb59894bdbbc5b14d39f22722e600c326fbed38",
-      "last_updated": "2026-12-17T15:22:44+00:00",
+      "hash": "78e3c850d5ffd632a8d87dd3d739d9d4a76dd35ed5d7da13ff4fa1d096fd53ab",
+      "last_updated": "2026-12-18T18:23:49+00:00",
       "original_url": "https://code.claude.com/docs/en/approvals-setup",
       "path": "/docs/en/approvals-setup",
       "section": "docs",
@@ -465,8 +465,8 @@
       "title": "Set up Claude Approvals"
     },
     "approvals-troubleshooting.md": {
-      "hash": "d0ea0f26e97503ec15b66fdf455bf7cf815349bb48f6bb6ebc9d4d4daea01b93",
-      "last_updated": "2026-12-17T15:22:45+00:00",
+      "hash": "7d35d43e84f3092353d53ed94300478b76840ba201db65a2348d79988a55d744",
+      "last_updated": "2026-12-18T18:23:50+00:00",
       "original_url": "https://code.claude.com/docs/en/approvals-troubleshooting",
       "path": "/docs/en/approvals-troubleshooting",
       "section": "docs",
@@ -475,8 +475,8 @@
       "title": "Troubleshoot Claude Approvals"
     },
     "approvals.md": {
-      "hash": "5223a71b0b619d4642b917d62b8c3ed679730ffd583ed8fba4695450e625e73d",
-      "last_updated": "2026-12-11T03:30:06+00:00",
+      "hash": "6a1fd3240f751e7e8dd8616d8b15046a8f59a93b5f3c772f29090536b01200c7",
+      "last_updated": "2026-12-18T18:23:48+00:00",
       "original_url": "https://code.claude.com/docs/en/approvals",
       "path": "/docs/en/approvals",
       "section": "docs",
@@ -535,8 +535,8 @@
       "title": "Best practices for Claude Code"
     },
     "champion-kit.md": {
-      "hash": "951ca80b8ded9b16edc85348f08eee6522a9734abe52248e52e7f722b673eec2",
-      "last_updated": "2026-12-18T03:23:18+00:00",
+      "hash": "eaa68762b0a0b5e981b1a4d074e07979a16e27474929f29176b3aa215f1d3a7a",
+      "last_updated": "2026-12-18T18:23:52+00:00",
       "original_url": "https://code.claude.com/docs/en/champion-kit",
       "path": "/docs/en/champion-kit",
       "raw_fallback": true,
@@ -716,8 +716,8 @@
       "title": "Scan your codebase for vulnerabilities"
     },
     "claude-ship.md": {
-      "hash": "644aa26e0e580b36045a08dc7b8309e4aee529d097fbc98db76caed04f909631",
-      "last_updated": "2026-12-11T03:30:16+00:00",
+      "hash": "51173f2a184e473b68e4985093083a69c1738c741a473fd944f05000249a14ae",
+      "last_updated": "2026-12-18T18:23:57+00:00",
       "original_url": "https://code.claude.com/docs/en/claude-ship",
       "path": "/docs/en/claude-ship",
       "section": "docs",
@@ -786,8 +786,8 @@
       "title": "Customize Code Review"
     },
     "code-review-local.md": {
-      "hash": "46655799642f670ceaf7519b064f2940c38c282180b9f8b9238754a69fadce89",
-      "last_updated": "2026-12-16T21:21:56+00:00",
+      "hash": "9f6f77869d997c7436407c216f4d53ce1d844bdc6b42d77176cfb813c7b46d0e",
+      "last_updated": "2026-12-18T18:23:59+00:00",
       "original_url": "https://code.claude.com/docs/en/code-review-local",
       "path": "/docs/en/code-review-local",
       "section": "docs",
@@ -796,8 +796,8 @@
       "title": "Review locally with /code-review"
     },
     "code-review-pull-requests.md": {
-      "hash": "0c6c37ff2e113188dc7d1da41d335db23f64cfffa116af42fa5e0f08c1463197",
-      "last_updated": "2026-12-11T03:30:19+00:00",
+      "hash": "cfc83c4510eb759d9d6fd281c95ccb3db6fe2508185a36cf96435a1da977be0f",
+      "last_updated": "2026-12-18T18:24:00+00:00",
       "original_url": "https://code.claude.com/docs/en/code-review-pull-requests",
       "path": "/docs/en/code-review-pull-requests",
       "section": "docs",
@@ -806,8 +806,8 @@
       "title": "Read and request reviews on a pull request"
     },
     "code-review-setup.md": {
-      "hash": "18a95d7217eccb6f41d4be2209239cefa0daee7b9e6079f4e24a8a166e948039",
-      "last_updated": "2026-12-11T03:30:20+00:00",
+      "hash": "ca8ca668c5dae898e6216acec1c9078d71499bfa01ca014f75a1b76ed9716132",
+      "last_updated": "2026-12-18T18:24:00+00:00",
       "original_url": "https://code.claude.com/docs/en/code-review-setup",
       "path": "/docs/en/code-review-setup",
       "section": "docs",
@@ -816,8 +816,8 @@
       "title": "Set up Code Review"
     },
     "code-review-troubleshooting.md": {
-      "hash": "ef8197d0015894813a804afa0f7ba5f94491dc15827bb3ec8fb18c0ea590eeea",
-      "last_updated": "2026-12-11T03:30:20+00:00",
+      "hash": "3b7380ea3a39533be521a148b0a202c933934fedc28080a9a4fd7d22b9be1683",
+      "last_updated": "2026-12-18T18:24:00+00:00",
       "original_url": "https://code.claude.com/docs/en/code-review-troubleshooting",
       "path": "/docs/en/code-review-troubleshooting",
       "section": "docs",
@@ -826,8 +826,8 @@
       "title": "Troubleshoot Code Review"
     },
     "code-review.md": {
-      "hash": "0a5eb4395c2a2e6397245217781f67df9c110c1283ec7cfbd3ed6db26d056bac",
-      "last_updated": "2026-12-17T15:22:54+00:00",
+      "hash": "0e55de410c21eebccdd0c32e857bc1085b461bffb9764d18a24d222dfe0d7411",
+      "last_updated": "2026-12-18T18:23:59+00:00",
       "original_url": "https://code.claude.com/docs/en/code-review",
       "path": "/docs/en/code-review",
       "section": "docs",
@@ -836,8 +836,8 @@
       "title": "Code Review"
     },
     "commands.md": {
-      "hash": "7471c8ac05d45cc44b65ee567b3b9bcff55acda139dbb90bdb8d36c2529e14bf",
-      "last_updated": "2026-12-17T06:29:27+00:00",
+      "hash": "364ce5e35ace99cb67d2e1af541bac26d2bf7bedb58fef0a609596c1d4d497f7",
+      "last_updated": "2026-12-18T18:24:00+00:00",
       "original_url": "https://code.claude.com/docs/en/commands",
       "path": "/docs/en/commands",
       "section": "docs",
@@ -856,8 +856,8 @@
       "title": "Common workflows"
     },
     "computer-use.md": {
-      "hash": "8075844617626de84ce68cc6a30586ff2be22571df70d400d4ff00fb3d7dc85b",
-      "last_updated": "2026-12-16T21:21:58+00:00",
+      "hash": "41b9e4b9ee801d45075633693e86ffd185f906fd94302145bcf519e48a6b686b",
+      "last_updated": "2026-12-18T18:24:01+00:00",
       "original_url": "https://code.claude.com/docs/en/computer-use",
       "path": "/docs/en/computer-use",
       "section": "docs",
@@ -886,8 +886,8 @@
       "title": "Run Claude Code behind a corporate launcher"
     },
     "costs.md": {
-      "hash": "960e8ef44fe13df3f645ef437b0fdbd92a1a9e17dd42e625126550ce68ddc6b0",
-      "last_updated": "2026-12-17T21:21:58+00:00",
+      "hash": "e4ec0287fabaf2820397d13c458b2e55d30d21f6d02e54895be34e991239fe34",
+      "last_updated": "2026-12-18T18:24:02+00:00",
       "original_url": "https://code.claude.com/docs/en/costs",
       "path": "/docs/en/costs",
       "section": "docs",
@@ -1136,8 +1136,8 @@
       "title": "Claude Code GitHub Actions"
     },
     "github-enterprise-server.md": {
-      "hash": "a091be5e52e116ffd8d5a9c0d81a297574153f2e4afe3ec30fdf4efb6d92814f",
-      "last_updated": "2026-12-16T21:22:05+00:00",
+      "hash": "07f1da64563ad7276b3727de73b0785a89401b1585733df22920e703f7fcbe11",
+      "last_updated": "2026-12-18T18:24:08+00:00",
       "original_url": "https://code.claude.com/docs/en/github-enterprise-server",
       "path": "/docs/en/github-enterprise-server",
       "section": "docs",
@@ -1786,8 +1786,8 @@
       "title": "Troubleshoot plugins"
     },
     "pr-steward-pull-requests.md": {
-      "hash": "059c2f9c3f6d0daadf95b17c44ce0de41fb0657d3b92d6699001d6c4bafd731a",
-      "last_updated": "2026-12-16T21:22:23+00:00",
+      "hash": "2c796ce1c7cb4cbad2444224c6e3d89fa48b734b0b238e09075a3db78a8eef7f",
+      "last_updated": "2026-12-18T18:24:26+00:00",
       "original_url": "https://code.claude.com/docs/en/pr-steward-pull-requests",
       "path": "/docs/en/pr-steward-pull-requests",
       "section": "docs",
@@ -1806,8 +1806,8 @@
       "title": "What PR Steward can access"
     },
     "pr-steward-setup.md": {
-      "hash": "2c406b6de5e6c35a2d5f821c39551a063da49db9d0ebb0014272e802910b63a2",
-      "last_updated": "2026-12-15T00:48:43+00:00",
+      "hash": "69c121117f1b7af333cd1a36830b298b77ec5f23f75627ec0f7c46f7ab11c9a9",
+      "last_updated": "2026-12-18T18:24:27+00:00",
       "original_url": "https://code.claude.com/docs/en/pr-steward-setup",
       "path": "/docs/en/pr-steward-setup",
       "section": "docs",
@@ -1816,8 +1816,8 @@
       "title": "Set up PR Steward"
     },
     "pr-steward-troubleshooting.md": {
-      "hash": "a895ec34b843e84acb66b6ab36c6262e44be64b425fa5b3811e73927b697ab04",
-      "last_updated": "2026-12-15T00:48:44+00:00",
+      "hash": "895de2bd3cbee606612010b6521c4c245a392e14c86b71fc1b0c56047a6a73bb",
+      "last_updated": "2026-12-18T18:24:27+00:00",
       "original_url": "https://code.claude.com/docs/en/pr-steward-troubleshooting",
       "path": "/docs/en/pr-steward-troubleshooting",
       "section": "docs",
@@ -1826,8 +1826,8 @@
       "title": "Troubleshoot PR Steward"
     },
     "pr-steward.md": {
-      "hash": "41026236f88ae2f0d92c5015f0baefdcbb0c1fb6aff69ffcca1c8f5c21d7225c",
-      "last_updated": "2026-12-15T00:48:43+00:00",
+      "hash": "6f7586103cd06c0be1769701ec4115fbd7ee70d5a1b42e32b264268b37d1a519",
+      "last_updated": "2026-12-18T18:24:26+00:00",
       "original_url": "https://code.claude.com/docs/en/pr-steward",
       "path": "/docs/en/pr-steward",
       "section": "docs",
@@ -2076,8 +2076,8 @@
       "title": "Example settings files"
     },
     "settings-reference.md": {
-      "hash": "5d6b9294afded1cc5e509e2cb64197a5c346f754fa8a20655acf6be923b5d652",
-      "last_updated": "2026-12-18T12:25:49+00:00",
+      "hash": "ac00b8aff7fe88693a440869df07490e04dbb91f79f76717ee69c0dcbc04f32a",
+      "last_updated": "2026-12-18T18:24:34+00:00",
       "original_url": "https://code.claude.com/docs/en/settings-reference",
       "path": "/docs/en/settings-reference",
       "section": "docs",
@@ -2330,7 +2330,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-18T15:22:19+00:00",
+  "last_updated": "2026-12-18T18:24:39+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
