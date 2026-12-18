@@ -936,8 +936,8 @@
       "title": "Launch sessions from links"
     },
     "desktop-ios-simulator.md": {
-      "hash": "d567ada34ce2c28048530fcd3733a9540dd9f9ebe28c798f72909fc431545426",
-      "last_updated": "2026-12-17T15:23:00+00:00",
+      "hash": "fd7569580514c33a19f3cc0bfc489618c83d1629de4407b7b994d126cf59edee",
+      "last_updated": "2026-12-18T06:29:09+00:00",
       "original_url": "https://code.claude.com/docs/en/desktop-ios-simulator",
       "path": "/docs/en/desktop-ios-simulator",
       "section": "docs",
@@ -1026,8 +1026,8 @@
       "title": "Desktop application"
     },
     "devcontainer.md": {
-      "hash": "60bab3297877eab134a834b3cd644eb1c5266fa51460b07d5992936036f9b523",
-      "last_updated": "2026-12-11T03:30:25+00:00",
+      "hash": "d2df878856e2fdb64e9e5a976840ca30626d0dac46447b74ef9a100b2bda8dd9",
+      "last_updated": "2026-12-18T06:29:11+00:00",
       "original_url": "https://code.claude.com/docs/en/devcontainer",
       "path": "/docs/en/devcontainer",
       "section": "docs",
@@ -1336,8 +1336,8 @@
       "title": "Control MCP server access for your organization"
     },
     "managed-settings.md": {
-      "hash": "b27a0596e67b85fa02ccbcb62d5d7f8ec441d44287fe9b7afa0b4236cfe96ef4",
-      "last_updated": "2026-12-16T21:22:11+00:00",
+      "hash": "e8e2ab8094789b7a62fb9da8778cd414c245dc84915e6ecb330a4997654dd6d2",
+      "last_updated": "2026-12-18T06:29:19+00:00",
       "original_url": "https://code.claude.com/docs/en/managed-settings",
       "path": "/docs/en/managed-settings",
       "section": "docs",
@@ -1456,8 +1456,8 @@
       "title": "Choose a permission mode"
     },
     "permissions.md": {
-      "hash": "2cc78dd672f4233c731e2f1db72eb877d2ffa6357e61033e8b788bf240612f85",
-      "last_updated": "2026-12-17T03:22:05+00:00",
+      "hash": "7c43f4c6dee689049fa6bdeff297c1bad01a03d2c1e6fdfe67567af49f297c70",
+      "last_updated": "2026-12-18T06:29:23+00:00",
       "original_url": "https://code.claude.com/docs/en/permissions",
       "path": "/docs/en/permissions",
       "section": "docs",
@@ -2046,8 +2046,8 @@
       "title": "Self-hosted environments"
     },
     "server-managed-settings.md": {
-      "hash": "16b4c533851492cc4621a4acea8be6575cfe1d8689430758e7c31d622d658964",
-      "last_updated": "2026-12-16T15:22:25+00:00",
+      "hash": "0f2d7db1ffee7b59277f5b866c8af3191efc4456a7116198c31d3d38c1528e54",
+      "last_updated": "2026-12-18T06:29:41+00:00",
       "original_url": "https://code.claude.com/docs/en/server-managed-settings",
       "path": "/docs/en/server-managed-settings",
       "section": "docs",
@@ -2330,7 +2330,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-18T03:24:04+00:00",
+  "last_updated": "2026-12-18T06:29:49+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
