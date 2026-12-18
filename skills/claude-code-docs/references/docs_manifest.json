@@ -415,8 +415,8 @@
       "title": "Track team usage with analytics"
     },
     "approvals-classifiers.md": {
-      "hash": "9cc2647a10a060611f9e9ff9aded39f86bbc955296679316667ec9752c366d9f",
-      "last_updated": "2026-12-17T15:22:43+00:00",
+      "hash": "990817cd8f092f816ed59bf4973ca605bb5a50bec5f5d898751335670bbc7761",
+      "last_updated": "2026-12-18T00:37:29+00:00",
       "original_url": "https://code.claude.com/docs/en/approvals-classifiers",
       "path": "/docs/en/approvals-classifiers",
       "section": "docs",
@@ -435,8 +435,8 @@
       "title": "Claude Approvals and your GitHub rules"
     },
     "approvals-policy.md": {
-      "hash": "95113627e23e32185e0a678cee1f707cdf48faddd354b3bd358c65dfb583dead",
-      "last_updated": "2026-12-17T15:22:44+00:00",
+      "hash": "7e51453a1b85f791231dd51aa60c243b2dcf5ef215197eea941bee72d990c34e",
+      "last_updated": "2026-12-18T00:37:30+00:00",
       "original_url": "https://code.claude.com/docs/en/approvals-policy",
       "path": "/docs/en/approvals-policy",
       "section": "docs",
@@ -545,8 +545,8 @@
       "title": "Champion kit"
     },
     "changelog.md": {
-      "hash": "0056a37a653e19f26e8b23dbb27189db2006fedcec14887a89df7fcf51941e04",
-      "last_updated": "2026-12-17T00:37:10+00:00",
+      "hash": "ef1fee86dd1d7c28dffd536f0023b2693e9e24fef3db305fe2cb765df24c1b55",
+      "last_updated": "2026-12-18T00:37:33+00:00",
       "original_url": "https://code.claude.com/docs/en/changelog",
       "path": "/docs/en/changelog",
       "section": "docs",
@@ -675,8 +675,8 @@
       "title": "Explore the .claude directory"
     },
     "claude-models-on-google-cloud-anthropic-managed.md": {
-      "hash": "0cfa9b63c70334bfa44154c8cb0ee661592fb49b169f057989927681a6ad8096",
-      "last_updated": "2026-12-11T03:30:15+00:00",
+      "hash": "1116800c17db6726a7d080e985b773a0a60c584fc361879b605e3b2f862d957c",
+      "last_updated": "2026-12-18T00:37:36+00:00",
       "original_url": "https://code.claude.com/docs/en/claude-models-on-google-cloud-anthropic-managed",
       "path": "/docs/en/claude-models-on-google-cloud-anthropic-managed",
       "section": "docs",
@@ -905,8 +905,8 @@
       "title": "Message your other Claude Code sessions"
     },
     "data-usage.md": {
-      "hash": "f00be04fe31310201d3ebe8c942bc9aa07ee31ec725fd89138d7eff6aea1c63d",
-      "last_updated": "2026-12-17T06:29:29+00:00",
+      "hash": "19e5f0decf54114a17f665dfd6baec588ba3dd5d6dfb8feaf470cbf7c358f5f8",
+      "last_updated": "2026-12-18T00:37:42+00:00",
       "original_url": "https://code.claude.com/docs/en/data-usage",
       "path": "/docs/en/data-usage",
       "section": "docs",
@@ -1015,8 +1015,8 @@
       "title": "Claude Code Desktop in WSL"
     },
     "desktop.md": {
-      "hash": "4c2dcd03e2c6c9e4089b36bb51cc23f927ae02bb3e1435009386935d734d94ae",
-      "last_updated": "2026-12-17T18:22:27+00:00",
+      "hash": "6d93fd77c4c2ac43199e290674e52aa4cfc1a2c084e59eb04a45dba37a253bbe",
+      "last_updated": "2026-12-18T00:37:43+00:00",
       "original_url": "https://code.claude.com/docs/en/desktop",
       "path": "/docs/en/desktop",
       "section": "docs",
@@ -1065,8 +1065,8 @@
       "title": "Test and tune code review with /eval-builder"
     },
     "fast-mode.md": {
-      "hash": "5be9424af3f35dc015c065ed3c53d02a3c9fa088448c9f7465be7f74dd5be19c",
-      "last_updated": "2026-12-16T15:22:01+00:00",
+      "hash": "469f8779e19cf20d5cfd1d5382d8b4864c7cb582505c3235feb849f48ceb04d8",
+      "last_updated": "2026-12-18T00:37:47+00:00",
       "original_url": "https://code.claude.com/docs/en/fast-mode",
       "path": "/docs/en/fast-mode",
       "section": "docs",
@@ -1075,8 +1075,8 @@
       "title": "Speed up responses with fast mode"
     },
     "feature-availability.md": {
-      "hash": "658a28da810a5fa11962bbd3a911708b312ec058b04d3ca2bd85fb0d98702362",
-      "last_updated": "2026-12-16T21:22:04+00:00",
+      "hash": "dc3d09ec31b154ef9602a341b4e600ac8edc62440b22d8a7a46b9fbbb5d5c8e2",
+      "last_updated": "2026-12-18T00:37:47+00:00",
       "original_url": "https://code.claude.com/docs/en/feature-availability",
       "path": "/docs/en/feature-availability",
       "section": "docs",
@@ -1985,8 +1985,8 @@
       "title": "Customize sessions in self-hosted environments"
     },
     "self-hosted-environments-deploy.md": {
-      "hash": "2d5a9a6935707a580943d8eb9fa1b83254dfb720f4cb5823154d4a97df0497e8",
-      "last_updated": "2026-12-16T06:29:10+00:00",
+      "hash": "7400e1b46f08997f23493690930bde0997a0e143745df94387af2f043c146fef",
+      "last_updated": "2026-12-18T00:38:10+00:00",
       "original_url": "https://code.claude.com/docs/en/self-hosted-environments-deploy",
       "path": "/docs/en/self-hosted-environments-deploy",
       "section": "docs",
@@ -2075,8 +2075,8 @@
       "title": "Example settings files"
     },
     "settings-reference.md": {
-      "hash": "2720fbf58d423679021b9257af3ee054b8d905afa770bd32d81520abc66a6828",
-      "last_updated": "2026-12-17T21:22:30+00:00",
+      "hash": "dddf4783ed637806afb948b18146e8678e7ac4f9997140e0f4f802061381c443",
+      "last_updated": "2026-12-18T00:38:15+00:00",
       "original_url": "https://code.claude.com/docs/en/settings-reference",
       "path": "/docs/en/settings-reference",
       "section": "docs",
@@ -2329,7 +2329,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-17T21:22:36+00:00",
+  "last_updated": "2026-12-18T00:38:24+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
