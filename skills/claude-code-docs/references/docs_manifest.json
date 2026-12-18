@@ -9,7 +9,7 @@
     "pages_fetched_successfully": 230,
     "pages_skipped": 0,
     "pages_stale": 0,
-    "raw_fallback_pages": 0,
+    "raw_fallback_pages": 1,
     "stale_pages": [],
     "total_pages_discovered": 230
   },
@@ -535,14 +535,15 @@
       "title": "Best practices for Claude Code"
     },
     "champion-kit.md": {
-      "hash": "4d43b5e235299886aada42b716412ea288ae7a2a0f77233da05c8ec0b9438b7d",
-      "last_updated": "2026-12-16T00:40:09+00:00",
+      "hash": "951ca80b8ded9b16edc85348f08eee6522a9734abe52248e52e7f722b673eec2",
+      "last_updated": "2026-12-18T03:23:18+00:00",
       "original_url": "https://code.claude.com/docs/en/champion-kit",
       "path": "/docs/en/champion-kit",
+      "raw_fallback": true,
       "section": "docs",
       "source_url": "https://code.claude.com/docs/en/champion-kit.md",
       "status": "live",
-      "title": "Champion kit"
+      "title": "Champion Kit"
     },
     "changelog.md": {
       "hash": "ef1fee86dd1d7c28dffd536f0023b2693e9e24fef3db305fe2cb765df24c1b55",
@@ -2329,7 +2330,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-18T00:38:24+00:00",
+  "last_updated": "2026-12-18T03:24:04+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
