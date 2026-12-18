@@ -1356,8 +1356,8 @@
       "title": "Connect to MCP servers"
     },
     "mcp.md": {
-      "hash": "bf83a7e3ef494d2c42a91cb255eefa17d6183dd8925a01d37bf42edf9e2d59dd",
-      "last_updated": "2026-12-18T12:25:31+00:00",
+      "hash": "9de95e1c505bc0588df6bac00580a093976fb7c7b9c9abc4e745746db1ec3dc4",
+      "last_updated": "2026-12-18T15:21:55+00:00",
       "original_url": "https://code.claude.com/docs/en/mcp",
       "path": "/docs/en/mcp",
       "section": "docs",
@@ -2330,7 +2330,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-18T12:25:54+00:00",
+  "last_updated": "2026-12-18T15:22:19+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
