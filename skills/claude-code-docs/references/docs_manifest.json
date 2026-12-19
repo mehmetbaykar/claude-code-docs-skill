@@ -395,8 +395,8 @@
       "title": "Run agents in parallel"
     },
     "amazon-bedrock.md": {
-      "hash": "429d150b719034e1b3e9a83efff758f3dce4e2f0a7c91394f57d9e87e1f2f7e9",
-      "last_updated": "2026-12-16T00:40:05+00:00",
+      "hash": "bc6a610982e4df6229892ca263fee4d4e8f4fa669b27a266b68fbcf51204c52f",
+      "last_updated": "2026-12-19T00:36:03+00:00",
       "original_url": "https://code.claude.com/docs/en/amazon-bedrock",
       "path": "/docs/en/amazon-bedrock",
       "section": "docs",
@@ -546,8 +546,8 @@
       "title": "Champion Kit"
     },
     "changelog.md": {
-      "hash": "ef1fee86dd1d7c28dffd536f0023b2693e9e24fef3db305fe2cb765df24c1b55",
-      "last_updated": "2026-12-18T00:37:33+00:00",
+      "hash": "5be074a17cffe9090618b2ff866dc145390f173a5650171a453ebebc50027e3a",
+      "last_updated": "2026-12-19T00:36:08+00:00",
       "original_url": "https://code.claude.com/docs/en/changelog",
       "path": "/docs/en/changelog",
       "section": "docs",
@@ -646,8 +646,8 @@
       "title": "Claude apps gateway spend limits"
     },
     "claude-apps-gateway.md": {
-      "hash": "543bd3131c936367221079c958cd34028ff5503faa8492afa6111261fc0889d4",
-      "last_updated": "2026-12-17T21:21:50+00:00",
+      "hash": "d33b77e13eedc0672a1295d7b684a28cd573a2bce69560a349eb0eab9543af0f",
+      "last_updated": "2026-12-19T00:36:10+00:00",
       "original_url": "https://code.claude.com/docs/en/claude-apps-gateway",
       "path": "/docs/en/claude-apps-gateway",
       "section": "docs",
@@ -676,8 +676,8 @@
       "title": "Explore the .claude directory"
     },
     "claude-models-on-google-cloud-anthropic-managed.md": {
-      "hash": "1116800c17db6726a7d080e985b773a0a60c584fc361879b605e3b2f862d957c",
-      "last_updated": "2026-12-18T00:37:36+00:00",
+      "hash": "4bf6dcc8d4aa4b26888f110122370f30f630c37cc2c5f5deef2fe2ffecaa4946",
+      "last_updated": "2026-12-19T00:36:12+00:00",
       "original_url": "https://code.claude.com/docs/en/claude-models-on-google-cloud-anthropic-managed",
       "path": "/docs/en/claude-models-on-google-cloud-anthropic-managed",
       "section": "docs",
@@ -686,8 +686,8 @@
       "title": "Claude Code with Claude Models on Google Cloud (Anthropic managed)"
     },
     "claude-platform-on-aws.md": {
-      "hash": "81d54b5741f48f5cdbde2a6b72d4ebd67bd4a0d3748676aae6efc1496960c3e8",
-      "last_updated": "2026-12-16T15:21:51+00:00",
+      "hash": "9c8d21c2cec4fa5647f69cb2b216ce116b6c5f69198b360879f699d52a4fd682",
+      "last_updated": "2026-12-19T00:36:12+00:00",
       "original_url": "https://code.claude.com/docs/en/claude-platform-on-aws",
       "path": "/docs/en/claude-platform-on-aws",
       "section": "docs",
@@ -1016,8 +1016,8 @@
       "title": "Claude Code Desktop in WSL"
     },
     "desktop.md": {
-      "hash": "0c8efca3b36516d6f6b34012e5905f13905ddc4df0228702ca6f6d825cdd4533",
-      "last_updated": "2026-12-18T21:21:50+00:00",
+      "hash": "cabf0a80258baff4c67f08691d47cd2e2c8033373a9b35bc4fab7f5f3dbfb87f",
+      "last_updated": "2026-12-19T00:36:21+00:00",
       "original_url": "https://code.claude.com/docs/en/desktop",
       "path": "/docs/en/desktop",
       "section": "docs",
@@ -1076,8 +1076,8 @@
       "title": "Speed up responses with fast mode"
     },
     "feature-availability.md": {
-      "hash": "dc3d09ec31b154ef9602a341b4e600ac8edc62440b22d8a7a46b9fbbb5d5c8e2",
-      "last_updated": "2026-12-18T00:37:47+00:00",
+      "hash": "eeded339324f14d19085264c0f41ca58bdb3a96175dea480691983922e8b064f",
+      "last_updated": "2026-12-19T00:36:25+00:00",
       "original_url": "https://code.claude.com/docs/en/feature-availability",
       "path": "/docs/en/feature-availability",
       "section": "docs",
@@ -1446,8 +1446,8 @@
       "title": "Overview"
     },
     "permission-modes.md": {
-      "hash": "ac862f1a467b205fcc192bee5709df0944433b896ec7d582ed092323e951f877",
-      "last_updated": "2026-12-18T21:22:03+00:00",
+      "hash": "64dd52b99e295b8a7732d426601e6de66119150ed82c7f7ddf58fc11eb2d3576",
+      "last_updated": "2026-12-19T00:36:35+00:00",
       "original_url": "https://code.claude.com/docs/en/permission-modes",
       "path": "/docs/en/permission-modes",
       "section": "docs",
@@ -1466,8 +1466,8 @@
       "title": "Configure permissions"
     },
     "platforms.md": {
-      "hash": "e377719ac76cdfe04acef913c61586efc929df3f9770be6fb76517ea5b9adcdd",
-      "last_updated": "2026-12-16T21:22:14+00:00",
+      "hash": "f0f7792062ddea99df85c2454fac2b72a05ec68147be086867670ff382aec71d",
+      "last_updated": "2026-12-19T00:36:36+00:00",
       "original_url": "https://code.claude.com/docs/en/platforms",
       "path": "/docs/en/platforms",
       "section": "docs",
@@ -2066,8 +2066,8 @@
       "title": "Customize sessions in self-hosted environments"
     },
     "self-hosted-environments-deploy.md": {
-      "hash": "53af8b347b365ce84e41f51f2726790344636a7dbb4b5bc0840a3ba853a00d76",
-      "last_updated": "2026-12-18T21:22:19+00:00",
+      "hash": "57f22a7398c92fdf94c7714ee7b26a42bb4538977620c2d3d5f57387b82ecb4d",
+      "last_updated": "2026-12-19T00:36:52+00:00",
       "original_url": "https://code.claude.com/docs/en/self-hosted-environments-deploy",
       "path": "/docs/en/self-hosted-environments-deploy",
       "section": "docs",
@@ -2196,8 +2196,8 @@
       "title": "Share a cloud or Remote Control session"
     },
     "ship-command-troubleshooting.md": {
-      "hash": "99cab6742b89a61ca8fc0afdae9753b9f376a8d7618b7f2f1963099d34310bb3",
-      "last_updated": "2026-12-16T21:22:32+00:00",
+      "hash": "ce13f3390ea526e79b06d584d2c647af2566d52d84409317e0d808115b9cb1dc",
+      "last_updated": "2026-12-19T00:36:56+00:00",
       "original_url": "https://code.claude.com/docs/en/ship-command-troubleshooting",
       "path": "/docs/en/ship-command-troubleshooting",
       "section": "docs",
@@ -2206,8 +2206,8 @@
       "title": "Troubleshoot /ship and /steward"
     },
     "ship-command.md": {
-      "hash": "eddf6b4e6dbf1cbdc1c6a2c81043e3ec5760731ccfff80ba5fba024fc4bd4a57",
-      "last_updated": "2026-12-16T21:22:31+00:00",
+      "hash": "f88b925ee5950a5eea031e5f76fcd96b7dc12a201be859acd90af646765557f9",
+      "last_updated": "2026-12-19T00:36:56+00:00",
       "original_url": "https://code.claude.com/docs/en/ship-command",
       "path": "/docs/en/ship-command",
       "section": "docs",
@@ -2410,7 +2410,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-18T21:22:27+00:00",
+  "last_updated": "2026-12-19T00:37:01+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
