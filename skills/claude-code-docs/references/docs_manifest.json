@@ -736,8 +736,8 @@
       "title": "Work with Claude Tag"
     },
     "cli-reference.md": {
-      "hash": "cce9d8930cf82264081b3ae96495fd402c75da02b576c8b7630316d7941c5150",
-      "last_updated": "2026-12-18T21:21:45+00:00",
+      "hash": "37655f7c72de6acc61dd6fd1446281e2f5b9479b0e0825efc127927d9f1a52ac",
+      "last_updated": "2026-12-19T06:26:24+00:00",
       "original_url": "https://code.claude.com/docs/en/cli-reference",
       "path": "/docs/en/cli-reference",
       "section": "docs",
@@ -1976,8 +1976,8 @@
       "title": "Security"
     },
     "self-hosted-agent-proxy-credentials.md": {
-      "hash": "a976563b2df983a9828270fe9a5bd821be7bb350bd959ebec044ad9ba6e9d889",
-      "last_updated": "2026-12-18T21:22:17+00:00",
+      "hash": "438c8614b13d141b1b9a1f4e8e282a92a9ef29f28e3db8ab9ee48e3599508739",
+      "last_updated": "2026-12-19T06:26:53+00:00",
       "original_url": "https://code.claude.com/docs/en/self-hosted-agent-proxy-credentials",
       "path": "/docs/en/self-hosted-agent-proxy-credentials",
       "section": "docs",
@@ -1996,8 +1996,8 @@
       "title": "What the self-hosted Agent Proxy sends to Anthropic"
     },
     "self-hosted-agent-proxy-deploy.md": {
-      "hash": "63af55ad8478a3581d80feb45297f93fb48e007ab443521d7a8c68e0cb6e33fa",
-      "last_updated": "2026-12-18T21:22:17+00:00",
+      "hash": "d275586512d739ac6e46feef47617cb1845a401b60727b0f95e6ba94fb35a29f",
+      "last_updated": "2026-12-19T06:26:54+00:00",
       "original_url": "https://code.claude.com/docs/en/self-hosted-agent-proxy-deploy",
       "path": "/docs/en/self-hosted-agent-proxy-deploy",
       "section": "docs",
@@ -2026,8 +2026,8 @@
       "title": "Self-hosted Agent Proxy reference"
     },
     "self-hosted-agent-proxy-setup.md": {
-      "hash": "235b09073e65e7f70bad0a7d724e5a1f29ee4f63879045e15b7ffa7a8df437f1",
-      "last_updated": "2026-12-18T21:22:18+00:00",
+      "hash": "56e3ced22f2b877582a4d8a5197bb33639e035b225410ee5d26129d2182714de",
+      "last_updated": "2026-12-19T06:26:54+00:00",
       "original_url": "https://code.claude.com/docs/en/self-hosted-agent-proxy-setup",
       "path": "/docs/en/self-hosted-agent-proxy-setup",
       "section": "docs",
@@ -2036,8 +2036,8 @@
       "title": "Set up the self-hosted Agent Proxy"
     },
     "self-hosted-agent-proxy-troubleshooting.md": {
-      "hash": "686dd14cb5c6f0ddfa786c04527e09a5322ed33c2953ad43bed20ce07d6175ea",
-      "last_updated": "2026-12-18T21:22:18+00:00",
+      "hash": "17f57750ace46713b9ba7a752a11ad8f0518bcce972d5945119ba55e98179c03",
+      "last_updated": "2026-12-19T06:26:54+00:00",
       "original_url": "https://code.claude.com/docs/en/self-hosted-agent-proxy-troubleshooting",
       "path": "/docs/en/self-hosted-agent-proxy-troubleshooting",
       "section": "docs",
@@ -2046,8 +2046,8 @@
       "title": "Update and troubleshoot the self-hosted Agent Proxy"
     },
     "self-hosted-agent-proxy.md": {
-      "hash": "c6c202d5b48afc6683ab39be66d62bd9e8053b504efbf100952db1a0f679c444",
-      "last_updated": "2026-12-18T21:22:17+00:00",
+      "hash": "ce6e96dd66ea98bb0d4f73ffcce95e85ebb8df678b92403fa6485b70106e3fc1",
+      "last_updated": "2026-12-19T06:26:53+00:00",
       "original_url": "https://code.claude.com/docs/en/self-hosted-agent-proxy",
       "path": "/docs/en/self-hosted-agent-proxy",
       "section": "docs",
@@ -2066,8 +2066,8 @@
       "title": "Customize sessions in self-hosted environments"
     },
     "self-hosted-environments-deploy.md": {
-      "hash": "57f22a7398c92fdf94c7714ee7b26a42bb4538977620c2d3d5f57387b82ecb4d",
-      "last_updated": "2026-12-19T00:36:52+00:00",
+      "hash": "92b4568b4c5819a660b0cde740784c08f779310cadbbacba92bff84e19417054",
+      "last_updated": "2026-12-19T06:26:55+00:00",
       "original_url": "https://code.claude.com/docs/en/self-hosted-environments-deploy",
       "path": "/docs/en/self-hosted-environments-deploy",
       "section": "docs",
@@ -2410,7 +2410,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-19T03:23:33+00:00",
+  "last_updated": "2026-12-19T06:27:03+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
