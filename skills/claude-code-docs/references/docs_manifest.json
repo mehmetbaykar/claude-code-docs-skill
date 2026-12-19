@@ -415,8 +415,8 @@
       "title": "Track team usage with analytics"
     },
     "approvals-classifiers.md": {
-      "hash": "990817cd8f092f816ed59bf4973ca605bb5a50bec5f5d898751335670bbc7761",
-      "last_updated": "2026-12-18T00:37:29+00:00",
+      "hash": "5bd2f61071d4ae665ec22d6c7d9c07bb3e0fff0d5153aa698a6050b9f3b1e3d8",
+      "last_updated": "2026-12-19T03:22:44+00:00",
       "original_url": "https://code.claude.com/docs/en/approvals-classifiers",
       "path": "/docs/en/approvals-classifiers",
       "section": "docs",
@@ -696,8 +696,8 @@
       "title": "Claude Code on Claude Platform on AWS"
     },
     "claude-projects.md": {
-      "hash": "9eea9d4bdc4b8ff2e4dea2359e42e91cb1c37ad9a5c990d86523141318d115b8",
-      "last_updated": "2026-12-17T03:21:45+00:00",
+      "hash": "06658652b81cece46ed6a291e25c347c816bc523cde15a923cd520a5c58707f5",
+      "last_updated": "2026-12-19T03:22:51+00:00",
       "original_url": "https://code.claude.com/docs/en/claude-projects",
       "path": "/docs/en/claude-projects",
       "section": "docs",
@@ -1356,8 +1356,8 @@
       "title": "Connect to MCP servers"
     },
     "mcp.md": {
-      "hash": "9de95e1c505bc0588df6bac00580a093976fb7c7b9c9abc4e745746db1ec3dc4",
-      "last_updated": "2026-12-18T15:21:55+00:00",
+      "hash": "195e6773a7375b062d8b7b40a6707a4b37937692299d7b53681f62e01110b1eb",
+      "last_updated": "2026-12-19T03:23:08+00:00",
       "original_url": "https://code.claude.com/docs/en/mcp",
       "path": "/docs/en/mcp",
       "section": "docs",
@@ -2410,7 +2410,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-19T00:37:01+00:00",
+  "last_updated": "2026-12-19T03:23:33+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
