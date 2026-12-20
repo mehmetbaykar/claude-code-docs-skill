@@ -535,8 +535,8 @@
       "title": "Best practices for Claude Code"
     },
     "champion-kit.md": {
-      "hash": "80f91af59fa133cfbc2897fb3ae77edcd73da4c9c00dbc512e8927b75c5d9ae6",
-      "last_updated": "2026-12-19T18:22:50+00:00",
+      "hash": "5fb28e31d547f1a874659c4545b87931ba3033e13da8a3f957ecdd7d72107333",
+      "last_updated": "2026-12-20T18:23:54+00:00",
       "original_url": "https://code.claude.com/docs/en/champion-kit",
       "path": "/docs/en/champion-kit",
       "raw_fallback": true,
@@ -586,8 +586,8 @@
       "title": "Checkpointing"
     },
     "chrome.md": {
-      "hash": "2389ef0f95b3fcf15102b095471eb9855b43d4946c654685a8fc57c8941d56a8",
-      "last_updated": "2026-12-17T06:29:21+00:00",
+      "hash": "7a8862add2b963dc2706c21e01791f641acec4b6a728a1c9dd6f3eb78c25f083",
+      "last_updated": "2026-12-20T18:23:56+00:00",
       "original_url": "https://code.claude.com/docs/en/chrome",
       "path": "/docs/en/chrome",
       "section": "docs",
@@ -666,8 +666,8 @@
       "title": "Use Claude Code in the cloud"
     },
     "claude-directory.md": {
-      "hash": "73f4bbb26b870c83d2bca7c48517e060a13fe87bcefd75b8f408208404aa9ee6",
-      "last_updated": "2026-12-17T15:22:51+00:00",
+      "hash": "439f6ff291b46e57f692a7df642486dfd680738a5d94ec8e7e5752cec0007dc0",
+      "last_updated": "2026-12-20T18:23:58+00:00",
       "original_url": "https://code.claude.com/docs/en/claude-directory",
       "path": "/docs/en/claude-directory",
       "section": "docs",
@@ -696,8 +696,8 @@
       "title": "Claude Code on Claude Platform on AWS"
     },
     "claude-projects.md": {
-      "hash": "06658652b81cece46ed6a291e25c347c816bc523cde15a923cd520a5c58707f5",
-      "last_updated": "2026-12-19T03:22:51+00:00",
+      "hash": "da8e739282c9e738c7cefc13a448c7c30e1329a0217872233a3d6f2f1a683f20",
+      "last_updated": "2026-12-20T18:23:59+00:00",
       "original_url": "https://code.claude.com/docs/en/claude-projects",
       "path": "/docs/en/claude-projects",
       "section": "docs",
@@ -866,8 +866,8 @@
       "title": "Let Claude use your computer from the CLI"
     },
     "context-window.md": {
-      "hash": "d7a141fd2f58a50dc988be061e17d9c66dabaf0b78e15cd7926eb2d7a2fd7b70",
-      "last_updated": "2026-12-17T15:22:57+00:00",
+      "hash": "69d4afe46ff643beb656e29d6024ee2d6a0323cf746a08c8a39852cce33399d4",
+      "last_updated": "2026-12-20T18:24:04+00:00",
       "original_url": "https://code.claude.com/docs/en/context-window",
       "path": "/docs/en/context-window",
       "section": "docs",
@@ -1046,8 +1046,8 @@
       "title": "Environment variables"
     },
     "errors.md": {
-      "hash": "9e30cb1961ce26c4b199b34d864d811b99a610d755264b307980d4b728b3d62f",
-      "last_updated": "2026-12-19T18:23:04+00:00",
+      "hash": "567f27780435d8b2e7beae75268089d8d3acd6b911d3bf1fdd32c29d37791651",
+      "last_updated": "2026-12-20T18:24:09+00:00",
       "original_url": "https://code.claude.com/docs/en/errors",
       "path": "/docs/en/errors",
       "section": "docs",
@@ -1156,8 +1156,8 @@
       "title": "Claude Code GitLab CI/CD"
     },
     "glossary.md": {
-      "hash": "5e4e7642835e649cc831ab80aea3f313df01cb91dd694918a141a44592d230a4",
-      "last_updated": "2026-12-19T18:23:06+00:00",
+      "hash": "53f54d48af45776fff92e3f34c295155f0d2aa488a9e215425c9e6b555fbe1a4",
+      "last_updated": "2026-12-20T18:24:12+00:00",
       "original_url": "https://code.claude.com/docs/en/glossary",
       "path": "/docs/en/glossary",
       "section": "docs",
@@ -1186,8 +1186,8 @@
       "title": "Claude Code on Google Cloud's Agent Platform"
     },
     "headless.md": {
-      "hash": "24e0390e2a1d716ba31b37afb5e24d592c3e15060f813f070e608c6949badc28",
-      "last_updated": "2026-12-17T15:23:08+00:00",
+      "hash": "576161dcac5bf2d43089bbec20c856d1d1712edc8428d3ebbf284f6b5a818674",
+      "last_updated": "2026-12-20T18:24:13+00:00",
       "original_url": "https://code.claude.com/docs/en/headless",
       "path": "/docs/en/headless",
       "section": "docs",
@@ -1266,8 +1266,8 @@
       "title": "Customize keyboard shortcuts"
     },
     "large-codebases.md": {
-      "hash": "a00533c9e9a1cf1c5ebb2ada49ddee3871599715c500b7dc84801d6b0388813c",
-      "last_updated": "2026-12-16T21:22:09+00:00",
+      "hash": "56bcfe1936dfdd995bf5600f0b005b1d88aa078bc7a16cececc4778c1f296850",
+      "last_updated": "2026-12-20T18:24:16+00:00",
       "original_url": "https://code.claude.com/docs/en/large-codebases",
       "path": "/docs/en/large-codebases",
       "section": "docs",
@@ -1356,8 +1356,8 @@
       "title": "Connect to MCP servers"
     },
     "mcp.md": {
-      "hash": "195e6773a7375b062d8b7b40a6707a4b37937692299d7b53681f62e01110b1eb",
-      "last_updated": "2026-12-19T03:23:08+00:00",
+      "hash": "54541cbc75c0820a6235010094121c3d1f04193a361cd985a3657447af6f0c65",
+      "last_updated": "2026-12-20T18:24:18+00:00",
       "original_url": "https://code.claude.com/docs/en/mcp",
       "path": "/docs/en/mcp",
       "section": "docs",
@@ -1366,8 +1366,8 @@
       "title": "Connect Claude Code to tools via MCP"
     },
     "memory.md": {
-      "hash": "123b9a4667ffbf7dcacb585b7ab25fa0a90ac45504803f998383aed1c32b7bcb",
-      "last_updated": "2026-12-17T06:29:40+00:00",
+      "hash": "e3ed3af95c94b80e4b02d0c18618c469ff7a48a77c9c1745f57860cddc8fe1d8",
+      "last_updated": "2026-12-20T18:24:18+00:00",
       "original_url": "https://code.claude.com/docs/en/memory",
       "path": "/docs/en/memory",
       "section": "docs",
@@ -1396,8 +1396,8 @@
       "title": "Claude Code on mobile"
     },
     "model-config.md": {
-      "hash": "5974d731c1690ceb706fc2d8e2ef3d6cfba5de3177f9e14419eb5d4f34ab1e02",
-      "last_updated": "2026-12-19T18:23:12+00:00",
+      "hash": "d9ed68f5f76642d27a752c47b3dd04df2bca5d27ce7370498a968c03773293f6",
+      "last_updated": "2026-12-20T18:24:19+00:00",
       "original_url": "https://code.claude.com/docs/en/model-config",
       "path": "/docs/en/model-config",
       "section": "docs",
@@ -1866,8 +1866,8 @@
       "title": "Quickstart"
     },
     "remote-control.md": {
-      "hash": "c8c4a477cb66a003466549382e19e7b17e1f4d78f939a448038589bbbc557bb3",
-      "last_updated": "2026-12-17T03:22:15+00:00",
+      "hash": "c71c09573d4c4e6f9bbf078867a52f7491f5cf12b79f7fe8e37c5e8f7c5bd52a",
+      "last_updated": "2026-12-20T18:24:32+00:00",
       "original_url": "https://code.claude.com/docs/en/remote-control",
       "path": "/docs/en/remote-control",
       "section": "docs",
@@ -2410,7 +2410,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-19T18:23:37+00:00",
+  "last_updated": "2026-12-20T18:24:46+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
