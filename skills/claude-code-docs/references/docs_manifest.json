@@ -525,8 +525,8 @@
       "title": "Configure auto mode"
     },
     "best-practices.md": {
-      "hash": "2df013e5b065f0c007d7f2ffb68e5a2e249dcf145f4146e52a5286d92f0c6aa9",
-      "last_updated": "2026-12-11T21:23:23+00:00",
+      "hash": "184ed633f2e02c67587d5931f57de68397c30cc1293fb0c928ccfda91a574d45",
+      "last_updated": "2026-12-20T21:22:28+00:00",
       "original_url": "https://code.claude.com/docs/en/best-practices",
       "path": "/docs/en/best-practices",
       "section": "docs",
@@ -1186,8 +1186,8 @@
       "title": "Claude Code on Google Cloud's Agent Platform"
     },
     "headless.md": {
-      "hash": "576161dcac5bf2d43089bbec20c856d1d1712edc8428d3ebbf284f6b5a818674",
-      "last_updated": "2026-12-20T18:24:13+00:00",
+      "hash": "379423aede0b907c71440308d10d31631f7805255f657c01e34c01d924b34849",
+      "last_updated": "2026-12-20T21:22:50+00:00",
       "original_url": "https://code.claude.com/docs/en/headless",
       "path": "/docs/en/headless",
       "section": "docs",
@@ -1216,8 +1216,8 @@
       "title": "Automate actions with hooks"
     },
     "hooks.md": {
-      "hash": "97c48488a1851fc77edde25891a800813a4a81086c31a3e36f8eb50dfcfa1e9c",
-      "last_updated": "2026-12-17T15:23:08+00:00",
+      "hash": "2f3afbc64817a13cc63b1c3a065631026e5ef9909f0643fcd4bf31b04b685711",
+      "last_updated": "2026-12-20T21:22:51+00:00",
       "original_url": "https://code.claude.com/docs/en/hooks",
       "path": "/docs/en/hooks",
       "section": "docs",
@@ -1476,8 +1476,8 @@
       "title": "Platforms and integrations"
     },
     "plugin-evals.md": {
-      "hash": "1aad5462a7394e51e126da6cba9cc98eae8a858f21466927e3c308ce91e276fd",
-      "last_updated": "2026-12-16T21:22:14+00:00",
+      "hash": "bf4614836a4dedcbb34e932d01605cdcd1b7824ffbc54fdc34fb7616ba8b43d6",
+      "last_updated": "2026-12-20T21:23:00+00:00",
       "original_url": "https://code.claude.com/docs/en/plugin-evals",
       "path": "/docs/en/plugin-evals",
       "section": "docs",
@@ -1586,8 +1586,8 @@
       "title": "Install and manage plugins"
     },
     "plugins__loading.md": {
-      "hash": "0e8fa3c1e09c572af982502c3f7e0dbf6703bb5bc2c548a7b329e6c6a7894475",
-      "last_updated": "2026-12-18T21:22:07+00:00",
+      "hash": "67f5b8171ada803764b295c84f6b4302e6b4f020a01414a8fb642f8340a62e21",
+      "last_updated": "2026-12-20T21:23:04+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/loading",
       "path": "/docs/en/plugins/loading",
       "section": "docs",
@@ -1776,8 +1776,8 @@
       "title": "Plugin security and trust"
     },
     "plugins__troubleshooting.md": {
-      "hash": "9774710df57a0102f78bdd2d12e2ca1dd38671d3e1735c5a362b2665c5c60dca",
-      "last_updated": "2026-12-16T21:22:22+00:00",
+      "hash": "e5f80a735e6a5f7e5a60eea2333603b3cfa52aba4e2eeb73243a883b29a6fd87",
+      "last_updated": "2026-12-20T21:23:10+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/troubleshooting",
       "path": "/docs/en/plugins/troubleshooting",
       "section": "docs",
@@ -2056,8 +2056,8 @@
       "title": "Self-hosted Agent Proxy"
     },
     "self-hosted-environments-configuration.md": {
-      "hash": "d6dfdc49d87d072002200bd8ae649f286466ceeb6b5bd10055b3d4fa2c44efec",
-      "last_updated": "2026-12-18T21:22:19+00:00",
+      "hash": "2ff91c6a66b3e4ea54cc68018f9e720b3bb8e1a65ae8c3a080189600d65a4ebe",
+      "last_updated": "2026-12-20T21:23:18+00:00",
       "original_url": "https://code.claude.com/docs/en/self-hosted-environments-configuration",
       "path": "/docs/en/self-hosted-environments-configuration",
       "section": "docs",
@@ -2096,8 +2096,8 @@
       "title": "Self-hosted environments quickstart"
     },
     "self-hosted-environments-reference.md": {
-      "hash": "d5dcdbd87504464f1c5aa4bb55698e7b5f5fe3737f3a3fd087e67b753f9568bf",
-      "last_updated": "2026-12-18T21:22:20+00:00",
+      "hash": "e7fef5d5baffc4a2ed2b43fa20f3954b81bef10fed16fd46da0d507c70f14b5b",
+      "last_updated": "2026-12-20T21:23:20+00:00",
       "original_url": "https://code.claude.com/docs/en/self-hosted-environments-reference",
       "path": "/docs/en/self-hosted-environments-reference",
       "section": "docs",
@@ -2276,8 +2276,8 @@
       "title": "Tools reference"
     },
     "troubleshoot-install.md": {
-      "hash": "02ca56afb1a740182c3a6778329c6c24a91ae81dd1bae8d55875b8999100beae",
-      "last_updated": "2026-12-15T21:26:43+00:00",
+      "hash": "04ab3c9f82a4989bb7d0f555f07872ce17b22cb540e1c6ad00a187f6e7f85d2c",
+      "last_updated": "2026-12-20T21:23:25+00:00",
       "original_url": "https://code.claude.com/docs/en/troubleshoot-install",
       "path": "/docs/en/troubleshoot-install",
       "section": "docs",
@@ -2410,7 +2410,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-20T18:24:46+00:00",
+  "last_updated": "2026-12-20T21:23:29+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
