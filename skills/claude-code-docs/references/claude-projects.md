@@ -172,7 +172,13 @@ If you don't see the **Move to project** option in a cloud session's sidebar men
 The new thread starts from a copy, and the original is archived:
 
 * **A chat**: the thread includes the chat's messages and files. You find the original under **Archived** in your chats list, where you can delete it but can't unarchive it.
-* **A cloud session**: the thread includes the session's messages but not its attachments. You find the original with your [archived sessions](https://code.claude.com/docs/en/claude-code-on-the-web.md#find-an-archived-session), where you can delete or unarchive it.
+* **A cloud session**: the thread includes the session's messages and the files you attached, but not files Claude made. You find the original with your [archived sessions](https://code.claude.com/docs/en/claude-code-on-the-web.md#find-an-archived-session), where you can delete or unarchive it.
+
+> [!WARNING]
+>
+> The archived original is deleted automatically, 14 days after the move at the earliest, and the thread stays in the project. Some originals aren't deleted automatically, including anything you moved before you first saw a 14-day notice in the move dialog.
+>
+> You can't stop the 14-day deletion for a chat. To keep a cloud session, unarchive the original within 14 days of the move.
 
 If you delete the project, or choose **Delete thread** in the thread's menu, the archived chat or cloud session is usually deleted too. If it's still in your archive, delete it there. If you delete only the original, the thread and its files stay in the project.
 
