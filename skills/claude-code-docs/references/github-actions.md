@@ -423,7 +423,7 @@ claude_args: "--max-turns 5 --model claude-sonnet-5 --mcp-config /path/to/config
 Common arguments:
 
 * `--max-turns`: limit the number of conversation turns
-* `--model`: model to use, for example `claude-sonnet-5`. Without this argument, the Claude Code GitHub Action uses the Claude Code [default model](https://code.claude.com/docs/en/model-config.md)
+* `--model`: model to use, for example `claude-sonnet-5`. Without this argument, Claude Code uses the [default model](https://code.claude.com/docs/en/model-config.md#default-model-setting) for your account type and for the version that the action installs. That version can be older than the latest release
 * `--mcp-config`: path to [MCP configuration](https://code.claude.com/docs/en/mcp.md)
 * `--allowedTools`: comma-separated list of tools to pre-approve. The `--allowed-tools` alias also works
 * `--debug`: enable debug output
