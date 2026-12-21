@@ -410,7 +410,7 @@ On a machine with client-side managed settings, the opt-in depends on the sessio
 * **Cowork sessions, and Code tab sessions under a [`cli` policy](https://code.claude.com/docs/en/claude-apps-gateway-config#choose-cli-or-code)**: set the opt-in. For a Code tab session over SSH, set it on the remote host.
 * **Sessions that developers sign in to through `/login`**: each one fetches its policy from the gateway without the opt-in.
 
-Fleets whose [`policyHelper`](https://code.claude.com/docs/en/settings-reference#policyhelper) supplies managed settings can't use it: Claude Code never merges parent settings on those fleets, because it reads managed settings from the helper's output alone.
+Fleets whose [`policyHelper`](https://code.claude.com/docs/en/settings-reference#policyhelper) supplies managed settings can't use the opt-in: Claude Code doesn't merge parent settings on those fleets.
 
 #### Set the opt-in
 

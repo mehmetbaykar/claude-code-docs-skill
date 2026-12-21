@@ -424,13 +424,13 @@ In a [project](https://code.claude.com/docs/en/claude-projects.md), a run can co
 
 During a run in [auto mode](#permission-prompts-during-a-run), Claude publishes an [artifact](https://code.claude.com/docs/en/artifacts.md) without asking you once the classifier allows the publish. You're still asked first when, for example, the publish matches an [ask rule](https://code.claude.com/docs/en/permissions.md#manage-permissions). A new artifact is visible only to you until you [share it](https://code.claude.com/docs/en/artifacts.md#share-an-artifact). The [Accept edits rules](#artifacts-in-accept-edits-mode) that follow don't apply in auto mode.
 
-When a scheduled task's job is to keep a page current, give it an artifact you already published.
+To keep a page current with a scheduled task, give the task an artifact you already published. If a run doesn't update the artifact, open the run from the task's [detail page](#view-and-interact-with-runs) to answer a permission prompt or see what Claude couldn't change.
 
 #### Artifacts in Accept edits mode
 
-When a scheduled task's schedule or **Run now** starts a run, Claude can publish a new [artifact](https://code.claude.com/docs/en/artifacts.md) without asking. The new artifact is visible only to you until you [share it](https://code.claude.com/docs/en/artifacts.md#share-an-artifact). If the publish declares runtime capabilities for the page, such as [connector calls](https://code.claude.com/docs/en/artifacts.md#pull-live-data-with-mcp-connectors) or [file downloads](https://code.claude.com/docs/en/artifacts.md#offer-a-file-download), Claude asks first.
+When a scheduled task's schedule or **Run now** starts a run, Claude can publish a new [artifact](https://code.claude.com/docs/en/artifacts.md) without asking. The new artifact is visible only to you until you [share it](https://code.claude.com/docs/en/artifacts.md#share-an-artifact). If the publish declares runtime capabilities for the page, such as [connector calls](https://code.claude.com/docs/en/artifacts.md#pull-live-data-with-mcp-connectors) or [file downloads](https://code.claude.com/docs/en/artifacts.md#offer-a-file-download), Claude either asks first or can't add those capabilities.
 
-In those runs, Claude republishes an existing artifact without asking only when all of these hold:
+In those runs, Claude can republish an existing artifact without asking when all of these are true:
 
 * You can edit the artifact and it belongs to your own organization
 * If the publish carries more than the page, such as supporting files, you own the artifact
@@ -440,7 +440,7 @@ In those runs, Claude republishes an existing artifact without asking only when 
 * The publish doesn't declare runtime capabilities for the page
 * The existing page holds no grant that reaches beyond the page, such as [connector calls](https://code.claude.com/docs/en/artifacts.md#pull-live-data-with-mcp-connectors)
 
-In every other case, including a run that an API or GitHub trigger starts, Claude asks first.
+In other cases, including a run that an API or GitHub trigger starts, Claude either asks first or can't make the change.
 
 ### Environments and network access
 
