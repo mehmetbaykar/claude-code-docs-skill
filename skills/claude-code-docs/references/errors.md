@@ -679,6 +679,7 @@ The following table lists error messages and the section or step for each.
 | `Claude Code on <host> stopped when its sign-in ended` / `Claude Code on <host> stopped when its sign-in expired`, in an SSH session in the Desktop app | [Task stopped while you were away](https://code.claude.com/docs/en/desktop-ssh-troubleshooting.md#limits-while-desktop-is-disconnected) |
 | `<host> doesn’t have this conversation` / `<host> doesn’t have this conversation right now`, in an SSH session in the Desktop app | [Error cards in a session](https://code.claude.com/docs/en/desktop-ssh-troubleshooting.md#ssh-session-stops-or-fails-to-start) |
 | `Claude no longer has the earlier messages`, in an SSH session in the Desktop app | Select **Start fresh**, or send your next message, which starts fresh. |
+| `Couldn’t remove <folder>, so Claude still has access to it`, in the Desktop app | If the message doesn't give a step, see [Add or remove folders in a session](https://code.claude.com/docs/en/desktop.md#add-folders-to-a-session). |
 | `Couldn’t create a worktree on <host>`, in an SSH session in the Desktop app | Check the card's details for the cause, then select **Try again** or send a message. |
 | `Couldn’t start Claude Code on the remote host` / `Claude Code is missing on the remote host`, in an SSH session in the Desktop app | Select **Try again**, or send your message again, to reinstall Claude Code on the remote machine. |
 | `Could not locate the Claude CLI on PATH` | [Wrapper and IDE errors](#could-not-locate-the-claude-cli-on-path) |
@@ -2139,9 +2140,7 @@ Issuer mismatch in authorization response (RFC 9207): expected "https://auth.exa
 
 * Try the sign-in again from `/mcp`
 * If the error repeats, report it to the server operator. The fix is server-side: the authorization server must return the same issuer in the `iss` parameter that it advertises in its metadata
-* To connect while the server is being fixed, start Claude Code with [`MCP_SDK_GENERATION=v1`](https://code.claude.com/docs/en/env-vars), whose [runtime](https://code.claude.com/docs/en/mcp.md#mcp-client-runtimes) doesn't run this check. This removes a protection against mix-up attacks, so prefer the server-side fix
-
-Before v2.1.232, Claude Code used the v2 runtime only in a gradual rollout or when you set `MCP_SDK_GENERATION=v2`.
+* To connect while the server is being fixed, start Claude Code with [`MCP_SDK_GENERATION=v1`](https://code.claude.com/docs/en/env-vars), which [turns this check off](https://code.claude.com/docs/en/mcp.md#compatibility-mode), and sign in again. You then lose a protection against mix-up attacks for every server, and token requests can go over plain HTTP, so prefer the server-side fix
 
 ### Stopped an OAuth request
 
@@ -2158,9 +2157,16 @@ Stopped an OAuth request: https://auth.example.com redirected it more than 5 tim
 
 ### Refusing to send credentials to non-https token endpoint
 
-On the [v2 runtime](https://code.claude.com/docs/en/mcp.md#mcp-client-runtimes), Claude Code sends an [MCP OAuth](https://code.claude.com/docs/en/mcp.md#authenticate-with-remote-mcp-servers) token request only to a token endpoint served over HTTPS or at `localhost`, `*.localhost`, `127.0.0.1`, or `::1`. This message means the server's token endpoint uses `http://` at another address, so Claude Code stopped before sending the request. That happens after the browser sign-in, so the browser step succeeds first, and again whenever Claude Code refreshes the server's token.
+On the [v2 runtime](https://code.claude.com/docs/en/mcp.md#mcp-client-runtimes), Claude Code by default sends an [MCP OAuth](https://code.claude.com/docs/en/mcp.md#authenticate-with-remote-mcp-servers) token request only to a token endpoint served over HTTPS or at these addresses:
 
-In its full form, the message comes from the MCP SDK and quotes the token endpoint it refused. In the debug log, it follows `Error during auth completion:` for a sign-in or `Token refresh failed:` for a refresh. In your shell, `claude mcp login <name>` prints it after `Couldn't complete authentication for "<name>":`, and in a session, `/mcp` shows it under the server's menu:
+* `localhost`
+* `*.localhost`
+* `127.0.0.1`
+* `::1`
+
+This message means the server's token endpoint uses `http://` at another address, so Claude Code stopped before sending the request. That happens after the browser sign-in, so the browser step succeeds first, and again whenever Claude Code refreshes the server's token.
+
+At sign-in, `claude mcp login <name>` prints the message after `Couldn't complete authentication for "<name>":`, and `/mcp` shows it under the server's menu:
 
 ```text
 Refusing to send credentials to non-https token endpoint 'http://192.168.1.50:8123/oauth/token'. OAuth token requests MUST use TLS (localhost / *.localhost / 127.0.0.1 / ::1 are exempt).
@@ -2173,7 +2179,7 @@ Other errors from the MCP SDK take the same shape for such a server. The redacte
 **What to do:**
 
 * Serve that token endpoint over HTTPS, for example by putting the server behind a reverse proxy or tunnel that terminates TLS and configuring the server to advertise the `https://` address
-* To connect without changing the server, start Claude Code with [`MCP_SDK_GENERATION=v1`](https://code.claude.com/docs/en/env-vars), whose [runtime](https://code.claude.com/docs/en/mcp.md#mcp-client-runtimes) doesn't apply this rule and sends the token request over plain HTTP. That choice lasts until you exit and applies to every server. The v1 runtime also skips the [issuer check](#issuer-mismatch-in-authorization-response), so prefer serving the endpoint over HTTPS
+* To connect without changing the server, start Claude Code with [`MCP_SDK_GENERATION=v1`](https://code.claude.com/docs/en/env-vars), so that the token request [can go over plain HTTP](https://code.claude.com/docs/en/mcp.md#compatibility-mode), and sign in again. Credentials can then cross the network unencrypted, and a sign-in to any of your servers can continue past the [issuer check](#issuer-mismatch-in-authorization-response), so prefer serving the endpoint over HTTPS
 
 Before v2.1.348, Claude Code also refused an `http://` token endpoint at `*.localhost`.
 

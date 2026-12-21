@@ -4404,7 +4404,7 @@ This `Stop` hook verifies that all unit tests pass before allowing Claude to fin
         "hooks": [
           {
             "type": "agent",
-            "prompt": "Verify that all unit tests pass. Run the test suite and check the results. $ARGUMENTS",
+            "prompt": "Verify that all unit tests pass. Run `npm test` and check the results. $ARGUMENTS",
             "timeout": 120
           }
         ]

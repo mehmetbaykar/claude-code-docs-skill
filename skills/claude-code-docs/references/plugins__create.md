@@ -22,8 +22,6 @@ documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-age
 
 A plugin is a directory of skills, agents, hooks, and MCP servers, plus a `plugin.json` file, called the manifest, that names the plugin. Claude Code loads the directory as one unit, so you can share it with others, install it in several projects, or publish it to a marketplace.
 
-This page is for people writing their own plugins.
-
 > [!NOTE]
 >
 > These cases are covered on other pages:

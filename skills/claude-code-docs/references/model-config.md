@@ -385,14 +385,18 @@ Every surface enforces the allowlist it receives. Which delivery mechanism reach
 
 #### When the allowlist limits Cowork
 
-On Team plans, claude.ai applies a non-empty `availableModels` list from your [server-managed settings](https://code.claude.com/docs/en/server-managed-settings.md) to Cowork. On an Enterprise plan, you can't use the list to limit members' Cowork sessions or their conversations in the [new unified Claude experience](https://support.claude.com/en/articles/17444462-set-up-and-manage-the-new-unified-claude-experience-for-your-enterprise-organization). claude.ai stopped applying it to them on November 30, 2026. Claude Code outside Cowork still follows the list.
+Your plan decides whether the `availableModels` list in your [server-managed settings](https://code.claude.com/docs/en/server-managed-settings.md) limits Cowork:
 
-To keep a model out of Cowork and those conversations on an Enterprise plan, disable it in [**Organization settings > Models**](https://claude.ai/admin-settings/models), which sets [organization model restrictions](#organization-model-restrictions). You might also see a setting there for the **Auto** option in unified Chat and Cowork. If you turn it on, members who get it can still use disabled [models it covers](https://support.claude.com/en/articles/18415222) in Chat and Cowork.
+* **Team plans**: claude.ai applies a non-empty list to Cowork.
+* **Enterprise plans**: on November 30, 2026, claude.ai stopped applying the list to Cowork sessions and to conversations in the [new unified Claude experience](https://support.claude.com/en/articles/17444462-set-up-and-manage-the-new-unified-claude-experience-for-your-enterprise-organization). Claude Code outside Cowork still follows the list.
+
+To keep a model out of Cowork and unified conversations on an Enterprise plan, disable it in [**Organization settings > Models**](https://claude.ai/admin-settings/models). This sets an [organization model restriction](#organization-model-restrictions).
 
 The Models page has these limits:
 
 * It has no switch for Haiku models or for a model that isn't generally available.
 * You can't disable a model there for one product alone.
+* If you see a setting for the [**Auto** option](https://support.claude.com/en/articles/18415222) and turn it on, members who get Auto can still use disabled models that it covers in Chat and Cowork.
 
 On a Team plan, members meet the `availableModels` list in Cowork's picker and in sessions that run remotely:
 
@@ -505,7 +509,7 @@ A [model family alias](#restrict-model-selection) such as `opus` resolves to its
 
 Restrictions apply org-wide or per role:
 
-* If you disable a model at the organization level, every member loses it, except in Chat and Cowork where the [setting for **Auto**](#when-the-allowlist-limits-cowork) covers it.
+* If you disable a model at the organization level, members lose access to it. In Chat and Cowork, the [setting for **Auto**](#when-the-allowlist-limits-cowork) can override that.
 * Role-level access grants different models to different custom roles, and a member who holds several roles can use any model that one of their roles grants.
 * Haiku models are always available and can't be disabled, so every member keeps at least one usable model.
 * An access change takes effect on new requests within about a minute; the `/model` picker reflects it the next time a session starts.
