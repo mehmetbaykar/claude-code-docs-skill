@@ -535,8 +535,8 @@
       "title": "Best practices for Claude Code"
     },
     "champion-kit.md": {
-      "hash": "ab595f1c742e13955a657d79a496116a9b255bf79cc0dd8ac8dfb334ac24e1f8",
-      "last_updated": "2026-12-21T21:21:33+00:00",
+      "hash": "61de5f1e24b6d2d9510c96c18e11e71bbf048a28dea8c47a303ec0ebf9902a46",
+      "last_updated": "2026-12-22T18:23:47+00:00",
       "original_url": "https://code.claude.com/docs/en/champion-kit",
       "path": "/docs/en/champion-kit",
       "raw_fallback": true,
@@ -766,8 +766,8 @@
       "title": "Run tool calls from code with Code Mode"
     },
     "code-review-costs.md": {
-      "hash": "315bc27d5d054ffa912e3dbc92789d43c7d5812ca3d8dce610559bb041c50e63",
-      "last_updated": "2026-12-21T18:24:02+00:00",
+      "hash": "0c56664a81085f73070cb611a0541cd7d9ea04363fbfde7f3e7eb11402c51b9d",
+      "last_updated": "2026-12-22T18:23:54+00:00",
       "original_url": "https://code.claude.com/docs/en/code-review-costs",
       "path": "/docs/en/code-review-costs",
       "section": "docs",
@@ -796,8 +796,8 @@
       "title": "Review locally with /code-review"
     },
     "code-review-pull-requests.md": {
-      "hash": "cfc83c4510eb759d9d6fd281c95ccb3db6fe2508185a36cf96435a1da977be0f",
-      "last_updated": "2026-12-18T18:24:00+00:00",
+      "hash": "76c544eb0286e0c95ee38119290cdbb528029576b9d2c927e29b9566153a3219",
+      "last_updated": "2026-12-22T18:23:55+00:00",
       "original_url": "https://code.claude.com/docs/en/code-review-pull-requests",
       "path": "/docs/en/code-review-pull-requests",
       "section": "docs",
@@ -816,8 +816,8 @@
       "title": "Set up Code Review"
     },
     "code-review-troubleshooting.md": {
-      "hash": "3b7380ea3a39533be521a148b0a202c933934fedc28080a9a4fd7d22b9be1683",
-      "last_updated": "2026-12-18T18:24:00+00:00",
+      "hash": "1355f59e330b213e579e1a8d7298c444ef5920b01bd5db6e825c28f2c1ed6801",
+      "last_updated": "2026-12-22T18:23:55+00:00",
       "original_url": "https://code.claude.com/docs/en/code-review-troubleshooting",
       "path": "/docs/en/code-review-troubleshooting",
       "section": "docs",
@@ -1446,8 +1446,8 @@
       "title": "Overview"
     },
     "permission-modes.md": {
-      "hash": "5c71b61831edc9c0d9f4f3ed7edd0231d1c9cb8f5e80314511fd18c82a5fd973",
-      "last_updated": "2026-12-21T21:21:59+00:00",
+      "hash": "6acc6b4dcf6914d256b07e8c6aefb7a0d699d02e78575d7adb71ca57db8c868f",
+      "last_updated": "2026-12-22T18:24:11+00:00",
       "original_url": "https://code.claude.com/docs/en/permission-modes",
       "path": "/docs/en/permission-modes",
       "section": "docs",
@@ -1786,8 +1786,8 @@
       "title": "Troubleshoot plugins"
     },
     "pr-steward-pull-requests.md": {
-      "hash": "2c796ce1c7cb4cbad2444224c6e3d89fa48b734b0b238e09075a3db78a8eef7f",
-      "last_updated": "2026-12-18T18:24:26+00:00",
+      "hash": "62e847c12d25915270df431ace8ad12c7bdd9d7ca1e18532cc2166c2935840ef",
+      "last_updated": "2026-12-22T18:24:21+00:00",
       "original_url": "https://code.claude.com/docs/en/pr-steward-pull-requests",
       "path": "/docs/en/pr-steward-pull-requests",
       "section": "docs",
@@ -1806,8 +1806,8 @@
       "title": "What PR Steward can access"
     },
     "pr-steward-setup.md": {
-      "hash": "846596a8011b8405854019005fabfa382e0305f4320c36b707fb72689e29a8af",
-      "last_updated": "2026-12-19T18:23:23+00:00",
+      "hash": "531c917d407e97d343823d984ad96d48592d60edc7dc7f6df23d41a9a9597311",
+      "last_updated": "2026-12-22T18:24:21+00:00",
       "original_url": "https://code.claude.com/docs/en/pr-steward-setup",
       "path": "/docs/en/pr-steward-setup",
       "section": "docs",
@@ -2410,7 +2410,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-22T06:31:15+00:00",
+  "last_updated": "2026-12-22T18:24:36+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
