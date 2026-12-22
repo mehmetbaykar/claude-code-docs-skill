@@ -546,8 +546,8 @@
       "title": "Champion Kit"
     },
     "changelog.md": {
-      "hash": "7954dc7d388cb0ec90db385d3acbc6914f51b10c5c2089073fa2851703bfaf64",
-      "last_updated": "2026-12-22T00:37:57+00:00",
+      "hash": "5091e7b7a48e3a1a0606c747fdec054c905b900c92acbe516a878b3d6b54b324",
+      "last_updated": "2026-12-22T06:30:27+00:00",
       "original_url": "https://code.claude.com/docs/en/changelog",
       "path": "/docs/en/changelog",
       "section": "docs",
@@ -2410,7 +2410,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-22T00:38:44+00:00",
+  "last_updated": "2026-12-22T06:31:15+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
