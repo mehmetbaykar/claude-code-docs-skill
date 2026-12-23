@@ -1676,8 +1676,8 @@
       "title": "Interface gallery for mods"
     },
     "plugins__mods__interface.md": {
-      "hash": "9e756e17ef92de65c0c62a7872c035f8dd7732008c5ce54383011918f39c7204",
-      "last_updated": "2026-12-18T21:22:09+00:00",
+      "hash": "278dfef405cbad5979faca491dcaab7cc6a64730fa4507998aff9cc946c77b98",
+      "last_updated": "2026-12-23T15:22:28+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/mods/interface",
       "path": "/docs/en/plugins/mods/interface",
       "section": "docs",
@@ -2410,7 +2410,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-23T06:31:33+00:00",
+  "last_updated": "2026-12-23T15:22:46+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
