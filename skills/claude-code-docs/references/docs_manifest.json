@@ -535,8 +535,8 @@
       "title": "Best practices for Claude Code"
     },
     "champion-kit.md": {
-      "hash": "60239ccb3a6edd8452e162bb79f87872267d2f7dcb36604e7d4d4c2d99e21985",
-      "last_updated": "2026-12-23T18:24:47+00:00",
+      "hash": "8aad0067f6817e9a9b131c78f3525d891d263896e29458d20f2f53d34647f8e3",
+      "last_updated": "2026-12-24T18:24:01+00:00",
       "original_url": "https://code.claude.com/docs/en/champion-kit",
       "path": "/docs/en/champion-kit",
       "raw_fallback": true,
@@ -1866,8 +1866,8 @@
       "title": "Quickstart"
     },
     "remote-control.md": {
-      "hash": "5f83a535ba1096a6c7eae4d6fee2a6eb678099f793917262037a0206c3face1c",
-      "last_updated": "2026-12-23T18:25:22+00:00",
+      "hash": "15634bfe9bd89c483d12f6fdf660ec9b37098a5c851f8eaf89ca558b9275ee72",
+      "last_updated": "2026-12-24T18:24:36+00:00",
       "original_url": "https://code.claude.com/docs/en/remote-control",
       "path": "/docs/en/remote-control",
       "section": "docs",
@@ -2410,7 +2410,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-24T06:31:28+00:00",
+  "last_updated": "2026-12-24T18:24:49+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
