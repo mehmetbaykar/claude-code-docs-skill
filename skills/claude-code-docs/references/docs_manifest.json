@@ -546,8 +546,8 @@
       "title": "Champion Kit"
     },
     "changelog.md": {
-      "hash": "351a6c9b87bb5bb1ff5e974d3734b8fbac0631abccd9fad064600c3113c045c7",
-      "last_updated": "2026-12-23T06:30:41+00:00",
+      "hash": "3676ec0e552b14422b85698b7fc2b421bd4395a1e4770a03980964c3f65bfa32",
+      "last_updated": "2026-12-24T06:30:42+00:00",
       "original_url": "https://code.claude.com/docs/en/changelog",
       "path": "/docs/en/changelog",
       "section": "docs",
@@ -936,8 +936,8 @@
       "title": "Launch sessions from links"
     },
     "desktop-ios-simulator.md": {
-      "hash": "20b5683363969ad73c6234fdb0cc9e7711cd399154d0f456fc1e2b5a2fef754b",
-      "last_updated": "2026-12-22T00:38:08+00:00",
+      "hash": "01863f79bea95f1fa6e7b5cd2bf48388ec7ce40376e9893127abb436a4c6f14e",
+      "last_updated": "2026-12-24T06:30:52+00:00",
       "original_url": "https://code.claude.com/docs/en/desktop-ios-simulator",
       "path": "/docs/en/desktop-ios-simulator",
       "section": "docs",
@@ -2410,7 +2410,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-23T18:25:37+00:00",
+  "last_updated": "2026-12-24T06:31:28+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
