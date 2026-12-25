@@ -535,8 +535,8 @@
       "title": "Best practices for Claude Code"
     },
     "champion-kit.md": {
-      "hash": "8aad0067f6817e9a9b131c78f3525d891d263896e29458d20f2f53d34647f8e3",
-      "last_updated": "2026-12-24T18:24:01+00:00",
+      "hash": "01ba433533981068de5b6a09cc65f03219e3c1cd65a8d6180e6402c5d05d8b98",
+      "last_updated": "2026-12-25T18:23:39+00:00",
       "original_url": "https://code.claude.com/docs/en/champion-kit",
       "path": "/docs/en/champion-kit",
       "raw_fallback": true,
@@ -696,8 +696,8 @@
       "title": "Claude Code on Claude Platform on AWS"
     },
     "claude-projects.md": {
-      "hash": "7a13fa81ae8b8c26bef80bcae3bbe27643cd5511fc00a044113ff8eae6e1283f",
-      "last_updated": "2026-12-23T18:24:51+00:00",
+      "hash": "ba9f037c6c67c69bb8f8876fd1f364008cf30f04c031697f24f4ac8c0fa56ddf",
+      "last_updated": "2026-12-25T18:23:44+00:00",
       "original_url": "https://code.claude.com/docs/en/claude-projects",
       "path": "/docs/en/claude-projects",
       "section": "docs",
@@ -2410,7 +2410,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-24T18:24:49+00:00",
+  "last_updated": "2026-12-25T18:24:26+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
