@@ -1005,8 +1005,8 @@
       "title": "Claude Code Desktop in WSL"
     },
     "desktop.md": {
-      "hash": "88a1ee0763e0bd056093c3adb573cc6a95f77e2463e9d0de16780ab2b4e66e8f",
-      "last_updated": "2026-12-22T00:38:07+00:00",
+      "hash": "5294f6ff32918c3044f5b66b00de17250c8c9b81b245e1a2421a2a02f3f6975a",
+      "last_updated": "2026-12-26T03:23:16+00:00",
       "original_url": "https://code.claude.com/docs/en/desktop",
       "path": "/docs/en/desktop",
       "section": "docs",
@@ -1315,8 +1315,8 @@
       "title": "Other LLM gateways"
     },
     "managed-mcp.md": {
-      "hash": "7a63c41d8015f5af79f03eb76a507cface4ee2b2c0db231c1d3ce216af6795fc",
-      "last_updated": "2026-12-23T18:25:08+00:00",
+      "hash": "00120c31b17c2464d34ecdc38330de83df7f85515ca1fe62bc9302de4d645e59",
+      "last_updated": "2026-12-26T03:23:27+00:00",
       "original_url": "https://code.claude.com/docs/en/managed-mcp",
       "path": "/docs/en/managed-mcp",
       "section": "docs",
@@ -1325,8 +1325,8 @@
       "title": "Control MCP server access for your organization"
     },
     "managed-settings.md": {
-      "hash": "0d2dac9162debc393ca9fd28bbb6e7f5003648f7c5384be275de00e7c8cea337",
-      "last_updated": "2026-12-23T18:25:08+00:00",
+      "hash": "1a34be86b4c82be0e63b09e689edff9f4770a79eaf42817df4d68f590c4828b9",
+      "last_updated": "2026-12-26T03:23:27+00:00",
       "original_url": "https://code.claude.com/docs/en/managed-settings",
       "path": "/docs/en/managed-settings",
       "section": "docs",
@@ -1345,8 +1345,8 @@
       "title": "Connect to MCP servers"
     },
     "mcp.md": {
-      "hash": "39b48296086d28f63b7884f8b1f1949de2d63ae6fee94f9fa576e29def51ca1c",
-      "last_updated": "2026-12-22T00:38:18+00:00",
+      "hash": "9294b714efddc1b2b04b51f96014f7246cc4066da41a59c5198e066b20f9820d",
+      "last_updated": "2026-12-26T03:23:27+00:00",
       "original_url": "https://code.claude.com/docs/en/mcp",
       "path": "/docs/en/mcp",
       "section": "docs",
@@ -1445,8 +1445,8 @@
       "title": "Choose a permission mode"
     },
     "permissions.md": {
-      "hash": "279bae6c56a413930ddee3263ea0305d2ca4e782ee8d49151b446a3addffed2e",
-      "last_updated": "2026-12-23T00:39:28+00:00",
+      "hash": "587a95c795ec87634e0925821885748659e5a0cd0253f68cac452bf745f01dee",
+      "last_updated": "2026-12-26T03:23:30+00:00",
       "original_url": "https://code.claude.com/docs/en/permissions",
       "path": "/docs/en/permissions",
       "section": "docs",
@@ -1575,8 +1575,8 @@
       "title": "Install and manage plugins"
     },
     "plugins__loading.md": {
-      "hash": "78fea0282d1a478dd6d537d9385f36dc08f8c0b24340a992560b81cd1f69741c",
-      "last_updated": "2026-12-22T00:38:24+00:00",
+      "hash": "583ebfd67b5b1fade646b7ca5adb853d723a93f16af3cce183398ea42b6bde96",
+      "last_updated": "2026-12-26T03:23:34+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/loading",
       "path": "/docs/en/plugins/loading",
       "section": "docs",
@@ -2115,8 +2115,8 @@
       "title": "Self-hosted environments"
     },
     "server-managed-settings.md": {
-      "hash": "6f7e3fe82711f759dd30503011c064d808eec34af031603d0dadbd78a6a4fec7",
-      "last_updated": "2026-12-22T00:38:37+00:00",
+      "hash": "d9e6edb2d57b3c1acfaf5c07a240091a693841b65dc27e82d270a71939bef20d",
+      "last_updated": "2026-12-26T03:23:48+00:00",
       "original_url": "https://code.claude.com/docs/en/server-managed-settings",
       "path": "/docs/en/server-managed-settings",
       "section": "docs",
@@ -2365,8 +2365,8 @@
       "title": "Orchestrate subagents at scale with dynamic workflows"
     },
     "worktrees.md": {
-      "hash": "2b90dd4485632a7b13af2f8ecccfbdb05eea0f5783adcedaefd9cdcac70a1af9",
-      "last_updated": "2026-12-21T18:24:48+00:00",
+      "hash": "ec797b74fbe20621f75e9de779c12f42fc91b7cd4e6014989e91e45f30f56efb",
+      "last_updated": "2026-12-26T03:23:55+00:00",
       "original_url": "https://code.claude.com/docs/en/worktrees",
       "path": "/docs/en/worktrees",
       "section": "docs",
@@ -2401,7 +2401,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-26T00:54:30+00:00",
+  "last_updated": "2026-12-26T03:23:55+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
