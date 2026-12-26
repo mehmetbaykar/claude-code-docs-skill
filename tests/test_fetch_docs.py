@@ -33,6 +33,7 @@ def test_keeps_documentation_urls(url: str) -> None:
         "https://code.claude.com/docs/en/api/messages",
         "https://code.claude.com/docs/en/reference/anything",
         "https://code.claude.com/docs/en/legacy/old",
+        "https://code.claude.com/docs/en/champion-kit",
         "https://code.claude.com/pricing",
         "https://example.com/docs/en/hooks",
         "https://code.claude.com/docs/en/hooks?theme=dark",

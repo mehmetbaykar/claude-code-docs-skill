@@ -51,6 +51,8 @@ PRODUCT = Product(
         "/docs/en/api/",
         "/docs/en/reference/",
     ),
+    # Redirects to claude.dev, a page outside the documentation.
+    excluded_paths=("/docs/en/champion-kit",),
     clean=clean,
 )
 
