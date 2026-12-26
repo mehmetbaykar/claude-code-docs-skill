@@ -35,7 +35,7 @@ Every refresh sets the plugin version to the time of the mirror's last change (`
 
 ## What's mirrored
 
-The fetcher reads https://code.claude.com/docs/sitemap.xml and https://code.claude.com/docs/llms.txt and merges both lists, because neither is complete on its own. It mirrors every English page under `/docs/en/` and leaves out other locales, other sites, and these subtrees: `/docs/en/tool-use/`, `/docs/en/examples/`, `/docs/en/legacy/`, `/docs/en/api/`, and `/docs/en/reference/`.
+The fetcher reads https://code.claude.com/docs/sitemap.xml and https://code.claude.com/docs/llms.txt and merges both lists, because neither is complete on its own. It mirrors every English page under `/docs/en/` and leaves out other locales, other sites, and these subtrees: `/docs/en/tool-use/`, `/docs/en/examples/`, `/docs/en/legacy/`, `/docs/en/api/`, and `/docs/en/reference/`. It also leaves out `/docs/en/champion-kit`, which redirects to another site.
 
 [`references/INDEX.md`](skills/claude-code-docs/references/INDEX.md) lists every page. [`references/docs_manifest.json`](skills/claude-code-docs/references/docs_manifest.json) records each page's upstream URL, content hash, and `live` or `stale` status.
 
