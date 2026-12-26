@@ -58,7 +58,6 @@ Invoke this skill with a topic: `/claude-code-docs hooks` in Claude Code or Grok
 - `auto-mode-classifier-billing` - [Auto mode classifier request charges](https://code.claude.com/docs/en/auto-mode-classifier-billing)
 - `auto-mode-config` - [Configure auto mode](https://code.claude.com/docs/en/auto-mode-config)
 - `best-practices` - [Best practices for Claude Code](https://code.claude.com/docs/en/best-practices)
-- `champion-kit` - [Champion Kit](https://code.claude.com/docs/en/champion-kit)
 - `changelog` - [Claude Code changelog](https://code.claude.com/docs/en/changelog)
 - `channels-reference` - [Channels reference](https://code.claude.com/docs/en/channels-reference)
 - `channels` - [Push events into a running session with channels](https://code.claude.com/docs/en/channels)

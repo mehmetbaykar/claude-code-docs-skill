@@ -6,12 +6,12 @@
     "fetch_tool_version": "3.0",
     "pages_excluded": 0,
     "pages_failed": 0,
-    "pages_fetched_successfully": 238,
+    "pages_fetched_successfully": 237,
     "pages_skipped": 0,
     "pages_stale": 0,
-    "raw_fallback_pages": 1,
+    "raw_fallback_pages": 0,
     "stale_pages": [],
-    "total_pages_discovered": 238
+    "total_pages_discovered": 237
   },
   "files": {
     "accessibility.md": {
@@ -533,17 +533,6 @@
       "source_url": "https://code.claude.com/docs/en/best-practices.md",
       "status": "live",
       "title": "Best practices for Claude Code"
-    },
-    "champion-kit.md": {
-      "hash": "01ba433533981068de5b6a09cc65f03219e3c1cd65a8d6180e6402c5d05d8b98",
-      "last_updated": "2026-12-25T18:23:39+00:00",
-      "original_url": "https://code.claude.com/docs/en/champion-kit",
-      "path": "/docs/en/champion-kit",
-      "raw_fallback": true,
-      "section": "docs",
-      "source_url": "https://code.claude.com/docs/en/champion-kit.md",
-      "status": "live",
-      "title": "Champion Kit"
     },
     "changelog.md": {
       "hash": "3676ec0e552b14422b85698b7fc2b421bd4395a1e4770a03980964c3f65bfa32",
@@ -2398,7 +2387,9 @@
   },
   "filters": {
     "exclude_cross_domain": true,
-    "exclude_exact_paths": [],
+    "exclude_exact_paths": [
+      "/docs/en/champion-kit"
+    ],
     "exclude_prefixes": [
       "/docs/en/tool-use/",
       "/docs/en/examples/",
@@ -2410,7 +2401,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-25T18:24:26+00:00",
+  "last_updated": "2026-12-26T00:54:30+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
