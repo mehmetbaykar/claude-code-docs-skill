@@ -25,8 +25,8 @@
       "title": "Use Claude Code with a screen reader"
     },
     "admin-setup.md": {
-      "hash": "863a7c6c8cea5001cc8289f9a6607ae3ae658f60263dc3c979b7e8ce71521cea",
-      "last_updated": "2026-12-22T00:37:43+00:00",
+      "hash": "c042ee62ac2cda153eeb7284a9c8ede2d1f013a368a5bb38b6bf3210f24ca2f7",
+      "last_updated": "2026-12-27T18:22:28+00:00",
       "original_url": "https://code.claude.com/docs/en/admin-setup",
       "path": "/docs/en/admin-setup",
       "section": "docs",
@@ -685,8 +685,8 @@
       "title": "Claude Code on Claude Platform on AWS"
     },
     "claude-projects.md": {
-      "hash": "ba9f037c6c67c69bb8f8876fd1f364008cf30f04c031697f24f4ac8c0fa56ddf",
-      "last_updated": "2026-12-25T18:23:44+00:00",
+      "hash": "14e70d00630ee2fc295445e5aa61370693e159e294681e53c33126f7cbece290",
+      "last_updated": "2026-12-27T18:22:45+00:00",
       "original_url": "https://code.claude.com/docs/en/claude-projects",
       "path": "/docs/en/claude-projects",
       "section": "docs",
@@ -735,8 +735,8 @@
       "title": "CLI reference"
     },
     "cloud-environments.md": {
-      "hash": "7504928ddbe5d0ef533fe2d1db8021990b66ce77e8fa678cd65354db18a225ee",
-      "last_updated": "2026-12-22T00:38:03+00:00",
+      "hash": "740011474cf3ce961883456047f52998a963776ebbf934637891d2cc12f8d727",
+      "last_updated": "2026-12-27T18:22:46+00:00",
       "original_url": "https://code.claude.com/docs/en/cloud-environments",
       "path": "/docs/en/cloud-environments",
       "section": "docs",
@@ -1005,8 +1005,8 @@
       "title": "Claude Code Desktop in WSL"
     },
     "desktop.md": {
-      "hash": "5294f6ff32918c3044f5b66b00de17250c8c9b81b245e1a2421a2a02f3f6975a",
-      "last_updated": "2026-12-26T03:23:16+00:00",
+      "hash": "522fd22fb6daf90078eb881d75947cbcae108ddfcd761ce15bad4a3ed06c4eb4",
+      "last_updated": "2026-12-27T18:22:51+00:00",
       "original_url": "https://code.claude.com/docs/en/desktop",
       "path": "/docs/en/desktop",
       "section": "docs",
@@ -1195,8 +1195,8 @@
       "title": "Set up Claude Code for a HIPAA-ready organization"
     },
     "hooks-guide.md": {
-      "hash": "352a595ba518724a393b6851ab89bd87673788be610b3624c995366397be4ab3",
-      "last_updated": "2026-12-22T00:38:15+00:00",
+      "hash": "bb18479877acc582d874adc3fb42a16c124e5126c60f77b31f0891d090e92381",
+      "last_updated": "2026-12-27T18:22:58+00:00",
       "original_url": "https://code.claude.com/docs/en/hooks-guide",
       "path": "/docs/en/hooks-guide",
       "section": "docs",
@@ -1205,8 +1205,8 @@
       "title": "Automate actions with hooks"
     },
     "hooks.md": {
-      "hash": "92a135bba02a2903d6d6fe9b7784942d2c13d27829f2c8000308178b102006e0",
-      "last_updated": "2026-12-23T18:25:05+00:00",
+      "hash": "b663f465cbb59aa3b1ba3a5a402a62d84d74470f6113f18740f40c35e606af27",
+      "last_updated": "2026-12-27T18:22:57+00:00",
       "original_url": "https://code.claude.com/docs/en/hooks",
       "path": "/docs/en/hooks",
       "section": "docs",
@@ -1325,8 +1325,8 @@
       "title": "Control MCP server access for your organization"
     },
     "managed-settings.md": {
-      "hash": "1a34be86b4c82be0e63b09e689edff9f4770a79eaf42817df4d68f590c4828b9",
-      "last_updated": "2026-12-26T03:23:27+00:00",
+      "hash": "75dbdc7de5466c94e5a96fbb0b8832387fb5bd883f90a048cdb1a3da9910c5a6",
+      "last_updated": "2026-12-27T18:23:01+00:00",
       "original_url": "https://code.claude.com/docs/en/managed-settings",
       "path": "/docs/en/managed-settings",
       "section": "docs",
@@ -1395,8 +1395,8 @@
       "title": "Model configuration"
     },
     "monitoring-usage.md": {
-      "hash": "6ce8f48d247c9e254cfc3268b477f4a366bac90306ebf0cf76296bf0b5fe8eb2",
-      "last_updated": "2026-12-22T00:38:19+00:00",
+      "hash": "584cdbffe59d702900d84b13e5a4a811571ebe2fbe132b477f6c3d9055e68ef0",
+      "last_updated": "2026-12-27T18:23:02+00:00",
       "original_url": "https://code.claude.com/docs/en/monitoring-usage",
       "path": "/docs/en/monitoring-usage",
       "section": "docs",
@@ -1715,8 +1715,8 @@
       "title": "Troubleshoot a mod"
     },
     "plugins__org.md": {
-      "hash": "fa29b9c0a07367ac4dc4fd0e31c8936355772da3dafe930b268a3b604216a983",
-      "last_updated": "2026-12-21T18:24:29+00:00",
+      "hash": "52cec19bff39dc48b9cffcacf64a69efebef69f76a9caaa5f34dfb4bfe3f16d0",
+      "last_updated": "2026-12-27T18:23:10+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/org",
       "path": "/docs/en/plugins/org",
       "section": "docs",
@@ -1865,8 +1865,8 @@
       "title": "Continue local sessions from any device with Remote Control"
     },
     "routines.md": {
-      "hash": "18cd7c0f96820bbac227d5bd3079c06fcf76dbd75db22da83d764ee111e5f3b9",
-      "last_updated": "2026-12-23T18:25:23+00:00",
+      "hash": "ef5975214eb891238d7d28ea867cc9d00e57eb1379d95fe0095621c9b206fa24",
+      "last_updated": "2026-12-27T18:23:14+00:00",
       "original_url": "https://code.claude.com/docs/en/routines",
       "path": "/docs/en/routines",
       "section": "docs",
@@ -2401,7 +2401,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-26T03:23:55+00:00",
+  "last_updated": "2026-12-27T18:23:27+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
