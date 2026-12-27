@@ -65,8 +65,8 @@
       "title": "Use Claude Code features in the SDK"
     },
     "agent-sdk__configuration.md": {
-      "hash": "3c75290b7df1c4aa450a6b5aeed839dfe0c900820dcd4a2950b715f3d9d204a3",
-      "last_updated": "2026-12-11T03:29:56+00:00",
+      "hash": "0afb680cbf5de9daeb8e3053106dd50506fbc7e356f5523ba28de8e053f2fb87",
+      "last_updated": "2026-12-27T21:21:18+00:00",
       "original_url": "https://code.claude.com/docs/en/agent-sdk/configuration",
       "path": "/docs/en/agent-sdk/configuration",
       "section": "docs",
@@ -115,8 +115,8 @@
       "title": "Rewind file changes with checkpointing"
     },
     "agent-sdk__hooks.md": {
-      "hash": "b40665abfb48706ceb359b6b1fe72cc9d1344384540bef7e91e0e2c107084820",
-      "last_updated": "2026-12-22T00:37:45+00:00",
+      "hash": "1a047e2cde059aa08a85f6ff35c821225c9fb830f7981a8d15fbeeaad351970f",
+      "last_updated": "2026-12-27T21:21:20+00:00",
       "original_url": "https://code.claude.com/docs/en/agent-sdk/hooks",
       "path": "/docs/en/agent-sdk/hooks",
       "section": "docs",
@@ -185,8 +185,8 @@
       "title": "Agent SDK overview"
     },
     "agent-sdk__permissions.md": {
-      "hash": "467e572b6d0bc073700288912bbce957ad6b9421ae229f52ab027e71cf33d426",
-      "last_updated": "2026-12-23T18:24:37+00:00",
+      "hash": "594e269e240856e5f170efeec2587de0445d4c63d3a895b5fc4399070b953ce0",
+      "last_updated": "2026-12-27T21:21:21+00:00",
       "original_url": "https://code.claude.com/docs/en/agent-sdk/permissions",
       "path": "/docs/en/agent-sdk/permissions",
       "section": "docs",
@@ -205,8 +205,8 @@
       "title": "Plugins in the SDK"
     },
     "agent-sdk__python.md": {
-      "hash": "087a7845c90d2f4ba5ff4bf333a70929268cd355366df2cd71a1e533d2bff519",
-      "last_updated": "2026-12-22T00:37:48+00:00",
+      "hash": "b8c0eca215ba51b2b38e98015f47571407332d23cced8eaf11ca20a16051bc91",
+      "last_updated": "2026-12-27T21:21:22+00:00",
       "original_url": "https://code.claude.com/docs/en/agent-sdk/python",
       "path": "/docs/en/agent-sdk/python",
       "section": "docs",
@@ -345,8 +345,8 @@
       "title": "TypeScript SDK V2 session API (removed)"
     },
     "agent-sdk__typescript.md": {
-      "hash": "179aef649461fcf1f5e3f81375fed7cf683668ba58d485fb88bf7a3d2ea49963",
-      "last_updated": "2026-12-22T00:37:51+00:00",
+      "hash": "6a86cf08aae995b5c361ded48d063fc1f0870aa5493c669acb092d13aa5067c7",
+      "last_updated": "2026-12-27T21:21:25+00:00",
       "original_url": "https://code.claude.com/docs/en/agent-sdk/typescript",
       "path": "/docs/en/agent-sdk/typescript",
       "section": "docs",
@@ -355,8 +355,8 @@
       "title": "Agent SDK reference - TypeScript"
     },
     "agent-sdk__user-input.md": {
-      "hash": "dfb8d6193839eea21da4d6c9b898e458a3caeff7f19dc9bda7b85036cb09efb8",
-      "last_updated": "2026-12-22T00:37:51+00:00",
+      "hash": "ecae304a1e04be861c501a1a200bf50a427123e7915742d8d6c2ed69595ef1b5",
+      "last_updated": "2026-12-27T21:21:25+00:00",
       "original_url": "https://code.claude.com/docs/en/agent-sdk/user-input",
       "path": "/docs/en/agent-sdk/user-input",
       "section": "docs",
@@ -1435,8 +1435,8 @@
       "title": "Overview"
     },
     "permission-modes.md": {
-      "hash": "6acc6b4dcf6914d256b07e8c6aefb7a0d699d02e78575d7adb71ca57db8c868f",
-      "last_updated": "2026-12-22T18:24:11+00:00",
+      "hash": "0241e6eb3495a3588346c0c6f2a3807ea904c5693ee760c35e1841540ffc58fa",
+      "last_updated": "2026-12-27T21:21:53+00:00",
       "original_url": "https://code.claude.com/docs/en/permission-modes",
       "path": "/docs/en/permission-modes",
       "section": "docs",
@@ -1635,8 +1635,8 @@
       "title": "Use the mods API"
     },
     "plugins__mods__create.md": {
-      "hash": "60ccc84f07f9241ef5596b2efcde7002d49ca0f7bf988db0f7b586e00c7a2918",
-      "last_updated": "2026-12-16T21:22:19+00:00",
+      "hash": "b4fa205f292c8ead3bf137625471042120fb2537aa69c72cc01b458023125675",
+      "last_updated": "2026-12-27T21:21:58+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/mods/create",
       "path": "/docs/en/plugins/mods/create",
       "section": "docs",
@@ -1735,8 +1735,8 @@
       "title": "Plugins overview"
     },
     "plugins__publish.md": {
-      "hash": "9c4d8a7c405660ed1f2bcfebd5472dc594ce97ef19af996426ad9114840bc38f",
-      "last_updated": "2026-12-21T18:24:30+00:00",
+      "hash": "b70386c0d7021624f4ada369c6436ff614e0f7511afcc15c1ffb8d5a7b836889",
+      "last_updated": "2026-12-27T21:22:00+00:00",
       "original_url": "https://code.claude.com/docs/en/plugins/publish",
       "path": "/docs/en/plugins/publish",
       "section": "docs",
@@ -2255,8 +2255,8 @@
       "title": "Enterprise deployment overview"
     },
     "tools-reference.md": {
-      "hash": "3c6d86d982bd94dbfd6983018d4765f7fa5c41610c64183793a79416da767286",
-      "last_updated": "2026-12-23T00:39:49+00:00",
+      "hash": "dd8e7bf0eb8a58c9ba7c869fb8fec0621fcb63949e2c99efd6f4579fa5584cca",
+      "last_updated": "2026-12-27T21:22:13+00:00",
       "original_url": "https://code.claude.com/docs/en/tools-reference",
       "path": "/docs/en/tools-reference",
       "section": "docs",
@@ -2401,7 +2401,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-27T18:23:27+00:00",
+  "last_updated": "2026-12-27T21:22:16+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
