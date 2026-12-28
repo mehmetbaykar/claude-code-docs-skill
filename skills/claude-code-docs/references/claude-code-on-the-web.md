@@ -4,18 +4,6 @@ source: https://code.claude.com/docs/en/claude-code-on-the-web
 path: /docs/en/claude-code-on-the-web
 ---
 
----
-agent:
-instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.
-endpoint: https://code.claude.com/docs/.well-known/search?q={query}
-method: GET
-documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
----
-
-> ## Documentation Index
-> Fetch the complete documentation index at: https://code.claude.com/docs/llms.txt
-> Use this file to discover all available pages before exploring further.
-
 # Use Claude Code in the cloud
 
 > Run Claude Code sessions in the cloud from your browser, phone, Desktop app, or terminal, move them with `--cloud` and `--teleport`, and auto-fix pull requests.
@@ -232,7 +220,7 @@ When you teleport a session, Claude verifies you're in the correct repository an
 >
 > If Claude Code has [compacted](https://code.claude.com/docs/en/context-window.md#what-survives-compaction) the cloud session, which it does automatically in a long session, the earlier messages it summarized aren't copied to your terminal. Claude continues from the summary. To read the original messages, scroll up in the cloud session on claude.ai or in the Claude mobile app.
 
-The terminal gets its own copy of the session: new work there stays local and doesn't appear in the cloud session on claude.ai or the Claude mobile app. To keep steering from your phone after teleporting, start [`/remote-control`](https://code.claude.com/docs/en/remote-control) in the local session.
+The terminal gets its own copy of the session: new work there stays local and doesn't appear in the cloud session on claude.ai or the Claude mobile app. To keep steering from your phone after teleporting, start [`/remote-control`](https://code.claude.com/docs/en/remote-control#start-a-remote-control-session) in the local session.
 
 #### Teleport requirements
 
@@ -423,7 +411,7 @@ Claude can watch a pull request and automatically respond to CI failures and rev
 There are a few ways to turn on auto-fix depending on where the PR came from and what device you're using:
 
 * **PRs created in a cloud session**: open the session at claude.ai/code and find the pull request in the [**Changes** card](#review-changes). Open the **⋯** menu next to the pull request's title and turn on **Auto-fix**
-* **From your terminal**: run [`/autofix-pr`](https://code.claude.com/docs/en/commands) while on the PR's branch. Claude Code detects the open PR with `gh`, spawns a cloud session, and turns on auto-fix in one step
+* **From your terminal**: run [`/autofix-pr`](https://code.claude.com/docs/en/commands#all-commands) while on the PR's branch. Claude Code detects the open PR with `gh`, spawns a cloud session, and turns on auto-fix in one step
 * **From the mobile app**: tell Claude to auto-fix the PR, for example "watch this PR and fix any CI failures or review comments"
 * **Any existing PR**: paste the PR URL into a session and tell Claude to auto-fix it
 

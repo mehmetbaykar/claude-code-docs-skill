@@ -4,18 +4,6 @@ source: https://code.claude.com/docs/en/changelog
 path: /docs/en/changelog
 ---
 
----
-agent:
-instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.
-endpoint: https://code.claude.com/docs/.well-known/search?q={query}
-method: GET
-documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
----
-
-> ## Documentation Index
-> Fetch the complete documentation index at: https://code.claude.com/docs/llms.txt
-> Use this file to discover all available pages before exploring further.
-
 # Claude Code changelog
 
 > Release notes for Claude Code, including new features, improvements, and bug fixes by version.
@@ -5514,7 +5502,7 @@ October 19, 2026
 * Fixed self-paced `/loop` wakeups scheduled at the 1-hour maximum firing just after the 1-hour prompt cache expired, so those wakeups no longer re-read the conversation uncached
 * Fixed agent teams: approving a shutdown request from the main session no longer exits the whole CLI
 * Fixed a skill's `once` hook also removing another skill's identical hook after it ran
-* Fixed transcript mode's `` and `` landing the prompt on an inconsistent row, or off screen, instead of the transcript's first row
+* Fixed transcript mode's `{` and `}` landing the prompt on an inconsistent row, or off screen, instead of the transcript's first row
 * Fixed `CLAUDE_CODE_AUTO_COMPACT_WINDOW=200k` silently setting a 100K window: the variable now accepts `k` and `M` suffixes like `--autocompact`, and warns when a value is out of range or ignored
 * Fixed Ctrl+C in the agents view clearing a text selection without copying it when pressed before the mouse button was released
 * \[VSCode] Fixed one cause of sessions failing to start with "Subprocess initialization did not complete within 60000ms": time a SessionStart command hook spends running no longer counts toward the limit, up to 10 minutes in total
@@ -12371,7 +12359,7 @@ May 11, 2026
 * Added `/goal` command: set a completion condition and Claude keeps working across turns until it's met. Works in interactive, `-p`, and Remote Control. Shows live elapsed/turns/tokens as an overlay panel
 * Added `/scroll-speed` command to tune mouse wheel scroll speed with a live preview
 * Added `claude plugin details <name>` to show a plugin's component inventory and projected per-session token cost
-* Added transcript view navigation: `?` for keyboard shortcuts, ``/`` to jump between user prompts, `v` to toggle shortcut panel
+* Added transcript view navigation: `?` for keyboard shortcuts, `{`/`}` to jump between user prompts, `v` to toggle shortcut panel
 * Added hook `args: string[]` field (exec form) that spawns the command directly without a shell, so path placeholders never need quoting
 * Added hook `continueOnBlock` config option for `PostToolUse` — set to `true` to feed the hook's rejection reason back to Claude and continue the turn
 

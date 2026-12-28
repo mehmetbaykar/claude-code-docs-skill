@@ -4,18 +4,6 @@ source: https://code.claude.com/docs/en/keybindings
 path: /docs/en/keybindings
 ---
 
----
-agent:
-instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.
-endpoint: https://code.claude.com/docs/.well-known/search?q={query}
-method: GET
-documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
----
-
-> ## Documentation Index
-> Fetch the complete documentation index at: https://code.claude.com/docs/llms.txt
-> Use this file to discover all available pages before exploring further.
-
 # Customize keyboard shortcuts
 
 > Customize keyboard shortcuts in Claude Code with a keybindings configuration file.
@@ -104,7 +92,7 @@ Actions available in the `Global` context:
 | `app:interrupt` | Ctrl+C | Cancel current operation |
 | `app:exit` | Ctrl+D | Exit Claude Code. Press twice within 800ms to confirm |
 | `app:redraw` | (unbound) | Force terminal redraw |
-| `app:toggleTodos` | Ctrl+T | Toggle visibility of Claude's to-do checklist. This is not the [`/tasks`](https://code.claude.com/docs/en/commands) background-task view |
+| `app:toggleTodos` | Ctrl+T | Toggle visibility of Claude's to-do checklist. This is not the [`/tasks`](https://code.claude.com/docs/en/commands#all-commands) background-task view |
 | `app:toggleTranscript` | Ctrl+O | Toggle verbose transcript |
 | `app:openArtifact` | Ctrl+] | Reopen the session's most recent [artifact](https://code.claude.com/docs/en/artifacts.md#create-an-artifact) |
 

@@ -4,18 +4,6 @@ source: https://code.claude.com/docs/en/chrome
 path: /docs/en/chrome
 ---
 
----
-agent:
-instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.
-endpoint: https://code.claude.com/docs/.well-known/search?q={query}
-method: GET
-documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
----
-
-> ## Documentation Index
-> Fetch the complete documentation index at: https://code.claude.com/docs/llms.txt
-> Use this file to discover all available pages before exploring further.
-
 # Use Claude Code with Chrome
 
 > Connect Claude Code to your Chrome browser to test web apps, debug with console logs, automate form filling, and extract data from web pages.
@@ -334,7 +322,7 @@ Before v2.1.290, "Reconnect extension" didn't restart a failed connection, so if
 
 If you belong to more than one claude.ai organization, the extension must be signed in to the same organization as Claude Code. If the two differ, Claude's browser tools return "Browser extension is not connected", even when both use the same claude.ai account.
 
-To see which organization Claude Code is signed in to, run [`/status`](https://code.claude.com/docs/en/commands) at the Claude Code prompt and read the `Organization` row.
+To see which organization Claude Code is signed in to, run [`/status`](https://code.claude.com/docs/en/commands#all-commands) at the Claude Code prompt and read the `Organization` row.
 
 > [!WARNING]
 >

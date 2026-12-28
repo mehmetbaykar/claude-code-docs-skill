@@ -4,18 +4,6 @@ source: https://code.claude.com/docs/en/agent-sdk/typescript
 path: /docs/en/agent-sdk/typescript
 ---
 
----
-agent:
-instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.
-endpoint: https://code.claude.com/docs/.well-known/search?q={query}
-method: GET
-documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
----
-
-> ## Documentation Index
-> Fetch the complete documentation index at: https://code.claude.com/docs/llms.txt
-> Use this file to discover all available pages before exploring further.
-
 # Agent SDK reference - TypeScript
 
 > Complete API reference for the TypeScript Agent SDK, including all functions, types, and interfaces.
@@ -563,7 +551,7 @@ The following alpha functions require Agent SDK v0.3.354 or later:
 | `copyTranscriptForFork()` | Copies a session's transcript for a [fork](https://code.claude.com/docs/en/agent-sdk/sessions.md#fork-to-explore-alternatives) into a writable stream that your application passes in. Use it in place of [`forkSession()`](#forksession) to keep each message's UUID |
 | `copySubagentsForFork()` | Copies subagent transcripts from a session to its fork |
 | `loadRemoteControlHost()` | Returns functions for serving local folders over [Remote Control](https://code.claude.com/docs/en/remote-control.md) from your application |
-| `readUsageStats()` | Counts sessions, messages, and tokens from local transcripts the way the [`/stats`](https://code.claude.com/docs/en/commands) command does |
+| `readUsageStats()` | Counts sessions, messages, and tokens from local transcripts the way the [`/stats`](https://code.claude.com/docs/en/commands#all-commands) command does |
 
 ## Types
 

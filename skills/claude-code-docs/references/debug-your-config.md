@@ -4,18 +4,6 @@ source: https://code.claude.com/docs/en/debug-your-config
 path: /docs/en/debug-your-config
 ---
 
----
-agent:
-instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.
-endpoint: https://code.claude.com/docs/.well-known/search?q={query}
-method: GET
-documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
----
-
-> ## Documentation Index
-> Fetch the complete documentation index at: https://code.claude.com/docs/llms.txt
-> Use this file to discover all available pages before exploring further.
-
 # Debug your configuration
 
 > Diagnose why CLAUDE.md, settings, hooks, MCP servers, or skills aren't taking effect. Use /context, /doctor, /hooks, and /mcp to see what actually loaded.
@@ -69,7 +57,7 @@ Run `/mcp` to see your servers and their connection status. A server can be defi
 * A server that fails to start shows as failed in `/mcp`. Relative file paths in `command` or `args` are a frequent cause, since they resolve against the directory you launched Claude Code from rather than the location of `.mcp.json`.
 * A server that shows as connected but lists zero tools has started successfully but isn't returning a tool list. Select **Reconnect** from `/mcp`. If the count stays at zero, run `claude --debug=mcp` and read the server's stderr in the debug log at `~/.claude/debug/<session-id>.txt`.
 
-For configuration locations and scope rules, see [MCP](https://code.claude.com/docs/en/mcp.md).
+For configuration locations and scope rules, see [MCP](https://code.claude.com/docs/en/mcp.md#mcp-installation-scopes).
 
 ## Check hooks
 

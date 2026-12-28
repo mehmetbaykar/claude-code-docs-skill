@@ -4,18 +4,6 @@ source: https://code.claude.com/docs/en/output-styles
 path: /docs/en/output-styles
 ---
 
----
-agent:
-instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.
-endpoint: https://code.claude.com/docs/.well-known/search?q={query}
-method: GET
-documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
----
-
-> ## Documentation Index
-> Fetch the complete documentation index at: https://code.claude.com/docs/llms.txt
-> Use this file to discover all available pages before exploring further.
-
 # Output styles
 
 > Change Claude Code's role, tone, and response format with a built-in output style such as Concise or Explanatory, or write a custom style.
@@ -167,7 +155,7 @@ Use `flowchart TD` for control flow and `sequenceDiagram` for request paths. Kee
 
 Run `/output-style <style>` in the terminal, or run `/config` and select your style under **Output style**. Claude uses the new style starting with your next message. In the terminal, Claude Code reads style files when it starts, so if you create or edit one during a running session, restart Claude Code to pick up the change.
 
-[Plugins](https://code.claude.com/docs/en/plugins/manifest-reference.md) can also ship output styles in an `output-styles/` directory.
+[Plugins](https://code.claude.com/docs/en/plugins/components.md#themes-and-output-styles) can also ship output styles in an `output-styles/` directory.
 
 ### Frontmatter reference
 

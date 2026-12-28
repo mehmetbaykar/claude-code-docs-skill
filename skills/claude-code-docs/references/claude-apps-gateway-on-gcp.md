@@ -4,18 +4,6 @@ source: https://code.claude.com/docs/en/claude-apps-gateway-on-gcp
 path: /docs/en/claude-apps-gateway-on-gcp
 ---
 
----
-agent:
-instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.
-endpoint: https://code.claude.com/docs/.well-known/search?q={query}
-method: GET
-documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
----
-
-> ## Documentation Index
-> Fetch the complete documentation index at: https://code.claude.com/docs/llms.txt
-> Use this file to discover all available pages before exploring further.
-
 # Deploy Claude apps gateway on Google Cloud
 
 > A worked example of running Claude apps gateway on Google Cloud: Cloud Run or GKE, Cloud SQL for PostgreSQL, Secret Manager, and service-account auth to Google Cloud's Agent Platform.
@@ -145,7 +133,7 @@ The Cloud Run or GKE runtime must be on, or routed into, this VPC.
 
 **5. Write gateway.yaml**
 
-The `upstreams` block points at Google Cloud's Agent Platform with `auth: {}`, so the gateway authenticates via Application Default Credentials from the runtime service account. Set the upstream's `region` field to `global`, or to a region that offers each model your developers use. See the [configuration reference](https://code.claude.com/docs/en/claude-apps-gateway-config.md) for field details.
+The `upstreams` block points at Google Cloud's Agent Platform with `auth: {}`, so the gateway authenticates via Application Default Credentials from the runtime service account. Set the upstream's `region` field to `global`, or to a region that offers each model your developers use. See the [configuration reference](https://code.claude.com/docs/en/claude-apps-gateway-config.md#google-cloud-agent-platform) for field details.
 
 Two `listen` fields describe what fronts the gateway:
 

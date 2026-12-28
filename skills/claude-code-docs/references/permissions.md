@@ -4,18 +4,6 @@ source: https://code.claude.com/docs/en/permissions
 path: /docs/en/permissions
 ---
 
----
-agent:
-instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.
-endpoint: https://code.claude.com/docs/.well-known/search?q={query}
-method: GET
-documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
----
-
-> ## Documentation Index
-> Fetch the complete documentation index at: https://code.claude.com/docs/llms.txt
-> Use this file to discover all available pages before exploring further.
-
 # Configure permissions
 
 > Control what Claude Code can access and do with fine-grained permission rules, modes, and managed policies.
@@ -423,7 +411,7 @@ A `Read` deny rule also blocks the [Edit and Write tools](https://code.claude.co
 > * A command that reads files without naming them, such as `grep -r pattern .` run from the directory that holds the file
 > * A subprocess that reads or writes files indirectly, like a Python or Node script that opens files itself
 >
-> To add operating system limits on sandboxed shell commands, [enable the sandbox](https://code.claude.com/docs/en/sandboxing.md) and [turn off the unsandboxed retry](https://code.claude.com/docs/en/sandbox-setup.md#turn-off-the-retry-with-strict-sandbox-mode).
+> To add operating system limits on sandboxed shell commands, [enable the sandbox](https://code.claude.com/docs/en/sandbox-setup.md#get-started) and [turn off the unsandboxed retry](https://code.claude.com/docs/en/sandbox-setup.md#turn-off-the-retry-with-strict-sandbox-mode).
 
 #### Limit file access through MCP servers
 

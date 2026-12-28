@@ -4,18 +4,6 @@ source: https://code.claude.com/docs/en/code-review-costs
 path: /docs/en/code-review-costs
 ---
 
----
-agent:
-instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.
-endpoint: https://code.claude.com/docs/.well-known/search?q={query}
-method: GET
-documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
----
-
-> ## Documentation Index
-> Fetch the complete documentation index at: https://code.claude.com/docs/llms.txt
-> Use this file to discover all available pages before exploring further.
-
 # Code Review costs and usage
 
 > Estimate and cap what your organization spends on Claude Code Review: how reviews are billed through usage credits, what drives cost, and where to track usage.
@@ -72,6 +60,26 @@ Code Review skips reviews when any of these runs out:
 Code Review also skips reviews once what's left is less than the expected cost of one review. In these cases, developers see a [comment on the PR](https://code.claude.com/docs/en/code-review-troubleshooting.md#review-didn’t-run-and-the-pr-shows-a-budget-message).
 
 To monitor spend, use the [analytics dashboard](#view-usage).
+
+### Set a monthly spend limit for a repository
+
+An Owner can set a monthly spend limit for a repository. Code Review and [PR Steward](https://code.claude.com/docs/en/pr-steward.md) have separate limits, and you can set either or both. Your organization's other limits still apply. Amounts are in US dollars at list price, before discounts, and spend resets on the first of each month (UTC).
+
+Set a repository's limit in its **Edit** dialog:
+
+1. In [**Organization settings > Claude Ship**](https://claude.ai/admin-settings/claude-ship#code-review), click **Edit** beside the repository.
+2. In the **Monthly spend limit** row, click **Add limit** or **Change**.
+3. Enter an amount in the **Code review** or **Steward** field.
+4. Click **Save**.
+
+To set one default limit for all your repositories, use the **Monthly spend limit per repository** row under the **Repositories** table. Each repository gets the full amount. If you also set a limit on a specific repository, that limit overrides the default.
+
+To remove a repository's limit, clear its field and click **Save**. The default limit then applies, if you set one.
+
+Code Review and PR Steward handle their limits differently:
+
+* **Code Review**: [skips paid reviews](https://code.claude.com/docs/en/code-review-troubleshooting.md#review-didn’t-run-and-the-pr-shows-a-budget-message) once too little is left for one
+* **PR Steward**: [pauses or stops, and can spend past the limit first](https://code.claude.com/docs/en/pr-steward-setup.md#set-pr-steward’s-spend-limits)
 
 ## View usage
 

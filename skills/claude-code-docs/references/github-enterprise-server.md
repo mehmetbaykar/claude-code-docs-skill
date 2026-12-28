@@ -4,18 +4,6 @@ source: https://code.claude.com/docs/en/github-enterprise-server
 path: /docs/en/github-enterprise-server
 ---
 
----
-agent:
-instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.
-endpoint: https://code.claude.com/docs/.well-known/search?q={query}
-method: GET
-documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
----
-
-> ## Documentation Index
-> Fetch the complete documentation index at: https://code.claude.com/docs/llms.txt
-> Use this file to discover all available pages before exploring further.
-
 # Claude Code with GitHub Enterprise Server
 
 > Connect Claude Code to your self-hosted GitHub Enterprise Server instance for cloud sessions, code review, and plugin marketplaces.
@@ -267,5 +255,5 @@ These pages cover the features referenced throughout this guide in more depth:
 * [Code Review](https://code.claude.com/docs/en/code-review.md): automated PR reviews
 * [Plugin marketplaces](https://code.claude.com/docs/en/plugins/host-marketplace.md): build and distribute plugin catalogs
 * [Analytics](https://code.claude.com/docs/en/analytics.md): track Claude Code usage across your organization
-* [Managed settings](https://code.claude.com/docs/en/settings.md): organization-wide policy configuration
+* [Managed settings](https://code.claude.com/docs/en/managed-settings.md): organization-wide policy configuration
 * [Network configuration](https://code.claude.com/docs/en/network-config.md): firewall and IP allowlist requirements

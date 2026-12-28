@@ -4,18 +4,6 @@ source: https://code.claude.com/docs/en/plugins/measure
 path: /docs/en/plugins/measure
 ---
 
----
-agent:
-instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.
-endpoint: https://code.claude.com/docs/.well-known/search?q={query}
-method: GET
-documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
----
-
-> ## Documentation Index
-> Fetch the complete documentation index at: https://code.claude.com/docs/llms.txt
-> Use this file to discover all available pages before exploring further.
-
 # Measure plugin cost and usage
 
 > Measure a Claude Code plugin's token cost, find where its usage shows up, and pick the telemetry events for organization-wide plugin questions.
@@ -87,7 +75,7 @@ The always-on figure counts each component's name plus its `description` and `wh
 * Shorten skill and agent descriptions.
 * Split a large plugin so users install only the components they need.
 
-A skill's description is also what Claude matches a request against, so a shorter one can stop the skill triggering. After you trim descriptions, check triggering with a [`tool_used: Skill` grader](https://code.claude.com/docs/en/plugin-evals#create-your-first-eval-suite) in your eval suite.
+A skill's description is also what Claude matches a request against, so a shorter one can stop the skill triggering. After you trim descriptions, check triggering with a [`tool_used: Skill` grader](https://code.claude.com/docs/en/plugin-evals#write-a-case-manually) in your eval suite.
 
 For what each component type contributes, see [plugin components](https://code.claude.com/docs/en/plugins/components.md).
 

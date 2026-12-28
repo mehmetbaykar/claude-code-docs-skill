@@ -4,18 +4,6 @@ source: https://code.claude.com/docs/en/authentication
 path: /docs/en/authentication
 ---
 
----
-agent:
-instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.
-endpoint: https://code.claude.com/docs/.well-known/search?q={query}
-method: GET
-documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
----
-
-> ## Documentation Index
-> Fetch the complete documentation index at: https://code.claude.com/docs/llms.txt
-> Use this file to discover all available pages before exploring further.
-
 # Authentication
 
 > Log in to Claude Code and configure authentication for individuals, teams, and organizations.
@@ -184,7 +172,7 @@ With only `forceLoginMethod` set to `"console"`, developers can retry a failed s
 
 ### Cloud provider authentication
 
-To set up a team on [Amazon Bedrock](https://code.claude.com/docs/en/amazon-bedrock.md), [Google Cloud's Agent Platform](https://code.claude.com/docs/en/google-vertex-ai.md), or [Microsoft Foundry](https://code.claude.com/docs/en/microsoft-foundry.md), follow that provider's setup page. Then give your users the [environment variables](https://code.claude.com/docs/en/settings.md) and instructions for generating cloud credentials, and have them [install Claude Code](https://code.claude.com/docs/en/setup.md#install-claude-code).
+To set up a team on [Amazon Bedrock](https://code.claude.com/docs/en/amazon-bedrock.md), [Google Cloud's Agent Platform](https://code.claude.com/docs/en/google-vertex-ai.md), or [Microsoft Foundry](https://code.claude.com/docs/en/microsoft-foundry.md), follow that provider's setup page. Then give your users the [environment variables](https://code.claude.com/docs/en/env-vars.md#variables) and instructions for generating cloud credentials, and have them [install Claude Code](https://code.claude.com/docs/en/setup.md#install-claude-code).
 
 ### Restrict login to your organization
 

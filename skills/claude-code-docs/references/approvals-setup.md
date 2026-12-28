@@ -4,18 +4,6 @@ source: https://code.claude.com/docs/en/approvals-setup
 path: /docs/en/approvals-setup
 ---
 
----
-agent:
-instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.
-endpoint: https://code.claude.com/docs/.well-known/search?q={query}
-method: GET
-documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
----
-
-> ## Documentation Index
-> Fetch the complete documentation index at: https://code.claude.com/docs/llms.txt
-> Use this file to discover all available pages before exploring further.
-
 # Set up Claude Approvals
 
 > Turn on Claude Approvals in a GitHub repository: start in observe mode, enforce the policy, require the check, limit what it spends, and turn it off
@@ -185,7 +173,7 @@ On that page, the **Claude Code Review** row under **Services** can start withou
 
 If a reseller bills your organization, ask your reseller for a limit.
 
-At Code Review's limit, a check that needs Claude's review can stop passing. Raise the limit or wait for the [next billing period](https://code.claude.com/docs/en/code-review-costs.md#limit-your-spend).
+When Code Review reaches its limit [for your organization](https://code.claude.com/docs/en/code-review-costs.md#limit-your-spend) or [for a repository](https://code.claude.com/docs/en/code-review-costs.md#set-a-monthly-spend-limit-for-a-repository), a check that needs Claude's review can stop passing. Raise the limit or wait for it to reset.
 
 ## Turn off Approvals
 

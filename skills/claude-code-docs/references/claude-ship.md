@@ -4,18 +4,6 @@ source: https://code.claude.com/docs/en/claude-ship
 path: /docs/en/claude-ship
 ---
 
----
-agent:
-instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.
-endpoint: https://code.claude.com/docs/.well-known/search?q={query}
-method: GET
-documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
----
-
-> ## Documentation Index
-> Fetch the complete documentation index at: https://code.claude.com/docs/llms.txt
-> Use this file to discover all available pages before exploring further.
-
 # Claude Ship
 
 > Meet the Claude Ship agents for GitHub pull requests: Code Review, PR Steward, and Claude Approvals
@@ -60,7 +48,7 @@ Steward is designed not to approve or merge pull requests. Use branch protection
 
 > [!WARNING]
 >
-> If you use GitHub auto-merge or a merge queue with a policy that doesn't require a person's approval, a change can merge without anyone acting. See [Merges without human review](https://code.claude.com/docs/en/approvals-github-rules.md#merges-without-human-review).
+> If you use GitHub auto-merge or a merge queue with a policy that doesn't require a person's approval, a change can merge without anyone acting. See [Auto-merge and merge queues](https://code.claude.com/docs/en/approvals-github-rules.md#auto-merge-and-merge-queues).
 
 ## Set up Claude Ship
 

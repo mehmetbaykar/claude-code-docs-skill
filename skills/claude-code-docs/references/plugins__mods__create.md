@@ -4,18 +4,6 @@ source: https://code.claude.com/docs/en/plugins/mods/create
 path: /docs/en/plugins/mods/create
 ---
 
----
-agent:
-instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.
-endpoint: https://code.claude.com/docs/.well-known/search?q={query}
-method: GET
-documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
----
-
-> ## Documentation Index
-> Fetch the complete documentation index at: https://code.claude.com/docs/llms.txt
-> Use this file to discover all available pages before exploring further.
-
 # Create a mod
 
 > Have Claude write a Claude Code mod from a description, or write one yourself that counts tool calls and adds a command. Learn the reload and validate loop.
@@ -81,7 +69,7 @@ When you resume a session, interactively or with `claude -p`, the mods already i
 
 A mod Claude writes doesn't load in these cases, and Claude Code doesn't ask to load it:
 
-* **Nobody is there to approve**: the session is in [`dontAsk` mode](https://code.claude.com/docs/en/permission-modes), or it's the `claude -p` run that writes the mod, in a mode that asks first
+* **Nobody is there to approve**: the session is in [`dontAsk` mode](https://code.claude.com/docs/en/permission-modes#allow-only-pre-approved-tools-with-dontask-mode), or it's the `claude -p` run that writes the mod, in a mode that asks first
 * **An interactive session where the workspace isn't trusted**: you haven't accepted the trust prompt for the directory
 * **Mods are disabled**: you started with `--safe-mode` or `--bare`, you set `disableAllHooks`, or your organization's [managed settings block it](https://code.claude.com/docs/en/plugins/mods/admin.md#choose-how-much-to-allow)
 

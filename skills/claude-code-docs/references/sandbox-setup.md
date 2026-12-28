@@ -4,18 +4,6 @@ source: https://code.claude.com/docs/en/sandbox-setup
 path: /docs/en/sandbox-setup
 ---
 
----
-agent:
-instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.
-endpoint: https://code.claude.com/docs/.well-known/search?q={query}
-method: GET
-documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
----
-
-> ## Documentation Index
-> Fetch the complete documentation index at: https://code.claude.com/docs/llms.txt
-> Use this file to discover all available pages before exploring further.
-
 # Set up Bash sandboxing
 
 > Choose a sandbox mode, turn on Bash sandboxing, check that it works, and change which folders, hosts, and credentials sandboxed commands can reach.
@@ -42,7 +30,7 @@ The packages you need for Bash sandboxing depend on your operating system.
 
 > [tab] Windows
 >
-> On Windows, run Claude Code in [WSL2](https://code.claude.com/docs/en/setup.md) to use Bash sandboxing, and install what the Linux and WSL2 tab lists.
+> On Windows, run Claude Code in [WSL2](https://code.claude.com/docs/en/setup.md#set-up-on-windows) to use Bash sandboxing, and install what the Linux and WSL2 tab lists.
 
 ## Turn on Bash sandboxing
 

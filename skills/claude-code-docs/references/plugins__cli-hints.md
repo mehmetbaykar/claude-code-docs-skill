@@ -4,18 +4,6 @@ source: https://code.claude.com/docs/en/plugins/cli-hints
 path: /docs/en/plugins/cli-hints
 ---
 
----
-agent:
-instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.
-endpoint: https://code.claude.com/docs/.well-known/search?q={query}
-method: GET
-documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
----
-
-> ## Documentation Index
-> Fetch the complete documentation index at: https://code.claude.com/docs/llms.txt
-> Use this file to discover all available pages before exploring further.
-
 # Recommend your plugin from your CLI
 
 > Prompt Claude Code users to install your official-marketplace plugin by emitting a claude-code-hint tag from your CLI or SDK.
@@ -128,7 +116,7 @@ When the checks in [Check when the prompt appears](#check-when-the-prompt-appear
 
 The dialog names the first word of the shell command Claude ran, so users can spot a mismatch. Each answer has one effect:
 
-* **Yes, install**: installs the plugin at [user scope](https://code.claude.com/docs/en/plugins/install.md)
+* **Yes, install**: installs the plugin at [user scope](https://code.claude.com/docs/en/plugins/install.md#choose-an-install-scope)
 * **No, and don't show plugin installation hints again**: turns off future hint prompts for that user
 * **No answer for 30 seconds**: counts as **No**
 

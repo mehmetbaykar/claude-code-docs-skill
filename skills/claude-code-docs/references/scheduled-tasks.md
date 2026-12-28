@@ -4,18 +4,6 @@ source: https://code.claude.com/docs/en/scheduled-tasks
 path: /docs/en/scheduled-tasks
 ---
 
----
-agent:
-instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.
-endpoint: https://code.claude.com/docs/.well-known/search?q={query}
-method: GET
-documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
----
-
-> ## Documentation Index
-> Fetch the complete documentation index at: https://code.claude.com/docs/llms.txt
-> Use this file to discover all available pages before exploring further.
-
 # Run prompts on a schedule
 
 > Use /loop and the cron scheduling tools to run prompts repeatedly, poll for status, or set one-time reminders within a Claude Code session.
@@ -264,5 +252,5 @@ Session-scoped scheduling has inherent constraints:
 For cron-driven automation that needs to run unattended:
 
 * [Cloud scheduled tasks](https://code.claude.com/docs/en/routines.md): run in the cloud on a schedule, via API call, or on GitHub events
-* [GitHub Actions](https://code.claude.com/docs/en/github-actions.md): use a `schedule` trigger in CI
+* [GitHub Actions](https://code.claude.com/docs/en/github-actions.md#run-on-a-schedule): use a `schedule` trigger in CI
 * [Desktop scheduled tasks](https://code.claude.com/docs/en/desktop-scheduled-tasks.md): run locally on your machine

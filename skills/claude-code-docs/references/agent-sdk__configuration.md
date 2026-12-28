@@ -4,18 +4,6 @@ source: https://code.claude.com/docs/en/agent-sdk/configuration
 path: /docs/en/agent-sdk/configuration
 ---
 
----
-agent:
-instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.
-endpoint: https://code.claude.com/docs/.well-known/search?q={query}
-method: GET
-documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
----
-
-> ## Documentation Index
-> Fetch the complete documentation index at: https://code.claude.com/docs/llms.txt
-> Use this file to discover all available pages before exploring further.
-
 # Configure your agent
 
 > Configure Agent SDK sessions: compose the options object, set the model, environment, and limits, and find each feature option's page.
@@ -161,9 +149,9 @@ Set `cwd` to choose where the session runs. The default is your process's workin
 
 Claude Code reads the working directory to determine:
 
-* **Project settings and hooks**: which project's [settings and hooks load](https://code.claude.com/docs/en/agent-sdk/claude-code-features.md)
+* **Project settings and hooks**: which project's [settings and hooks load](https://code.claude.com/docs/en/agent-sdk/claude-code-features.md#control-filesystem-settings-with-settingsources)
 * **Skills**: where [session skills are discovered](https://code.claude.com/docs/en/agent-sdk/skills.md)
-* **Session storage**: which project a [stored session belongs to](https://code.claude.com/docs/en/agent-sdk/session-storage.md)
+* **Session storage**: which project a [stored session belongs to](https://code.claude.com/docs/en/agent-sdk/session-storage.md#the-sessionstore-interface)
 
 To let tools reach files outside the working directory, add paths with `additionalDirectories` (TypeScript) or `add_dirs` (Python). For the scope of that grant, see [Additional directories grant file access, not configuration](https://code.claude.com/docs/en/permissions.md#additional-directories-grant-file-access-not-configuration).
 

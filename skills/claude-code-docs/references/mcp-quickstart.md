@@ -4,18 +4,6 @@ source: https://code.claude.com/docs/en/mcp-quickstart
 path: /docs/en/mcp-quickstart
 ---
 
----
-agent:
-instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.
-endpoint: https://code.claude.com/docs/.well-known/search?q={query}
-method: GET
-documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
----
-
-> ## Documentation Index
-> Fetch the complete documentation index at: https://code.claude.com/docs/llms.txt
-> Use this file to discover all available pages before exploring further.
-
 # Connect to MCP servers
 
 > Add an MCP server to Claude Code, verify the connection, and find the configuration on disk.
@@ -141,7 +129,7 @@ The `claude mcp add` command writes the server to one of three scopes, stored ac
 
 On Windows, `~/.claude.json` resolves to `%USERPROFILE%\.claude.json`, typically `C:\Users\YourName\.claude.json`. If you've set [`CLAUDE_CONFIG_DIR`](https://code.claude.com/docs/en/env-vars), Claude Code reads `.claude.json` from inside that directory instead.
 
-Run `claude mcp get claude-code-docs` to see which scope holds a server's definition. For how the scopes interact when the same server is defined in more than one, see [MCP installation scopes](https://code.claude.com/docs/en/mcp.md#mcp-installation-scopes).
+Run `claude mcp get claude-code-docs` to see which scope contains a server's definition. For how the scopes interact when the same server is defined in more than one, see [Scope hierarchy and precedence](https://code.claude.com/docs/en/mcp.md#scope-hierarchy-and-precedence).
 
 ## Change server scope
 

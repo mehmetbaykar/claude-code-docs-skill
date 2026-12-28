@@ -4,18 +4,6 @@ source: https://code.claude.com/docs/en/code-review-local
 path: /docs/en/code-review-local
 ---
 
----
-agent:
-instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.
-endpoint: https://code.claude.com/docs/.well-known/search?q={query}
-method: GET
-documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
----
-
-> ## Documentation Index
-> Fetch the complete documentation index at: https://code.claude.com/docs/llms.txt
-> Use this file to discover all available pages before exploring further.
-
 # Review locally with /code-review
 
 > Run `/code-review` in a Claude Code session to find bugs in your branch's changes, point the review at a pull request or path, and have Claude apply the fixes.
@@ -195,7 +183,7 @@ To find out which of your repository's past bugs `/code-review` catches, or to t
 
 * **Replace the command**: write a project or personal skill named `code-review` to replace `/code-review`. See [Resolve skills that share a name](https://code.claude.com/docs/en/skills.md#resolve-skills-that-share-a-name).
 * **Build your own reviewer**: write a reviewer [subagent](https://code.claude.com/docs/en/sub-agents.md) or a review [skill](https://code.claude.com/docs/en/skills.md)
-* **Use a neighboring command**: [`/simplify`](https://code.claude.com/docs/en/commands) reviews for cleanup only and applies its fixes, and [`/verify`](https://code.claude.com/docs/en/commands) runs your app to confirm a change works
+* **Use a neighboring command**: [`/simplify`](https://code.claude.com/docs/en/commands#all-commands) reviews for cleanup only and applies its fixes, and [`/verify`](https://code.claude.com/docs/en/skills#run-and-verify-your-app) runs your app to confirm a change works
 
 ## Related resources
 

@@ -4,18 +4,6 @@ source: https://code.claude.com/docs/en/fullscreen
 path: /docs/en/fullscreen
 ---
 
----
-agent:
-instructions: Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.
-endpoint: https://code.claude.com/docs/.well-known/search?q={query}
-method: GET
-documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/
----
-
-> ## Documentation Index
-> Fetch the complete documentation index at: https://code.claude.com/docs/llms.txt
-> Use this file to discover all available pages before exploring further.
-
 # Fullscreen rendering
 
 > Enable a smoother, flicker-free rendering mode with mouse support and stable memory usage in long conversations.
@@ -217,7 +205,7 @@ Transcript mode gains `less`-style navigation and search:
 | `n` / `N` | Jump to next or previous match. Works after you've closed the search bar |
 | `j` / `k` or `↑` / `↓` | Scroll one line |
 | `g` / `G` or `Home` / `End` | Jump to top or bottom |
-| `` / `` | Jump to the previous or next prompt |
+| `{` / `}` | Jump to the previous or next prompt |
 | `Ctrl+u` / `Ctrl+d` | Scroll half a page |
 | `Ctrl+b` / `Ctrl+f` or `Space` / `b` | Scroll a full page |
 | `Ctrl+o`, `Esc`, or `q` | Exit transcript mode and return to the prompt |
