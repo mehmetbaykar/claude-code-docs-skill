@@ -437,23 +437,38 @@ Claude may reply to review comment threads on GitHub as part of resolving them. 
 
 ## Find high-value work with `/big-bets`
 
-To find the work that could make or save you the most money, run `/big-bets` at the Claude Code prompt or in a [new cloud session](https://claude.ai/code?q=/big-bets). The command starts a cloud session in [auto mode](https://code.claude.com/docs/en/permission-modes.md#eliminate-prompts-with-auto-mode) whichever permission mode you're in, so auto mode must be available to you.
+`/big-bets` finds and ranks the large jobs, such as a new feature or a cost fix, that could make or save you the most money. Claude researches your repository or idea in a cloud session, using sources such as your code, issues, git history, and the web. You see an estimate of what each job is worth and choose which jobs Claude works on.
 
-`/big-bets` is in public beta on [some plans](https://code.claude.com/docs/en/feature-availability.md#availability-by-subscription-plan). It's rolling out gradually, starting with Max, Ultra, and Team, so check whether your `/` menu lists it. It's unavailable in organizations with the [HIPAA configuration](https://code.claude.com/docs/en/hipaa-setup.md#what-developers-see-in-cloud-sessions).
+Use `/big-bets` on a work or personal project when you're deciding which large job to take on next, for example:
 
-To focus the search, add an area or idea:
+* **A cost keeps growing**: find work that lowers one of your largest bills
+* **You're losing revenue**: find work that collects revenue you haven't billed or keeps customers from leaving
+* **A goal seems out of reach**: see what Claude could build, and how long Claude would take compared with a human team
+* **You have an idea, with or without a repository**: describe it to see what it could be worth and how it ranks against other jobs
+
+> [!NOTE]
+>
+> `/big-bets` is in public beta on [some plans](https://code.claude.com/docs/en/feature-availability.md#availability-by-subscription-plan). It's unavailable in organizations with the [HIPAA configuration](https://code.claude.com/docs/en/hipaa-setup.md#what-developers-see-in-cloud-sessions).
+>
+> If you see `Ask your admin to turn on /big-bets` on a Team plan, ask an [Owner](https://code.claude.com/docs/en/server-managed-settings.md#access-control) to turn on the **Big bets** toggle at [**Organization settings > Claude Code**](https://claude.ai/admin-settings/claude-code).
+
+### Run `/big-bets`
+
+To have Claude find and rank high-value jobs, enter `/big-bets` at the Claude Code prompt or in a [new cloud session](https://claude.ai/code?q=/big-bets). The command requires access to [auto mode](https://code.claude.com/docs/en/permission-modes.md#eliminate-prompts-with-auto-mode).
+
+To focus the search on a goal or an idea, add a prompt after the command:
 
 ```text
 /big-bets cut our cloud bill
 ```
 
-The dialog that opens tells you if the run uploads your repository. After you confirm the run, Claude works in a cloud session for about an hour and publishes the results as an [artifact](https://code.claude.com/docs/en/artifacts.md). Claude might use your [connectors](https://code.claude.com/docs/en/mcp.md#how-connectors-reach-claude-code). An Enterprise [retention policy](https://code.claude.com/docs/en/artifacts.md#set-a-retention-policy) can delete the artifact. The policy [generally doesn't apply](https://support.claude.com/en/articles/10440198-custom-data-retention-controls-for-enterprise-plans) to the cloud session.
+The dialog that opens tells you if the run uploads your repository. After you confirm the run, a cloud session starts in auto mode. Most runs finish within an hour.
 
-Where `/big-bets` is available on Team and Enterprise, an [Owner](https://code.claude.com/docs/en/server-managed-settings.md#access-control) turns it on or off with the **Big bets** toggle at [**Organization settings > Claude Code**](https://claude.ai/admin-settings/claude-code). The toggle is off by default on Enterprise. If [custom roles](https://support.claude.com/en/articles/13930452) govern your access, you also need a role with the **Big bets** permission.
+To help Claude find more jobs, open the cloud session after it starts and attach your project's bills and usage data. Claude can also use the [connectors](https://code.claude.com/docs/en/mcp.md#how-connectors-reach-claude-code) you've set up. To point Claude at one, name it in a message in the session.
 
-> [!NOTE]
->
-> While the [**Allow self-hosted environments** setting](https://code.claude.com/docs/en/self-hosted-environments#availability-and-limitations) is on for your organization, a run that needs to upload your repository stops with `Your organization doesn’t allow this upload`. To avoid the upload, push the repository to github.com and install the [Claude GitHub App](#github-authentication-options) on it.
+### Start a job from the `/big-bets` results
+
+When a `/big-bets` run finishes, Claude posts the results in the cloud session. To have Claude do a job, reply in the session with the job's number. If [artifacts are available](https://code.claude.com/docs/en/artifacts.md#availability) to you, you can also open the linked artifact, click **Start** on a job, and send the prepared message.
 
 ## Security and isolation
 
@@ -502,6 +517,10 @@ Run [`claude auth login`](https://code.claude.com/docs/en/cli-reference#cli-comm
 When `claude --cloud` prints a line starting with `Branch <name> is not on GitHub`, the cloud session still starts, but not from your branch. The line names where the session starts instead: a pushed commit from your branch's history, or the repository's default branch. Commits that exist only on your machine and uncommitted changes aren't in the session.
 
 You see this line when, for example, you never pushed the branch, or GitHub deleted it after its pull request merged. If the starting point the line names has what your task needs, use the session as it is. Otherwise, push the branch and start a new session so that it clones your branch.
+
+### Your organization doesn't allow this upload
+
+While the [**Allow self-hosted environments** setting](https://code.claude.com/docs/en/self-hosted-environments#availability-and-limitations) is on for your organization, a [`/big-bets`](#big-bets) run that needs to upload your repository stops with `Your organization doesn’t allow this upload`. To avoid the upload, push the repository to github.com and install the [Claude GitHub App](#github-authentication-options) on it.
 
 ### Remote Control session expired or access denied
 

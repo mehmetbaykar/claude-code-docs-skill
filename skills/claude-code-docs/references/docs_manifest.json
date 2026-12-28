@@ -645,8 +645,8 @@
       "title": "Claude apps gateway for Amazon Bedrock, Claude Platform on AWS, Google Cloud, and Microsoft Foundry"
     },
     "claude-code-on-the-web.md": {
-      "hash": "c61df51947fa48626f670445e25403a2f7fa4990f3395c70928fe531a067c29d",
-      "last_updated": "2026-12-28T17:54:23+00:00",
+      "hash": "484f9aaa5ca51a4e8c72356e5cac3dcbe538be99e1bf83801c3dabe9ca14ef27",
+      "last_updated": "2026-12-28T18:24:12+00:00",
       "original_url": "https://code.claude.com/docs/en/claude-code-on-the-web",
       "path": "/docs/en/claude-code-on-the-web",
       "section": "docs",
@@ -1035,8 +1035,8 @@
       "title": "Environment variables"
     },
     "errors.md": {
-      "hash": "2654c690f78a2d2f12780f553601dfaf42756fa0d38d17a4cf8a69948c6aae28",
-      "last_updated": "2026-12-28T17:54:33+00:00",
+      "hash": "4d6de030ec26c2dda932327c6b3cbb0a39b989385d5341dafc6e59ef41b63856",
+      "last_updated": "2026-12-28T18:24:23+00:00",
       "original_url": "https://code.claude.com/docs/en/errors",
       "path": "/docs/en/errors",
       "section": "docs",
@@ -1065,8 +1065,8 @@
       "title": "Speed up responses with fast mode"
     },
     "feature-availability.md": {
-      "hash": "bec3999dab70c1c919c5186a16454f6e278eb440f4298dd7157e7ba86324c4bb",
-      "last_updated": "2026-12-28T17:54:34+00:00",
+      "hash": "800daa0b50d4fb412d7efc94d86d8a4005570b781a7e7961fe7cbeec55ccadf6",
+      "last_updated": "2026-12-28T18:24:24+00:00",
       "original_url": "https://code.claude.com/docs/en/feature-availability",
       "path": "/docs/en/feature-availability",
       "section": "docs",
@@ -2401,7 +2401,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-28T17:55:07+00:00",
+  "last_updated": "2026-12-28T18:24:59+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
