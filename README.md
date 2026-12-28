@@ -2,7 +2,7 @@
 
 An unofficial mirror of the [Claude Code documentation](https://code.claude.com/docs/en/), packaged as an [Agent Skill](https://agentskills.io) so coding agents read the docs locally instead of searching the web. A GitHub Action refreshes the mirror every 3 hours.
 
-The skill lives in `skills/claude-code-docs/`. The repository is also a plugin, `cc-docs`, for Claude Code, Codex, and Cursor.
+The skill lives in `skills/claude-code-docs/`. The repository is also a plugin, `cc-docs`, for Claude Code, Codex, and Grok Build.
 
 ## Install
 
@@ -11,13 +11,13 @@ The skill lives in `skills/claude-code-docs/`. The repository is also a plugin, 
 | Any agent that reads Agent Skills | `npx skills add mehmetbaykar/claude-code-docs-skill` |
 | Claude Code | `/plugin marketplace add mehmetbaykar/claude-code-docs-skill`, then `/plugin install cc-docs@claude-code-docs-skill` |
 | Codex | `codex plugin marketplace add mehmetbaykar/claude-code-docs-skill`, then `codex plugin add cc-docs@claude-code-docs-skill` |
-| Cursor | In **Customize**, choose **From GitHub Repository** and enter `https://github.com/mehmetbaykar/claude-code-docs-skill`, then install `cc-docs` |
+| Grok Build | In **Customize**, choose **From GitHub Repository** and enter `https://github.com/mehmetbaykar/claude-code-docs-skill`, then install `cc-docs` |
 
 ## Use
 
 Ask a Claude Code question and the agent picks up the skill on its own, or call it with a topic:
 
-- Claude Code and Cursor: `/claude-code-docs hooks` (as a Claude Code plugin, also `/cc-docs:claude-code-docs hooks`)
+- Claude Code and Grok Build: `/claude-code-docs hooks` (as a Claude Code plugin, also `/cc-docs:claude-code-docs hooks`)
 - Codex: `$claude-code-docs hooks`
 
 With no topic, the skill shows what the mirror covers. [`skills/claude-code-docs/SKILL.md`](skills/claude-code-docs/SKILL.md) holds the instructions the agent follows.
@@ -29,7 +29,7 @@ With no topic, the skill shows what the mirror covers. [`skills/claude-code-docs
 | `npx skills` | `npx skills update claude-code-docs` |
 | Claude Code plugin | `claude plugin marketplace update claude-code-docs-skill`, then `claude plugin update cc-docs@claude-code-docs-skill` |
 | Codex plugin | `codex plugin marketplace upgrade` |
-| Cursor plugin | Import the repository again from **Customize**; team marketplaces can turn on **Enable Auto Refresh** |
+| Grok Build plugin | Import the repository again from **Customize**; team marketplaces can turn on **Enable Auto Refresh** |
 
 Every refresh sets the plugin version to the time of the mirror's last change (`2026.1103.1534` is November 3, 15:34 UTC), so plugin managers see each update.
 
@@ -63,9 +63,9 @@ python3 -m venv .venv
 
 ```text
 .
-├── plugin.json                          # Agent Plugins manifest (Codex, Cursor)
+├── plugin.json                          # Agent Plugins manifest (Codex, Grok Build)
 ├── .claude-plugin/                      # Claude Code plugin and marketplace (Codex and npx skills read these too)
-├── .cursor-plugin/                      # Cursor plugin and marketplace
+├── .cursor-plugin/                      # Grok Build plugin and marketplace
 ├── skills/claude-code-docs/
 │   ├── SKILL.md                         # instructions the agent follows
 │   ├── agents/openai.yaml               # Codex and ChatGPT app metadata

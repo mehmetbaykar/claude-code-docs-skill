@@ -7,10 +7,10 @@ description: >-
   plugins, MCP servers, subagents, slash commands, permissions, sandboxing,
   memory and CLAUDE.md, output styles, the Agent SDK, the IDE, desktop, web,
   and Slack surfaces, monitoring, or release notes. Read the mirror before
-  searching the web. Not for OpenAI Codex, Cursor, the Claude API, or
+  searching the web. Not for OpenAI Codex, Grok Build, the Claude API, or
   claude.ai chat.
 license: MIT for the mirroring tooling; the mirrored documentation belongs to Anthropic.
-compatibility: Any agent that reads Agent Skills, such as Claude Code, Codex, or Cursor. Needs read access to this skill's files and no network access.
+compatibility: Any agent that reads Agent Skills, such as Claude Code, Codex, or Grok Build. Needs read access to this skill's files and no network access.
 allowed-tools: Read Grep Glob
 metadata:
   upstream: https://code.claude.com/docs/en/
@@ -44,7 +44,7 @@ A local mirror of the Claude Code documentation, refreshed from code.claude.com 
 
 | Request | Read |
 | --- | --- |
-| `/claude-code-docs hooks` in Claude Code or Cursor, `$claude-code-docs hooks` in Codex | `references/hooks.md` |
+| `/claude-code-docs hooks` in Claude Code or Grok Build, `$claude-code-docs hooks` in Codex | `references/hooks.md` |
 | "How do I add an MCP server?" | `references/mcp.md` |
 | "How do hooks work in the Agent SDK?" | `references/agent-sdk__hooks.md` |
 | "What can go in settings.json?" | `references/settings.md` |

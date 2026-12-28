@@ -71,6 +71,26 @@ def test_clean_drops_the_documentation_index_header() -> None:
     assert fetch_docs.clean(page, raw) == "# Hooks\n\nBody.\n"
 
 
+def test_clean_drops_agent_search_frontmatter_and_index_header() -> None:
+    raw = (
+        "---\n"
+        "agent:\n"
+        "  instructions: Use this search API.\n"
+        "  endpoint: https://code.claude.com/docs/.well-known/search?q={query}\n"
+        "  method: GET\n"
+        "  documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/\n"
+        "---\n\n"
+        "> ## Documentation Index\n"
+        "> Fetch the complete documentation index at: https://code.claude.com/docs/llms.txt\n"
+        "> Use this file to discover all available pages before exploring further.\n\n"
+        "# Hooks\n\nBody.\n"
+    )
+    page = dm.pages_from_paths(PRODUCT, {"/docs/en/hooks"})[0]
+    assert fetch_docs.clean(page, raw) == "# Hooks\n\nBody.\n"
+
+
 def test_clean_keeps_pages_without_the_header() -> None:
     page = dm.pages_from_paths(PRODUCT, {"/docs/en/hooks"})[0]
     assert fetch_docs.clean(page, "# Hooks\n\n> A quote.\n") == "# Hooks\n\n> A quote.\n"
+    normal = "---\ntitle: Hooks\n---\n\n# Hooks\n"
+    assert fetch_docs.clean(page, normal) == normal

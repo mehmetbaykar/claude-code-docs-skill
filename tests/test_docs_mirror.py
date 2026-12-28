@@ -402,6 +402,45 @@ def test_text_between_code_spans_is_still_cleaned() -> None:
     assert "Press `Enter` to send" in cleaned
 
 
+def test_clean_mdx_strips_jsx_comments_string_expressions_and_empty_anchors() -> None:
+    raw = (
+        "# Plugins\n\n"
+        "{/* prettier-ignore */}\n"
+        "{/* TODO:\nmultiline comment */}\n"
+        '{"For help, see "}\n'
+        '[{"Plugins"}](https://example.com/help)\n'
+        '{" in Help."}\n\n'
+        '{\n  "Wrapped paragraph."\n}\n\n'
+        '<a id="section"></a>\n'
+        '<a\n  id="multiline"\n  className="scroll"\n></a>\n'
+        '<a id="self" />\n'
+        '<a href="/docs/hooks">Hooks</a>\n\n'
+        'Unwrap {`${HOME}/bin`} and keep inline `{"literal"}` and `{/* comment */}`.\n\n'
+        "<table><tr><th>Col</th></tr><tr><td>`{a|b}`</td></tr></table>\n\n"
+        "```tsx\n"
+        '{/* keep fence */}\n{"keep"}\n<a id="fence"></a>\n'
+        "```\n"
+    )
+    cleaned = clean(raw)
+    assert "prettier-ignore" not in cleaned
+    assert "multiline comment" not in cleaned
+    assert "For help, see\n[Plugins](https://example.com/help)\n in Help." in cleaned
+    assert '{"For help' not in cleaned
+    assert '{" in Help' not in cleaned
+    assert "Wrapped paragraph." in cleaned
+    assert '<a id="section">' not in cleaned
+    assert '<a\n  id="multiline"' not in cleaned
+    assert '<a id="self"' not in cleaned
+    assert f"[Hooks]({BASE}/docs/hooks)" in cleaned
+    assert "Unwrap `${HOME}/bin` and keep inline" in cleaned
+    assert "| `{a\\|b}` |" in cleaned
+    assert '`{"literal"}`' in cleaned
+    assert "`{/* comment */}`" in cleaned
+    assert "{/* keep fence */}" in cleaned
+    assert '{"keep"}' in cleaned
+    assert '<a id="fence"></a>' in cleaned
+
+
 def test_component_data_keeps_angle_bracket_placeholders() -> None:
     raw = (
         "# Config\n\nIntro line for the configuration page.\n\n<ConfigTable\n  options={[\n"
@@ -767,3 +806,69 @@ def test_check_drift_compares_shared_files_with_the_other_repositories(tmp_path:
     assert differences == [f"scripts/docs_mirror.py differs from {dm.SIBLING_REPOSITORIES[2]}@main"]
     assert all(repository != dm.SIBLING_REPOSITORIES[0] for repository, _ in requested)
     assert (dm.SIBLING_REPOSITORIES[1], "feature") in requested
+
+
+def test_fetch_from_github_retries_transient_server_errors() -> None:
+    url = "https://raw.githubusercontent.com/owner/repo/main/scripts/docs_mirror.py"
+    session = FakeSession({url: [FakeResponse(503), FakeResponse(200, "shared\n")]})
+
+    content = dm._fetch_from_github("owner/repo", "main", "scripts/docs_mirror.py", session=session)
+
+    assert content == b"shared\n"
+    assert session.calls == [url, url]
+
+
+def test_fetch_from_github_returns_none_on_404() -> None:
+    session = FakeSession({})
+
+    assert dm._fetch_from_github("owner/repo", "main", "missing.py", session=session) is None
+
+
+def test_check_drift_reuses_one_session_and_retries_by_default(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    for relative in dm.SHARED_FILES:
+        (tmp_path / relative).parent.mkdir(parents=True, exist_ok=True)
+        (tmp_path / relative).write_bytes(b"shared\n")
+    product = dm.Product(**{**PRODUCT.__dict__, "repository": dm.SIBLING_REPOSITORIES[0]})
+
+    flaky_url = f"https://raw.githubusercontent.com/{dm.SIBLING_REPOSITORIES[1]}/main/{dm.SHARED_FILES[0]}"
+    routes: dict[str, object] = {}
+    for repository in dm.SIBLING_REPOSITORIES[1:]:
+        for relative in dm.SHARED_FILES:
+            url = f"https://raw.githubusercontent.com/{repository}/main/{relative}"
+            routes[url] = [FakeResponse(503), FakeResponse(200, "shared\n")] if url == flaky_url else "shared\n"
+
+    created: list[FakeSession] = []
+    closed = 0
+
+    class ManagedFakeSession(FakeSession):
+        def __enter__(self) -> ManagedFakeSession:
+            return self
+
+        def __exit__(self, *args: object) -> None:
+            nonlocal closed
+            closed += 1
+
+    def make_session() -> ManagedFakeSession:
+        session = ManagedFakeSession(routes)
+        created.append(session)
+        return session
+
+    monkeypatch.setattr(dm.requests, "Session", make_session)
+
+    differences = dm.check_drift(product, root=tmp_path)
+
+    assert differences == []
+    assert len(created) == 1
+    assert closed == 1
+    assert len(created[0].calls) == len(dm.SHARED_FILES) * (len(dm.SIBLING_REPOSITORIES) - 1) + 1
+
+
+def test_run_check_drift_returns_1_on_retry_exhaustion(monkeypatch: pytest.MonkeyPatch) -> None:
+    def fail(*args, **kwargs):
+        raise RuntimeError("Failed to fetch after 3 attempts")
+
+    monkeypatch.setattr(dm, "check_drift", fail)
+
+    assert dm.run(PRODUCT, ["--check-drift"]) == 1

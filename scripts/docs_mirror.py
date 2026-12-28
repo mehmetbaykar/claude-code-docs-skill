@@ -568,19 +568,22 @@ def apply_outside_fences(text: str, transform: Callable[[str], str]) -> str:
     )
 
 
-# Inline code such as `CLAUDE_PLUGIN_OPTION_<KEY>` or `Array<Item>` looks like
-# a component tag to the cleaning passes. Spans holding `<` are set aside while
-# a pass runs and restored afterwards, so their placeholders survive.
+# Inline code such as `CLAUDE_PLUGIN_OPTION_<KEY>` or `{"literal"}` looks like
+# a component tag or JSX expression to the cleaning passes. Spans holding `<`
+# or `{` are set aside while a pass runs and restored afterwards.
 CODE_SPAN = re.compile(r"`[^`\n]*`")
 
 
-def protect_code_spans(text: str, transform: Callable[[str], str]) -> str:
+def protect_code_spans(
+    text: str, transform: Callable[[str], str], *, chars: str = "<"
+) -> str:
     spans: list[str] = []
 
     def stash(match: re.Match[str]) -> str:
-        if "<" not in match.group(0):
-            return match.group(0)
-        spans.append(match.group(0))
+        span = match.group(0)
+        if not any(char in span for char in chars):
+            return span
+        spans.append(span)
         return f"\x00{len(spans) - 1}\x00"
 
     # Matching every span left to right keeps backticks paired, so the text
@@ -769,8 +772,15 @@ def convert_html_tables(content: str) -> str:
     )
 
 
+def strip_empty_anchors(content: str) -> str:
+    return re.sub(r"<a\b(?![^>]*\bhref=)[^>]*?(?:/>|>\s*</a>)", "", content, flags=re.IGNORECASE)
+
+
 def strip_inline_markdown_noise(content: str) -> str:
-    content = content.replace('{" "}', " ").replace("{' '}", " ")
+    content = re.sub(r"\{/\*.*?\*/\}", "", content, flags=re.DOTALL)
+    content = re.sub(r'\{\s*"([^"\n]*)"\s*\}', r"\1", content)
+    content = re.sub(r"\{\s*'([^'\n]*)'\s*\}", r"\1", content)
+    content = re.sub(r"\{(\x00\d+\x00)\}", r"\1", content)
     return re.sub(r"\{`([^`]+)`\}", r"`\1`", content)
 
 
@@ -1233,12 +1243,15 @@ def clean_mdx(content: str, resolve: Callable[[str], str]) -> str:
         text = re.sub(r"(?ms)^export\s+.*?(?=^\S|\Z)", "", text)
         text = re.sub(r"(?is)<script\b[^>]*>.*?</script>", "", text)
         text = convert_html_links(text, resolve)
+        text = strip_empty_anchors(text)
         text = convert_keyboard_tags(text)
         text = strip_inline_markdown_noise(text)
         return absolutize_links(text, resolve)
 
     content = apply_outside_fences(content, lambda text: protect_code_spans(text, components_and_html))
-    content = apply_outside_fences(content, lambda text: protect_code_spans(text, scripts_and_links))
+    content = apply_outside_fences(
+        content, lambda text: protect_code_spans(text, scripts_and_links, chars="<{")
+    )
     content = remove_component_tags(content)
     content = html.unescape(content)
     content = clean_fence_metadata(content)
@@ -1696,15 +1709,20 @@ def mirror(product: Product, session: requests.Session, *, root: Path = ROOT_DIR
 # --------------------------------------------------------------------------
 
 
-def _fetch_from_github(repository: str, ref: str, relative: str) -> bytes | None:
-    response = requests.get(
-        f"https://raw.githubusercontent.com/{repository}/{ref}/{relative}",
-        timeout=REQUEST_TIMEOUT,
-    )
-    if response.status_code == 404:
-        return None
-    response.raise_for_status()
-    return response.content
+def _fetch_from_github(
+    repository: str,
+    ref: str,
+    relative: str,
+    *,
+    session: requests.Session | None = None,
+) -> bytes | None:
+    url = f"https://raw.githubusercontent.com/{repository}/{ref}/{relative}"
+    if session is not None:
+        response = request(session, url, headers={}, allow_404=True)
+    else:
+        with requests.Session() as own_session:
+            response = request(own_session, url, headers={}, allow_404=True)
+    return None if response is None else response.content
 
 
 def check_drift(
@@ -1712,13 +1730,24 @@ def check_drift(
     *,
     root: Path = ROOT_DIR,
     ref: str = "main",
-    fetch: Callable[[str, str, str], bytes | None] = _fetch_from_github,
+    fetch: Callable[[str, str, str], bytes | None] | None = None,
 ) -> list[str]:
     """Compare the shared files with the sibling repositories.
 
     A coordinated change uses the same branch name in every repository, so a
     sibling's copy of ``ref`` wins when it exists; otherwise its main branch.
     """
+
+    if fetch is None:
+        with requests.Session() as session:
+            return check_drift(
+                product,
+                root=root,
+                ref=ref,
+                fetch=lambda repo, target_ref, rel: _fetch_from_github(
+                    repo, target_ref, rel, session=session
+                ),
+            )
 
     differences: list[str] = []
     for repository in SIBLING_REPOSITORIES:
@@ -1766,7 +1795,7 @@ def run(product: Product, argv: list[str] | None = None) -> int:
         ref = os.environ.get("GITHUB_HEAD_REF") or os.environ.get("GITHUB_REF_NAME") or "main"
         try:
             differences = check_drift(product, ref=ref)
-        except requests.RequestException as error:
+        except (RuntimeError, requests.RequestException) as error:
             logger.error("Drift check could not reach GitHub: %s", sanitize_error(error))
             return 1
         for line in differences:

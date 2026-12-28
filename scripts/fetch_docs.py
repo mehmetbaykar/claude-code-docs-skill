@@ -13,6 +13,9 @@ from docs_mirror import Page, Product, Section, run
 
 BASE_URL = "https://code.claude.com"
 
+AGENT_SEARCH_FRONTMATTER = re.compile(
+    r"\A---\s*\nagent:\s*\n(?:[ \t]+[^\n]*\n)+---\s*\n+"
+)
 DOCUMENTATION_INDEX_HEADER = re.compile(
     r"\A>\s*##\s*Documentation Index\s*\n"
     r">\s*Fetch the complete documentation index at:[^\n]*\n"
@@ -21,8 +24,9 @@ DOCUMENTATION_INDEX_HEADER = re.compile(
 
 
 def clean(page: Page, content: str) -> str:
-    """Drop the llms.txt pointer Claude Code prepends to every Markdown page."""
+    """Drop the Cloudflare agent-search frontmatter and llms.txt pointer."""
 
+    content = AGENT_SEARCH_FRONTMATTER.sub("", content, count=1)
     return DOCUMENTATION_INDEX_HEADER.sub("", content, count=1)
 
 
