@@ -925,8 +925,8 @@
       "title": "Launch sessions from links"
     },
     "desktop-ios-simulator.md": {
-      "hash": "edf2be210eb49b1e4c860203ab9b328d0fb2399e05858d79100ce5307e35f34e",
-      "last_updated": "2026-12-28T17:54:30+00:00",
+      "hash": "c974628aa3e2c8fba7c18bc0c4c84d3b34f56d2af8f669dcdb7ae78d1496c9e9",
+      "last_updated": "2026-12-29T18:24:14+00:00",
       "original_url": "https://code.claude.com/docs/en/desktop-ios-simulator",
       "path": "/docs/en/desktop-ios-simulator",
       "section": "docs",
@@ -1875,8 +1875,8 @@
       "title": "Automate work with scheduled tasks"
     },
     "sandbox-admin-config.md": {
-      "hash": "943670afeabc0dbca5916ec0ae0a451d3c4bfd41c219f21665189b426f6875c4",
-      "last_updated": "2026-12-28T17:54:54+00:00",
+      "hash": "6a5196ac3345f0d782e65b81ec7804f3ba30296a30676a33997715161524e047",
+      "last_updated": "2026-12-29T18:24:37+00:00",
       "original_url": "https://code.claude.com/docs/en/sandbox-admin-config",
       "path": "/docs/en/sandbox-admin-config",
       "section": "docs",
@@ -2145,8 +2145,8 @@
       "title": "Example settings files"
     },
     "settings-reference.md": {
-      "hash": "a210aa3dc28b864e78fc2b5ffbfa8f0e2949ff20fec8de1525f7d117cda08d05",
-      "last_updated": "2026-12-29T06:30:06+00:00",
+      "hash": "6ba7abc05a07feb7713b6e195dc63be068fd0558fdcd38d5ac2011fb44b53a39",
+      "last_updated": "2026-12-29T18:24:44+00:00",
       "original_url": "https://code.claude.com/docs/en/settings-reference",
       "path": "/docs/en/settings-reference",
       "section": "docs",
@@ -2401,7 +2401,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-29T06:30:11+00:00",
+  "last_updated": "2026-12-29T18:24:50+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
