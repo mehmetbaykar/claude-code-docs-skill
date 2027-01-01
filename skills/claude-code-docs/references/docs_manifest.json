@@ -485,8 +485,8 @@
       "title": "Claude Approvals"
     },
     "artifacts.md": {
-      "hash": "c2502dcb32980a955cef0735ba3d6f18a0ff5f13e0a48099511807b12c290e66",
-      "last_updated": "2026-12-28T17:54:19+00:00",
+      "hash": "46c7606d407a84478d9137b913741edb0478ac81259de93cad6e97457aa033ca",
+      "last_updated": "2027-01-01T18:21:41+00:00",
       "original_url": "https://code.claude.com/docs/en/artifacts",
       "path": "/docs/en/artifacts",
       "section": "docs",
@@ -795,8 +795,8 @@
       "title": "Read and request reviews on a pull request"
     },
     "code-review-setup.md": {
-      "hash": "322775cb0759cf4655a9fd070ea8206bcf83ae08abf951dcadd4b78a5919fa8a",
-      "last_updated": "2026-12-28T17:54:27+00:00",
+      "hash": "2002eb491de11a73bcb2cc4d831040c43333f71b9dcd9601b53f0b370d6dfd08",
+      "last_updated": "2027-01-01T18:21:50+00:00",
       "original_url": "https://code.claude.com/docs/en/code-review-setup",
       "path": "/docs/en/code-review-setup",
       "section": "docs",
@@ -1035,8 +1035,8 @@
       "title": "Environment variables"
     },
     "errors.md": {
-      "hash": "4d6de030ec26c2dda932327c6b3cbb0a39b989385d5341dafc6e59ef41b63856",
-      "last_updated": "2026-12-28T18:24:23+00:00",
+      "hash": "212f9b6f495d4027fed72b3a80a81cb4799c88c9c4aa500fee3abb863ba104a8",
+      "last_updated": "2027-01-01T18:21:56+00:00",
       "original_url": "https://code.claude.com/docs/en/errors",
       "path": "/docs/en/errors",
       "section": "docs",
@@ -1775,8 +1775,8 @@
       "title": "Troubleshoot plugins"
     },
     "pr-steward-pull-requests.md": {
-      "hash": "d39b57b1fcde6192e6e468975c6d0997fdbd2a0552bbd113f4fb81c50fc576b1",
-      "last_updated": "2026-12-28T17:54:52+00:00",
+      "hash": "c4354646872c8423199e19950076acfcbefe88bd9d8fec5c074fd3edf39ec304",
+      "last_updated": "2027-01-01T18:22:14+00:00",
       "original_url": "https://code.claude.com/docs/en/pr-steward-pull-requests",
       "path": "/docs/en/pr-steward-pull-requests",
       "section": "docs",
@@ -2115,8 +2115,8 @@
       "title": "Self-hosted environments"
     },
     "server-managed-settings.md": {
-      "hash": "3ae9d1d27b9feb8196a9ea0ff176411e6221abc2446a798cfe662f4efade71f4",
-      "last_updated": "2026-12-28T17:55:00+00:00",
+      "hash": "4ea6d748c85ea526fb6c91c2e8c9fd1300fb6d862bc7c73124066a4879ab99c4",
+      "last_updated": "2027-01-01T18:22:23+00:00",
       "original_url": "https://code.claude.com/docs/en/server-managed-settings",
       "path": "/docs/en/server-managed-settings",
       "section": "docs",
@@ -2345,8 +2345,8 @@
       "title": "Use Claude Code in VS Code"
     },
     "web-quickstart.md": {
-      "hash": "7eae459a05f811c94ead1f9045b0649cfaba54bb85a47697550567ba215f0543",
-      "last_updated": "2026-12-28T17:55:06+00:00",
+      "hash": "2b2d197be177451ddd5efa5002f79c361a32dc096123877bbf8f6bc58d01909f",
+      "last_updated": "2027-01-01T18:22:28+00:00",
       "original_url": "https://code.claude.com/docs/en/web-quickstart",
       "path": "/docs/en/web-quickstart",
       "section": "docs",
@@ -2401,7 +2401,7 @@
       "/docs/en/*"
     ]
   },
-  "last_updated": "2026-12-29T18:24:50+00:00",
+  "last_updated": "2027-01-01T18:22:29+00:00",
   "skipped": [],
   "source": {
     "base_url": "https://code.claude.com",
